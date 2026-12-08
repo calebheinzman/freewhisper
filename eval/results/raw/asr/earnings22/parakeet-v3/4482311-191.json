@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-191",
   "model" : "parakeet-v3",
-  "rtfx" : 48.14526886099492,
+  "rtfx" : 73.81834774716927,
   "text" : "We were not in the trough of the first uh half of the year with the shops closed down, and yet we were up twenty four percent.",
   "track" : "asr",
-  "wallSeconds" : 0.15162575
+  "wallSeconds" : 0.09889225
 }

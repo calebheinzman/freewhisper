@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.37,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00089733",
+  "model" : "parakeet-ultra",
+  "rtfx" : 20.95833405170446,
+  "text" : "Mijn kanaal aan lijken.",
+  "track" : "asr",
+  "wallSeconds" : 0.065367791
+}

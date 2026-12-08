@@ -3,379 +3,391 @@
   "dataset" : "ami",
   "id" : "IS1009a",
   "model" : "parakeet-v3",
-  "rtfx" : 57.60645334775697,
+  "rtfx" : 55.4367695134425,
   "segments" : [
     {
-      "end" : 19.76,
+      "end" : 25.52,
       "speaker" : "speaker_S3",
-      "start" : 18.240000000000002,
-      "text" : "How does that work?"
-    },
-    {
-      "end" : 25.6,
-      "speaker" : "speaker_S3",
-      "start" : 22.96,
+      "start" : 22.88,
       "text" : "The microphone is supposed to be to your right."
     },
     {
-      "end" : 26.16,
+      "end" : 26.080000000000002,
       "speaker" : "speaker_S1",
-      "start" : 25.68,
+      "start" : 25.6,
       "text" : "Right?"
     },
     {
-      "end" : 27.119999999999997,
+      "end" : 27.12,
       "speaker" : "speaker_S1",
-      "start" : 26.240000000000002,
-      "text" : "So mm-hmm."
+      "start" : 26.560000000000002,
+      "text" : "Mm-hmm."
     },
     {
-      "end" : 29.52,
+      "end" : 29.439999999999998,
       "speaker" : "speaker_S1",
-      "start" : 27.92,
+      "start" : 27.84,
       "text" : "And then where's the other one?"
     },
     {
       "end" : 30.64,
       "speaker" : "speaker_S1",
-      "start" : 29.52,
+      "start" : 29.44,
       "text" : "Oh here."
     },
     {
-      "end" : 55.6,
+      "end" : 55.440000000000005,
       "speaker" : "speaker_S1",
-      "start" : 54.800000000000004,
+      "start" : 54.72,
       "text" : "Okay."
     },
     {
-      "end" : 56.8,
+      "end" : 55.92,
       "speaker" : "speaker_S1",
-      "start" : 56,
+      "start" : 55.44,
+      "text" : "Okay."
+    },
+    {
+      "end" : 56.72,
+      "speaker" : "speaker_S1",
+      "start" : 55.92,
       "text" : "Everybody ready?"
     },
     {
-      "end" : 57.84,
+      "end" : 57.760000000000005,
       "speaker" : "speaker_S1",
-      "start" : 57.2,
+      "start" : 57.120000000000005,
       "text" : "I think so."
     },
     {
-      "end" : 61.28,
+      "end" : 61.2,
       "speaker" : "speaker_S1",
-      "start" : 57.84,
+      "start" : 57.76,
       "text" : "Uh I think the first thing we do is introduce ourselves."
     },
     {
       "end" : 62.24,
       "speaker" : "speaker_S1",
-      "start" : 61.28,
-      "text" : "Yeah, that's a good plan."
+      "start" : 61.2,
+      "text" : "Yeah, that's a good time."
     },
     {
-      "end" : 65.44,
+      "end" : 65.36,
       "speaker" : "speaker_S1",
-      "start" : 62.72,
-      "text" : "Uh miss name and what your function is."
+      "start" : 62.64,
+      "text" : "Uh Miss Name and what your function is."
     },
     {
       "end" : 65.92,
       "speaker" : "speaker_S1",
-      "start" : 65.44,
+      "start" : 65.36,
       "text" : "So maybe"
     },
     {
-      "end" : 81.11999999999999,
+      "end" : 67.36,
       "speaker" : "speaker_S2",
-      "start" : 66,
-      "text" : "we start you yeah my name is Francena and I'm uh an user interface my role is uh the main responsibility is user interface mm and my role is to design uh uh television remote control."
+      "start" : 66.08,
+      "text" : "we start with you."
     },
     {
-      "end" : 82.08,
+      "end" : 71.44,
+      "speaker" : "speaker_S2",
+      "start" : 67.36,
+      "text" : "Yeah my name is Francena and I'm uh an user interface."
+    },
+    {
+      "end" : 81.03999999999999,
+      "speaker" : "speaker_S2",
+      "start" : 71.44,
+      "text" : "My role is uh the main responsibility is user interface and my role is to design uh uh television remote control."
+    },
+    {
+      "end" : 82,
       "speaker" : "speaker_S3",
-      "start" : 81.76,
+      "start" : 81.68,
       "text" : "Okay"
     },
     {
-      "end" : 85.44,
+      "end" : 85.36,
       "speaker" : "speaker_S3",
-      "start" : 83.36,
-      "text" : "and I'm a marketing person."
+      "start" : 83.28,
+      "text" : "And I'm a marketing person."
     },
     {
-      "end" : 87.44,
+      "end" : 87.28,
       "speaker" : "speaker_S3",
-      "start" : 85.44,
+      "start" : 85.36,
       "text" : "I want to figure out how to sell them."
     },
     {
-      "end" : 87.84,
+      "end" : 87.76,
       "speaker" : "speaker_S3",
-      "start" : 87.44,
+      "start" : 87.28,
       "text" : "Mm-hmm."
     },
     {
-      "end" : 88.8,
+      "end" : 88.72,
       "speaker" : "speaker_S3",
-      "start" : 87.84,
+      "start" : 87.76,
       "text" : "And your name is?"
     },
     {
-      "end" : 90.24,
+      "end" : 90,
       "speaker" : "speaker_S3",
-      "start" : 88.8,
+      "start" : 88.72,
       "text" : "My name is Eileen."
     },
     {
-      "end" : 90.88,
+      "end" : 91.03999999999999,
       "speaker" : "speaker_S3",
-      "start" : 90.24,
-      "text" : "Okay."
+      "start" : 90,
+      "text" : "Okay Okay."
     },
     {
-      "end" : 92.88,
+      "end" : 91.28,
+      "speaker" : "speaker_S3",
+      "start" : 91.04,
+      "text" : "Yeah"
+    },
+    {
+      "end" : 92.8,
       "speaker" : "speaker_S4",
-      "start" : 91.12,
-      "text" : "Yeah uh I'm Janvi."
+      "start" : 91.36,
+      "text" : "uh I'm Janvi."
     },
     {
-      "end" : 107.44,
+      "end" : 97.84,
       "speaker" : "speaker_S4",
-      "start" : 93.28,
-      "text" : "um my role as industrial designer and my responsibilities are uh uh um uh deal with uh technical functional designs and specifications of user interface and dealing with user interface design."
+      "start" : 92.8,
+      "text" : "I'm um my role as industrial designer and my responsibilities are uh"
     },
     {
-      "end" : 108.56,
-      "speaker" : "speaker_S1",
-      "start" : 107.84,
-      "text" : "Very good."
+      "end" : 107.75999999999999,
+      "speaker" : "speaker_S4",
+      "start" : 98.48,
+      "text" : "uh um deal with uh technical functional designs and specifications of user interface and dealing with user interface design."
     },
     {
-      "end" : 110.8,
+      "end" : 110.64,
       "speaker" : "speaker_S1",
-      "start" : 108.56,
-      "text" : "And as you already know, I'm Betsy."
+      "start" : 107.76,
+      "text" : "Very good and as you already know I'm Betsy."
     },
     {
-      "end" : 112.96,
+      "end" : 112.88,
       "speaker" : "speaker_S1",
-      "start" : 110.8,
+      "start" : 110.64,
       "text" : "I'm the project manager for today."
     },
     {
-      "end" : 117.76,
+      "end" : 118.64,
       "speaker" : "speaker_S1",
-      "start" : 112.96000000000001,
-      "text" : "So why don't we look at the presentation to see what we really are supposed to do"
+      "start" : 112.88,
+      "text" : "So why don't we look at the presentation to see what we really are supposed to do?"
     },
     {
-      "end" : 119.44,
+      "end" : 119.36,
       "speaker" : "speaker_S1",
-      "start" : 118.8,
+      "start" : 118.72,
       "text" : "Okay."
     },
     {
-      "end" : 119.75999999999999,
+      "end" : 119.67999999999999,
       "speaker" : "speaker_S1",
-      "start" : 119.44,
+      "start" : 119.36,
       "text" : "Um"
     },
     {
-      "end" : 125.67999999999999,
+      "end" : 125.6,
       "speaker" : "speaker_S1",
-      "start" : 123.60000000000001,
-      "text" : "acquaintance, tool training."
+      "start" : 124.24000000000001,
+      "text" : "ce tool training."
     },
     {
-      "end" : 130.64,
+      "end" : 132.72,
       "speaker" : "speaker_S1",
-      "start" : 125.68,
-      "text" : "Well the tools uh I think we already I guess the tool is really our the computer"
+      "start" : 125.60000000000001,
+      "text" : "Well the tools are I think we already I guess the tool is really our the computer as far as I can see."
     },
     {
-      "end" : 132.8,
+      "end" : 141.04000000000002,
       "speaker" : "speaker_S1",
-      "start" : 131.28,
-      "text" : "as far as I can see."
-    },
-    {
-      "end" : 141.12,
-      "speaker" : "speaker_S1",
-      "start" : 132.8,
+      "start" : 132.72,
       "text" : "Uh we get in s each of us will get instructions and we'll take it from their project plan that falls under the same heading pretty much."
     },
     {
-      "end" : 145.6,
+      "end" : 145.52,
       "speaker" : "speaker_S1",
-      "start" : 141.12,
-      "text" : "Um I don't think we have any great discussion at this point."
+      "start" : 141.04,
+      "text" : "Um I don' I don't think we have any great discussion at this point."
     },
     {
-      "end" : 146.32000000000002,
+      "end" : 146.24,
       "speaker" : "speaker_S1",
-      "start" : 145.68,
+      "start" : 145.6,
       "text" : "No."
     },
     {
-      "end" : 151.6,
+      "end" : 151.52,
       "speaker" : "speaker_S1",
-      "start" : 149.28,
+      "start" : 149.20000000000002,
       "text" : "Here is what this thing should be."
     },
     {
-      "end" : 156.24,
+      "end" : 163.2,
       "speaker" : "speaker_S1",
-      "start" : 151.6,
-      "text" : "This thing we are gonna um uh design uh is a new remote control"
+      "start" : 151.52,
+      "text" : "This thing we are gonna um uh design uh is a new remote control uh should be original, trendy and of course user friendly."
     },
     {
-      "end" : 163.28,
-      "speaker" : "speaker_S1",
-      "start" : 157.36,
-      "text" : "uh, should be original, trendy, and of course user-friendly."
-    },
-    {
-      "end" : 167.2,
+      "end" : 167.12,
       "speaker" : "speaker_S1",
       "start" : 164.8,
       "text" : "So maybe you want to make some notes of that"
     },
     {
-      "end" : 188.32,
+      "end" : 188.88,
       "speaker" : "speaker_S1",
-      "start" : 188,
-      "text" : "Okay"
-    },
-    {
-      "end" : 195.52,
-      "speaker" : "speaker_S1",
-      "start" : 194.96,
+      "start" : 187.92000000000002,
       "text" : "Okay."
     },
     {
-      "end" : 197.35999999999999,
+      "end" : 195.44,
       "speaker" : "speaker_S1",
-      "start" : 196.32,
-      "text" : "All right."
+      "start" : 194.88,
+      "text" : "Okay."
     },
     {
-      "end" : 201.84,
+      "end" : 196.24,
       "speaker" : "speaker_S1",
-      "start" : 197.36,
-      "text" : "Here is what the functional design is supposed to achieve."
-    },
-    {
-      "end" : 202.4,
-      "speaker" : "speaker_S1",
-      "start" : 202.08,
-      "text" : "Um"
-    },
-    {
-      "end" : 208.96,
-      "speaker" : "speaker_S1",
-      "start" : 203.52,
-      "text" : "That is, it's going to be individual work and then at the meeting we'll discuss what uh"
-    },
-    {
-      "end" : 211.36,
-      "speaker" : "speaker_S1",
-      "start" : 209.76,
-      "text" : "we have come up with."
-    },
-    {
-      "end" : 214.16000000000003,
-      "speaker" : "speaker_S1",
-      "start" : 211.36,
-      "text" : "The same goes for the conceptual design."
-    },
-    {
-      "end" : 219.2,
-      "speaker" : "speaker_S1",
-      "start" : 214.16,
-      "text" : "There will be individual work which and then discussion afterwards."
-    },
-    {
-      "end" : 220.24,
-      "speaker" : "speaker_S1",
-      "start" : 219.20000000000002,
-      "text" : "Detailed design."
-    },
-    {
-      "end" : 222.16000000000003,
-      "speaker" : "speaker_S1",
-      "start" : 221.04,
-      "text" : "Same thing basically."
-    },
-    {
-      "end" : 225.84,
-      "speaker" : "speaker_S3",
-      "start" : 222.64000000000001,
-      "text" : "Three different types of design that we're going to be concerned with."
-    },
-    {
-      "end" : 227.92,
-      "speaker" : "speaker_S3",
-      "start" : 226.88,
+      "start" : 195.44,
       "text" : "Mm-hmm."
     },
     {
-      "end" : 238.4,
+      "end" : 197.28,
+      "speaker" : "speaker_S1",
+      "start" : 196.24,
+      "text" : "Alright."
+    },
+    {
+      "end" : 201.76,
+      "speaker" : "speaker_S1",
+      "start" : 197.28,
+      "text" : "Here is what the functional design is supposed to achieve."
+    },
+    {
+      "end" : 202.07999999999998,
+      "speaker" : "speaker_S1",
+      "start" : 201.76,
+      "text" : "Um"
+    },
+    {
+      "end" : 208.88000000000002,
+      "speaker" : "speaker_S1",
+      "start" : 203.44,
+      "text" : "that is it's gonna be individual work and then at the meeting we'll discuss what uh uh"
+    },
+    {
+      "end" : 214.08,
+      "speaker" : "speaker_S1",
+      "start" : 209.76,
+      "text" : "we have come up with the same goes for the conceptual design."
+    },
+    {
+      "end" : 219.12,
+      "speaker" : "speaker_S1",
+      "start" : 214.08,
+      "text" : "There will be individual work which and then discussion afterwards."
+    },
+    {
+      "end" : 220.4,
+      "speaker" : "speaker_S1",
+      "start" : 219.12,
+      "text" : "Detailed design."
+    },
+    {
+      "end" : 220.64000000000001,
+      "speaker" : "speaker_S1",
+      "start" : 220.4,
+      "text" : "Okay."
+    },
+    {
+      "end" : 222.08,
+      "speaker" : "speaker_S1",
+      "start" : 220.96,
+      "text" : "Same thing basically."
+    },
+    {
+      "end" : 225.76000000000002,
+      "speaker" : "speaker_S3",
+      "start" : 222.56,
+      "text" : "Three different types of design that we're going to be concerned with."
+    },
+    {
+      "end" : 227.84,
+      "speaker" : "speaker_S3",
+      "start" : 226.8,
+      "text" : "Mm-hmm."
+    },
+    {
+      "end" : 238.48,
       "speaker" : "speaker_S3",
       "start" : 236,
       "text" : "functional conceptual"
     },
     {
-      "end" : 242.08,
+      "end" : 242,
       "speaker" : "speaker_S3",
-      "start" : 240.96,
+      "start" : 240.88,
       "text" : "and detail"
     },
     {
-      "end" : 245.76,
+      "end" : 245.52,
       "speaker" : "speaker_S3",
-      "start" : 243.6,
-      "text" : "I can't write this this thing."
+      "start" : 243.52,
+      "text" : "I can't write this this thing"
     },
     {
-      "end" : 249.84,
+      "end" : 249.76,
       "speaker" : "speaker_S3",
-      "start" : 248.08,
+      "start" : 248,
       "text" : "Maybe we should redesign it."
     },
     {
-      "end" : 252.56,
+      "end" : 252.4,
       "speaker" : "speaker_S3",
-      "start" : 251.68,
+      "start" : 251.6,
       "text" : "Yes."
     },
     {
-      "end" : 255.2,
+      "end" : 255.12,
       "speaker" : "speaker_S3",
       "start" : 252.56,
       "text" : "After we finish the remote control we'll get to that."
     },
     {
-      "end" : 256.24,
+      "end" : 256,
       "speaker" : "speaker_S3",
-      "start" : 255.20000000000002,
+      "start" : 255.12,
       "text" : "Yeah, okay"
     },
     {
-      "end" : 258.48,
+      "end" : 258.32,
       "speaker" : "speaker_S3",
-      "start" : 257.2,
-      "text" : "All right?"
+      "start" : 257.12,
+      "text" : "All right."
     },
     {
-      "end" : 264.64,
+      "end" : 264.56,
       "speaker" : "speaker_S1",
-      "start" : 259.84000000000003,
+      "start" : 259.76,
       "text" : "Then tool training, try out the whiteboard, participant control their favorite animal."
     },
     {
-      "end" : 272.24,
+      "end" : 272.88,
       "speaker" : "speaker_S1",
-      "start" : 264.64,
-      "text" : "Does anybody want to go and see how the whiteboard works so that in case we have to in the next meeting present something on the whitebo"
+      "start" : 264.56,
+      "text" : "Does anybody want to go and see how the whiteboard works so that in case we have to in the next meeting present something on the whiteboard"
     },
     {
       "end" : 275.76,
@@ -384,699 +396,723 @@
       "text" : "You wanna go, Eileen and"
     },
     {
-      "end" : 277.52000000000004,
+      "end" : 277.44,
       "speaker" : "speaker_S3",
-      "start" : 276.24,
+      "start" : 276.16,
       "text" : "Okay, I'll see what I can do."
     },
     {
-      "end" : 278.00000000000006,
+      "end" : 277.92,
       "speaker" : "speaker_S3",
-      "start" : 277.52,
+      "start" : 277.44,
       "text" : "Whether you"
     },
     {
-      "end" : 280.08,
+      "end" : 278.4,
+      "speaker" : "speaker_S1",
+      "start" : 278.16,
+      "text" : "see if"
+    },
+    {
+      "end" : 280,
       "speaker" : "speaker_S3",
-      "start" : 278.8,
+      "start" : 278.72,
       "text" : "without hanging yourself."
     },
     {
       "end" : 284.16,
       "speaker" : "speaker_S3",
-      "start" : 280.16,
+      "start" : 280.08,
       "text" : "See if I remember how to draw a kitty cat or a rabbit or something."
     },
     {
-      "end" : 290,
+      "end" : 289.92,
       "speaker" : "speaker_S1",
-      "start" : 287.84000000000003,
+      "start" : 287.76,
       "text" : "And remember you have to press so it works."
     },
     {
-      "end" : 291.36,
+      "end" : 292.16,
       "speaker" : "speaker_S1",
-      "start" : 290.24,
-      "text" : "So that it will record."
+      "start" : 290.16,
+      "text" : "So that it will record, okay."
     },
     {
-      "end" : 292.32,
-      "speaker" : "speaker_S1",
-      "start" : 291.36,
-      "text" : "Okay."
-    },
-    {
-      "end" : 292.64,
+      "end" : 292.48,
       "speaker" : "speaker_S3",
-      "start" : 292.32,
+      "start" : 292.16,
       "text" : "Um"
     },
     {
       "end" : 293.6,
       "speaker" : "speaker_S3",
-      "start" : 293.36,
+      "start" : 293.28000000000003,
       "text" : "well"
     },
     {
-      "end" : 298.08000000000004,
+      "end" : 298.4,
       "speaker" : "speaker_S3",
-      "start" : 294.8,
+      "start" : 294.72,
       "text" : "um traditional kitty cat."
     },
     {
-      "end" : 312.56,
+      "end" : 312.40000000000003,
       "speaker" : "speaker_S3",
-      "start" : 311.04,
-      "text" : "I have a very fat cat"
+      "start" : 311.36,
+      "text" : "A very fat cat"
     },
     {
-      "end" : 317.6,
+      "end" : 317.52,
       "speaker" : "speaker_S3",
-      "start" : 315.44,
+      "start" : 315.36,
       "text" : "And it likes to sit like that."
     },
     {
-      "end" : 318.24,
+      "end" : 318.16,
       "speaker" : "speaker_S3",
-      "start" : 317.6,
+      "start" : 317.52,
       "text" : "Okay."
     },
     {
-      "end" : 319.2,
+      "end" : 319.28,
       "speaker" : "speaker_S3",
-      "start" : 318.24,
+      "start" : 318.16,
       "text" : "Okay."
     },
     {
-      "end" : 322.4,
+      "end" : 322.32,
       "speaker" : "speaker_S1",
-      "start" : 320.40000000000003,
+      "start" : 320.32,
       "text" : "And your front scene, right?"
     },
     {
-      "end" : 322.88,
+      "end" : 322.8,
       "speaker" : "speaker_S1",
-      "start" : 322.64,
+      "start" : 322.48,
       "text" : "Would you like"
     },
     {
-      "end" : 323.76,
+      "end" : 324.32,
       "speaker" : "speaker_S1",
-      "start" : 323.52,
-      "text" : "just to see"
+      "start" : 323.68,
+      "text" : "just to see um"
     },
     {
-      "end" : 324.48,
-      "speaker" : "speaker_S1",
-      "start" : 324.40000000000003,
-      "text" : "um"
-    },
-    {
-      "end" : 328,
+      "end" : 327.59999999999997,
       "speaker" : "speaker_S1",
       "start" : 325.28000000000003,
       "text" : "how it feels so that you have a little idea?"
     },
     {
-      "end" : 330.15999999999997,
+      "end" : 329.92,
       "speaker" : "speaker_S3",
       "start" : 328.56,
       "text" : "Am I supposed to wipe off that?"
     },
     {
-      "end" : 330.8,
+      "end" : 330.72,
       "speaker" : "speaker_S1",
-      "start" : 330.48,
+      "start" : 330.40000000000003,
       "text" : "no."
     },
     {
-      "end" : 331.59999999999997,
+      "end" : 331.52,
       "speaker" : "speaker_S1",
-      "start" : 330.8,
+      "start" : 330.72,
       "text" : "No, that's okay."
     },
     {
-      "end" : 332.40000000000003,
+      "end" : 332.32000000000005,
       "speaker" : "speaker_S1",
-      "start" : 331.6,
+      "start" : 331.52,
       "text" : "No, okay."
     },
     {
-      "end" : 334.08,
+      "end" : 334.00000000000006,
       "speaker" : "speaker_S1",
-      "start" : 333.36,
+      "start" : 333.28000000000003,
       "text" : "I don't know."
     },
     {
-      "end" : 335.92,
+      "end" : 335.2,
       "speaker" : "speaker_S1",
-      "start" : 334.56,
-      "text" : "get to that later."
+      "start" : 334,
+      "text" : "We'll get to that later."
     },
     {
-      "end" : 336.56,
+      "end" : 337.12,
       "speaker" : "speaker_S1",
       "start" : 336.08,
       "text" : "Okay."
     },
     {
-      "end" : 338.64,
+      "end" : 338.8,
       "speaker" : "speaker_S1",
-      "start" : 337.28000000000003,
+      "start" : 337.2,
       "text" : "What should I draw?"
     },
     {
-      "end" : 348.08,
+      "end" : 348,
       "speaker" : "speaker_S2",
-      "start" : 347.44,
+      "start" : 347.36,
       "text" : "Sneak."
     },
     {
-      "end" : 350.08,
+      "end" : 350,
       "speaker" : "speaker_S2",
-      "start" : 348.08,
+      "start" : 348,
       "text" : "I'm going to draw snake."
     },
     {
-      "end" : 358.32000000000005,
+      "end" : 358.24,
       "speaker" : "speaker_S1",
-      "start" : 357.36,
+      "start" : 357.28000000000003,
       "text" : "Oh okay."
     },
     {
-      "end" : 360.56,
+      "end" : 360.48,
       "speaker" : "speaker_S1",
-      "start" : 359.6,
+      "start" : 359.52,
       "text" : "I hope the kitty"
     },
     {
-      "end" : 362.48,
+      "end" : 361.84000000000003,
       "speaker" : "speaker_S3",
-      "start" : 360.64,
-      "text" : "cat is hungry'cause I don't like snakes."
+      "start" : 360.56,
+      "text" : "cat is hungry because I don't like"
     },
     {
-      "end" : 372.8,
+      "end" : 362.96,
+      "speaker" : "speaker_S1",
+      "start" : 361.84000000000003,
+      "text" : "space."
+    },
+    {
+      "end" : 372.64000000000004,
       "speaker" : "speaker_S1",
       "start" : 366.88,
-      "text" : "H Yes, a project finance, uh which of course we all have to think about when we design this thing."
+      "text" : "Yes, a project finance, Uh which of course we all have to think about when we design this thing."
     },
     {
-      "end" : 376.08,
+      "end" : 376,
       "speaker" : "speaker_S1",
-      "start" : 372.8,
-      "text" : "Um selling price is supposed to be 25 euro"
+      "start" : 372.64,
+      "text" : "Um selling price is supposed to be twenty five euro"
     },
     {
-      "end" : 381.44,
+      "end" : 381.36,
       "speaker" : "speaker_S1",
-      "start" : 377.12,
-      "text" : "Uh profit aim for the company is 50 million euro"
+      "start" : 376.96,
+      "text" : "Uh profit aim for the company is fifty million euro"
     },
     {
       "end" : 386.48,
       "speaker" : "speaker_S1",
-      "start" : 382.56,
-      "text" : "The market range unlimited, meaning international."
+      "start" : 382.48,
+      "text" : "The market range unlimited meaning international."
     },
     {
-      "end" : 387.20000000000005,
+      "end" : 387.2,
       "speaker" : "speaker_S1",
-      "start" : 386.56,
+      "start" : 386.48,
       "text" : "Okay."
-    },
-    {
-      "end" : 388.16,
-      "speaker" : "speaker_S1",
-      "start" : 387.2,
-      "text" : "And the production cost"
     },
     {
       "end" : 393.68,
       "speaker" : "speaker_S1",
-      "start" : 388.96000000000004,
-      "text" : "should not exceed, hopefully should be less than twelve fifty euro"
+      "start" : 387.2,
+      "text" : "And the production cost should not exceed, hopefully should be less than twelve fifty euro"
     },
     {
-      "end" : 398.8,
+      "end" : 398.72,
       "speaker" : "speaker_S3",
-      "start" : 395.28000000000003,
+      "start" : 395.2,
       "text" : "Okay, that should keep everybody on their toes unchallenged."
     },
     {
-      "end" : 400.08,
+      "end" : 400,
       "speaker" : "speaker_S3",
-      "start" : 398.8,
+      "start" : 398.72,
       "text" : "Mm-hmm."
     },
     {
-      "end" : 400.96,
+      "end" : 400.96000000000004,
       "speaker" : "speaker_S3",
-      "start" : 400.08,
+      "start" : 400,
       "text" : "Profit."
     },
     {
-      "end" : 402.96000000000004,
+      "end" : 404.56,
       "speaker" : "speaker_S3",
-      "start" : 402.72,
-      "text" : "Um"
-    },
-    {
-      "end" : 404.72,
-      "speaker" : "speaker_S3",
-      "start" : 403.76,
+      "start" : 403.68,
       "text" : "So these are"
     },
     {
-      "end" : 412.40000000000003,
+      "end" : 413.44,
       "speaker" : "speaker_S1",
-      "start" : 404.72,
-      "text" : "all things of course to remember with the budget and when you design to materials, cost, etc"
+      "start" : 404.56,
+      "text" : "all things of course to remember with the budget and when you design to materials, cost, etcetera."
     },
     {
-      "end" : 428.4,
+      "end" : 422.4,
       "speaker" : "speaker_S1",
-      "start" : 419.12,
-      "text" : "Now uh the discussion I guess is um does any uh one of you have experience with remote Remote control."
+      "start" : 419.04,
+      "text" : "Now uh the discussion I guess is um"
     },
     {
-      "end" : 434.32,
+      "end" : 427.44,
+      "speaker" : "speaker_S1",
+      "start" : 423.04,
+      "text" : "does any uh one of you have experience with remote control"
+    },
+    {
+      "end" : 428.71999999999997,
+      "speaker" : "speaker_S1",
+      "start" : 428.56,
+      "text" : "Yeah"
+    },
+    {
+      "end" : 431.84,
+      "speaker" : "speaker_S1",
+      "start" : 429.44,
+      "text" : "I think that's because we we use them we use them, right?"
+    },
+    {
+      "end" : 433.28000000000003,
+      "speaker" : "speaker_S1",
+      "start" : 431.84000000000003,
+      "text" : "Every day."
+    },
+    {
+      "end" : 434.88,
       "speaker" : "speaker_S1",
       "start" : 433.36,
-      "text" : "And um"
+      "text" : "And um Um"
     },
     {
-      "end" : 439.52000000000004,
+      "end" : 447.59999999999997,
       "speaker" : "speaker_S1",
       "start" : 436.32,
-      "text" : "now having used in the re the remote control for years."
+      "text" : "now having used in the remote control for years, does anybody already have like an idea, like things you didn't like with it, things you would like to change, things you would like to improve with this thing?"
     },
     {
       "end" : 450,
       "speaker" : "speaker_S1",
-      "start" : 439.52,
-      "text" : "Does anybody already have like an idea, like things you didn't like with it, things you would like to change, things you would like to improve with this thing, you any first ideas?"
+      "start" : 447.6,
+      "text" : "You any first ideas?"
     },
     {
-      "end" : 461.12,
+      "end" : 453.52000000000004,
       "speaker" : "speaker_S1",
-      "start" : 450.16,
-      "text" : "Would you like it to be smaller, bigger, have more have more buttons on it, or maybe clearly better marked buttons, you know, things like that."
+      "start" : 450.08,
+      "text" : "Would you like it to be smaller, bigger?"
     },
     {
-      "end" : 461.76,
-      "speaker" : "speaker_S2",
-      "start" : 461.52,
-      "text" : "Yes."
-    },
-    {
-      "end" : 465.2,
-      "speaker" : "speaker_S2",
-      "start" : 461.76,
-      "text" : "I I feel that all the remote should be very compact."
-    },
-    {
-      "end" : 465.92,
+      "end" : 453.84,
       "speaker" : "speaker_S1",
-      "start" : 465.2,
+      "start" : 453.52,
+      "text" : "Yeah."
+    },
+    {
+      "end" : 461.04,
+      "speaker" : "speaker_S1",
+      "start" : 454,
+      "text" : "Have more have more buttons on it, or maybe clearly better marked buttons, you know, things like that."
+    },
+    {
+      "end" : 465.12,
+      "speaker" : "speaker_S2",
+      "start" : 461.44,
+      "text" : "Yes, I I feel that all the remote should be very compact."
+    },
+    {
+      "end" : 465.84000000000003,
+      "speaker" : "speaker_S1",
+      "start" : 465.12,
       "text" : "Small, right."
     },
     {
-      "end" : 466.48,
+      "end" : 466.40000000000003,
       "speaker" : "speaker_S1",
-      "start" : 465.92,
+      "start" : 465.84000000000003,
       "text" : "But those"
     },
     {
-      "end" : 469.36,
+      "end" : 469.20000000000005,
       "speaker" : "speaker_S2",
-      "start" : 466.48,
+      "start" : 466.40000000000003,
       "text" : "which we get here nowadays it's very long."
     },
     {
-      "end" : 472.8,
+      "end" : 469.84000000000003,
       "speaker" : "speaker_S2",
-      "start" : 469.92,
-      "text" : "And um and it should have multipurpose."
+      "start" : 469.2,
+      "text" : "Mm-hmm."
     },
     {
-      "end" : 486.72,
+      "end" : 472.72,
       "speaker" : "speaker_S2",
-      "start" : 472.8,
-      "text" : "Like the remote control which we use for TV, it should uh it should be used for uh for some other purpose also like controlling the uh temperature inside the house or for air conditioners or for heating system."
+      "start" : 469.84000000000003,
+      "text" : "And um and it should have multi purpose."
     },
     {
-      "end" : 495.28000000000003,
-      "speaker" : "speaker_S1",
-      "start" : 486.72,
-      "text" : "So it should be a multifunctional uh gadget that would uh control Control all your household uh uh machines basically."
+      "end" : 486.64000000000004,
+      "speaker" : "speaker_S2",
+      "start" : 472.72,
+      "text" : "Like uh the remote control which we use for T V it should uh it should be used f uh for some other purpose also, like controlling the uh temperature inside the house or for air conditioners or for heating system."
     },
     {
-      "end" : 496.32,
+      "end" : 494.88,
       "speaker" : "speaker_S1",
+      "start" : 486.64,
+      "text" : "So it should be a multi functional uh gadget that would uh um control all your household uh uh machines basically"
+    },
+    {
+      "end" : 495.92,
+      "speaker" : "speaker_S3",
       "start" : 495.36,
-      "text" : "Exactly."
+      "text" : "exactly"
     },
     {
-      "end" : 500.88,
+      "end" : 500.8,
       "speaker" : "speaker_S3",
-      "start" : 497.12,
-      "text" : "Uh at um twelve fifty Euros per"
+      "start" : 497.04,
+      "text" : "uh at um twelve fifty euros per"
     },
     {
-      "end" : 503.20000000000005,
+      "end" : 502.96000000000004,
       "speaker" : "speaker_S3",
-      "start" : 502.8,
-      "text" : "Well"
+      "start" : 502.72,
+      "text" : "well"
     },
     {
-      "end" : 507.6,
+      "end" : 507.84000000000003,
       "speaker" : "speaker_S3",
-      "start" : 503.92,
-      "text" : "who knows if we get a really good designer maybe we can do that."
+      "start" : 503.84000000000003,
+      "text" : "who knows if we get a really good Really good designer, maybe we can do that."
     },
     {
-      "end" : 513.28,
+      "end" : 512.96,
       "speaker" : "speaker_S3",
-      "start" : 508.16,
+      "start" : 508.08,
       "text" : "We certainly can try to I agree with her that to market something successfully it should do some more things."
     },
     {
-      "end" : 513.4399999999999,
+      "end" : 513.36,
       "speaker" : "speaker_S3",
-      "start" : 513.28,
+      "start" : 513.2,
       "text" : "It"
     },
     {
       "end" : 514.24,
       "speaker" : "speaker_S1",
-      "start" : 513.44,
+      "start" : 513.36,
       "text" : "should be something new."
     },
     {
-      "end" : 517.7600000000001,
+      "end" : 517.6800000000001,
       "speaker" : "speaker_S1",
       "start" : 514.24,
-      "text" : "It should be s i it should do something different than than just what we have."
+      "text" : "It should be s it should do something different than than just what we have."
     },
     {
-      "end" : 521.04,
+      "end" : 520.9599999999999,
       "speaker" : "speaker_S1",
-      "start" : 518.08,
+      "start" : 518,
       "text" : "Now of course the other thing to think there is maybe the design."
     },
     {
-      "end" : 523.2,
-      "speaker" : "speaker_S2",
-      "start" : 521.04,
-      "text" : "Yeah, design should be yeah, it should be different."
+      "end" : 521.12,
+      "speaker" : "speaker_S1",
+      "start" : 520.96,
+      "text" : "Yeah"
     },
     {
-      "end" : 524.24,
+      "end" : 523.12,
       "speaker" : "speaker_S2",
-      "start" : 523.2,
+      "start" : 521.28,
+      "text" : "design should be yeah it should be different."
+    },
+    {
+      "end" : 524.1600000000001,
+      "speaker" : "speaker_S2",
+      "start" : 523.12,
       "text" : "All the almost all the time."
     },
     {
-      "end" : 525.12,
+      "end" : 525.0400000000001,
       "speaker" : "speaker_S2",
-      "start" : 524.32,
-      "text" : "Like trendy, you know, like"
+      "start" : 524.24,
+      "text" : "Like trendy you know like"
     },
     {
-      "end" : 527.84,
+      "end" : 528.4000000000001,
       "speaker" : "speaker_S1",
-      "start" : 525.44,
-      "text" : "earlier we saw maybe it should be something trendy, you know."
+      "start" : 525.36,
+      "text" : "earlier we saw maybe it should be something trendy, you know, maybe"
     },
     {
-      "end" : 528.48,
-      "speaker" : "speaker_S1",
-      "start" : 528.32,
-      "text" : "Maybe"
-    },
-    {
-      "end" : 531.1999999999999,
+      "end" : 531.12,
       "speaker" : "speaker_S1",
       "start" : 529.28,
       "text" : "different colors or materials"
     },
     {
-      "end" : 533.52,
+      "end" : 533.44,
       "speaker" : "speaker_S1",
-      "start" : 532.32,
+      "start" : 532.24,
       "text" : "or you know."
     },
     {
-      "end" : 535.6,
+      "end" : 535.52,
       "speaker" : "speaker_S1",
-      "start" : 533.52,
+      "start" : 533.44,
       "text" : "Um so yeah, shapes, right?"
     },
     {
-      "end" : 538.24,
+      "end" : 538.1600000000001,
       "speaker" : "speaker_S1",
-      "start" : 535.6,
+      "start" : 535.52,
       "text" : "You know, like kidney shape feels better in your hand or something."
     },
     {
-      "end" : 539.1999999999999,
+      "end" : 539.12,
       "speaker" : "speaker_S3",
-      "start" : 538.88,
+      "start" : 538.8,
       "text" : "Okay."
     },
     {
-      "end" : 540.08,
+      "end" : 540,
       "speaker" : "speaker_S3",
-      "start" : 539.2,
+      "start" : 539.12,
       "text" : "Friendly shape."
     },
     {
-      "end" : 540.5600000000001,
+      "end" : 540.24,
       "speaker" : "speaker_S3",
-      "start" : 540.08,
+      "start" : 540,
       "text" : "Yeah."
     },
     {
-      "end" : 541.5200000000001,
+      "end" : 542.0000000000001,
       "speaker" : "speaker_S3",
       "start" : 540.5600000000001,
       "text" : "That would help."
     },
     {
-      "end" : 550.32,
+      "end" : 547.36,
       "speaker" : "speaker_S3",
-      "start" : 542.08,
-      "text" : "I think another thing that would help is um if it beeps when you clap because I think one of the big things that happens is people lose them."
+      "start" : 542,
+      "text" : "I think another thing that would help is um if it beeps when you clap."
     },
     {
-      "end" : 551.9200000000001,
+      "end" : 550.24,
       "speaker" : "speaker_S3",
-      "start" : 550.32,
+      "start" : 547.36,
+      "text" : "Because I think one of the big things that happens is people lose them."
+    },
+    {
+      "end" : 551.6800000000001,
+      "speaker" : "speaker_S3",
+      "start" : 550.24,
       "text" : "They can't find it."
     },
     {
-      "end" : 553.28,
+      "end" : 553.1999999999999,
       "speaker" : "speaker_S1",
-      "start" : 552.4,
+      "start" : 552.32,
       "text" : "That is true."
     },
     {
-      "end" : 565.36,
+      "end" : 565.2800000000001,
       "speaker" : "speaker_S1",
-      "start" : 553.6800000000001,
+      "start" : 553.6,
       "text" : "They put a newspaper or they put it behind a plant or we know whatever and and they w suddenly the phone rings and they want to turn the T V off and they say where the hell is my my remote control?"
     },
     {
-      "end" : 566.08,
+      "end" : 566.0000000000001,
       "speaker" : "speaker_S1",
-      "start" : 565.36,
+      "start" : 565.28,
       "text" : "Yeah."
     },
     {
-      "end" : 573.2,
+      "end" : 572.6400000000001,
       "speaker" : "speaker_S1",
-      "start" : 566.08,
-      "text" : "Well or yeah, or if it's really if it's really in a dark spot that it gives out a a a sound or a signal something."
+      "start" : 566,
+      "text" : "Well or yeah, or if it's really if it If it's really in a dark spot that it gives out a a sound or a signal"
     },
     {
-      "end" : 573.36,
+      "end" : 576.8000000000001,
       "speaker" : "speaker_S1",
-      "start" : 573.2,
-      "text" : "Yeah,"
+      "start" : 574.96,
+      "text" : "flaw a light should blink."
     },
     {
-      "end" : 576.8800000000001,
+      "end" : 579.04,
       "speaker" : "speaker_S1",
-      "start" : 574.24,
-      "text" : "should either be able to if lost a light should blink."
-    },
-    {
-      "end" : 579.2,
-      "speaker" : "speaker_S1",
-      "start" : 576.88,
+      "start" : 576.8000000000001,
       "text" : "If lost uh signal"
     },
     {
-      "end" : 581.44,
+      "end" : 581.2,
       "speaker" : "speaker_S1",
-      "start" : 580.16,
-      "text" : "throw a signal, you know."
+      "start" : 580.24,
+      "text" : "Throw signal, you know."
     },
     {
-      "end" : 585.6800000000001,
+      "end" : 585.6,
       "speaker" : "speaker_S4",
-      "start" : 581.52,
+      "start" : 581.44,
       "text" : "Yeah, maybe it should have a light so that we can we can just recognize where it is."
     },
     {
-      "end" : 586.1600000000001,
+      "end" : 586.08,
       "speaker" : "speaker_S1",
-      "start" : 585.76,
+      "start" : 585.6800000000001,
       "text" : "Exactly."
     },
     {
-      "end" : 586.64,
+      "end" : 587.36,
       "speaker" : "speaker_S1",
-      "start" : 586.16,
-      "text" : "I mean just"
+      "start" : 586.08,
+      "text" : "I mean just mean what I'm saying."
     },
     {
-      "end" : 591.9200000000001,
+      "end" : 587.9200000000001,
       "speaker" : "speaker_S1",
-      "start" : 587.44,
-      "text" : "that's why I'm saying I'm just saying throw signal meaning just whether it's uh B B whether a light or"
+      "start" : 587.52,
+      "text" : "what I'm saying."
     },
     {
-      "end" : 592.96,
+      "end" : 592.72,
       "speaker" : "speaker_S1",
-      "start" : 592.5600000000001,
-      "text" : "do you think"
+      "start" : 587.92,
+      "text" : "I'm just saying throw signal meaning just whether it's uh B B whether a light or do you think"
     },
     {
-      "end" : 595.6800000000001,
+      "end" : 595.6,
       "speaker" : "speaker_S3",
-      "start" : 592.96,
+      "start" : 592.88,
       "text" : "a good c um clue for"
     },
     {
-      "end" : 601.9200000000001,
+      "end" : 605.76,
       "speaker" : "speaker_S3",
-      "start" : 596.32,
-      "text" : "that is that it would respond to a clap or respond to your voice?"
+      "start" : 596.5600000000001,
+      "text" : "that is that it would respond to a clap or respond to your voice or it would respond what what should you have to do to make it beeper blink?"
     },
     {
-      "end" : 605.84,
-      "speaker" : "speaker_S3",
-      "start" : 601.92,
-      "text" : "Or it would respond what what should you have to do to make it beep or blink?"
-    },
-    {
-      "end" : 613.36,
+      "end" : 613.2800000000001,
       "speaker" : "speaker_S1",
-      "start" : 605.84,
-      "text" : "Okay, my my idea is maybe that the minute it's really hidden in in other words if it's like in a dark spot"
+      "start" : 605.76,
+      "text" : "Okay, my my idea is maybe that the minute it's really hidden, in in other words if it's like in a dark spot"
     },
     {
       "end" : 625.36,
       "speaker" : "speaker_S1",
-      "start" : 614,
-      "text" : "uh meaning you know like a newspaper is on top, a sweater is on top, or it's uh it's behind a plant At that moment it's it's like it's like um what do you call it the light s sensors, you know."
-    },
-    {
-      "end" : 626,
-      "speaker" : "speaker_S1",
-      "start" : 625.44,
-      "text" : "Okay."
+      "start" : 613.92,
+      "text" : "uh meaning you know like a newspaper is on top, a sweater is on top or it's uh it's behind a plant, at that moment it's it's like it's like um what do you call it the light s sensors, you know."
     },
     {
       "end" : 627.6,
       "speaker" : "speaker_S1",
-      "start" : 626,
-      "text" : "In that moment it has a sensor."
+      "start" : 625.36,
+      "text" : "Okay in in that moment it has a sensor."
     },
     {
-      "end" : 632.64,
+      "end" : 632.5600000000001,
       "speaker" : "speaker_S1",
       "start" : 627.6,
-      "text" : "Yes it gets a certain darkness, it g has a sensor and it gives out a signal."
+      "text" : "Yes i i it gets a certain darkness, it g has a sensor and it gives out a signal."
     },
     {
-      "end" : 637.12,
+      "end" : 637.0400000000001,
       "speaker" : "speaker_S1",
-      "start" : 632.64,
+      "start" : 632.5600000000001,
       "text" : "Whether that be a light signal or a beep, I mean that we can discuss that later, you know."
     },
     {
-      "end" : 638.48,
+      "end" : 638,
       "speaker" : "speaker_S1",
-      "start" : 638.08,
+      "start" : 637.36,
       "text" : "Yeah."
     },
     {
-      "end" : 639.28,
+      "end" : 638.32,
       "speaker" : "speaker_S1",
-      "start" : 638.48,
-      "text" : "And uh So"
+      "start" : 638,
+      "text" : "Yeah."
     },
     {
-      "end" : 641.12,
+      "end" : 639.2800000000001,
+      "speaker" : "speaker_S1",
+      "start" : 638.32,
+      "text" : "And uh So the"
+    },
+    {
+      "end" : 641.36,
       "speaker" : "speaker_S3",
       "start" : 639.28,
-      "text" : "the light sensor would activate the signal."
+      "text" : "light sensor would activate the signal."
     },
     {
-      "end" : 641.9200000000001,
+      "end" : 641.84,
       "speaker" : "speaker_S1",
-      "start" : 641.44,
+      "start" : 641.36,
       "text" : "That's right."
     },
     {
-      "end" : 643.6800000000001,
+      "end" : 645.44,
       "speaker" : "speaker_S1",
-      "start" : 642.16,
-      "text" : "You know that would be right."
+      "start" : 642.08,
+      "text" : "You know, that would be right, you have to have some kind of sensor."
     },
     {
-      "end" : 645.2,
+      "end" : 650.56,
       "speaker" : "speaker_S1",
-      "start" : 643.6800000000001,
-      "text" : "You have to have some kind of sensor."
-    },
-    {
-      "end" : 650.64,
-      "speaker" : "speaker_S1",
-      "start" : 645.36,
+      "start" : 645.44,
       "text" : "And I I think uh voice or clapping that's not specific enough."
     },
     {
-      "end" : 657.44,
+      "end" : 657.6800000000001,
       "speaker" : "speaker_S1",
-      "start" : 650.64,
+      "start" : 650.5600000000001,
       "text" : "Uh I know there are the lamps and stuff, you know, you can clap on and off, but I think they only work to a certain degree."
     },
     {
-      "end" : 658.48,
+      "end" : 658.4,
       "speaker" : "speaker_S1",
-      "start" : 658.24,
+      "start" : 658.08,
       "text" : "But it"
     },
     {
-      "end" : 662.32,
+      "end" : 661.9200000000001,
       "speaker" : "speaker_S3",
-      "start" : 658.48,
-      "text" : "could be someplace really obvious and you still wouldn't be able to find it"
+      "start" : 658.4,
+      "text" : "could be someplace really obvious and you still wouldn't be able to find"
     },
     {
-      "end" : 665.2800000000001,
+      "end" : 662.5600000000001,
       "speaker" : "speaker_S1",
-      "start" : 664,
-      "text" : "What with anything?"
+      "start" : 661.92,
+      "text" : "it."
     },
     {
-      "end" : 667.6800000000001,
+      "end" : 664.96,
+      "speaker" : "speaker_S1",
+      "start" : 663.92,
+      "text" : "What within the"
+    },
+    {
+      "end" : 665.2,
       "speaker" : "speaker_S3",
-      "start" : 665.28,
+      "start" : 665.04,
+      "text" : "case?"
+    },
+    {
+      "end" : 667.6,
+      "speaker" : "speaker_S3",
+      "start" : 665.36,
       "text" : "Well because you're s because you're silly, because people are silly."
     },
     {
@@ -1086,28 +1122,34 @@
       "text" : "Oh yeah,"
     },
     {
-      "end" : 670.4000000000001,
+      "end" : 670.5600000000001,
       "speaker" : "speaker_S1",
       "start" : 668.16,
       "text" : "well but then those people they can't help everybody."
     },
     {
-      "end" : 675.5200000000001,
+      "end" : 670.72,
       "speaker" : "speaker_S3",
-      "start" : 670.64,
-      "text" : "Well i if we're like on top of your bookcase and you usually kept it on the coffee table."
+      "start" : 670.5600000000001,
+      "text" : "Well"
     },
     {
-      "end" : 675.84,
+      "end" : 675.44,
       "speaker" : "speaker_S3",
-      "start" : 675.52,
+      "start" : 671.52,
+      "text" : "like on top of your bookcase and you usually kept it on the coffee table."
+    },
+    {
+      "end" : 675.7600000000001,
+      "speaker" : "speaker_S3",
+      "start" : 675.44,
       "text" : "Um"
     },
     {
-      "end" : 677.6800000000001,
+      "end" : 678.32,
       "speaker" : "speaker_S3",
       "start" : 677.44,
-      "text" : "You know"
+      "text" : "You know Okay, we have"
     },
     {
       "end" : 679.36,
@@ -1128,291 +1170,309 @@
       "text" : "to move along."
     },
     {
-      "end" : 680.96,
+      "end" : 684.5600000000001,
       "speaker" : "speaker_S1",
-      "start" : 680.72,
-      "text" : "but uh"
+      "start" : 680.64,
+      "text" : "But I think we have some good good points to start with here."
     },
     {
-      "end" : 684.08,
+      "end" : 685.9200000000001,
       "speaker" : "speaker_S1",
-      "start" : 682.24,
-      "text" : "good points to start with here"
+      "start" : 685.52,
+      "text" : "Okay."
     },
     {
       "end" : 688.48,
       "speaker" : "speaker_S1",
-      "start" : 685.6,
-      "text" : "Okay, the next meeting will be in thirty minutes."
+      "start" : 686.48,
+      "text" : "Next meeting will be in 30 minutes."
     },
     {
-      "end" : 692.16,
+      "end" : 692.08,
       "speaker" : "speaker_S1",
       "start" : 688.48,
       "text" : "I think you all did you get uh notices on your computer for this?"
     },
     {
-      "end" : 693.84,
+      "end" : 693.7600000000001,
       "speaker" : "speaker_S1",
-      "start" : 692.16,
+      "start" : 692.08,
       "text" : "Okay, so we'll you got the notice."
     },
     {
-      "end" : 694.48,
+      "end" : 694.4000000000001,
       "speaker" : "speaker_S1",
-      "start" : 694.16,
+      "start" : 694.08,
       "text" : "Um"
     },
     {
-      "end" : 701.68,
+      "end" : 700.72,
       "speaker" : "speaker_S1",
-      "start" : 695.44,
-      "text" : "uh Uh the working design I guess that's the function ID uh who is this?"
+      "start" : 695.52,
+      "text" : "Uh the working design, I guess that's the function ID."
     },
     {
-      "end" : 702.96,
+      "end" : 701.6,
       "speaker" : "speaker_S1",
-      "start" : 701.6800000000001,
+      "start" : 700.72,
+      "text" : "Uh who is this?"
+    },
+    {
+      "end" : 702.88,
+      "speaker" : "speaker_S1",
+      "start" : 701.6,
       "text" : "The industrial designer."
     },
     {
-      "end" : 703.52,
-      "speaker" : "speaker_S4",
-      "start" : 702.96,
+      "end" : 703.44,
+      "speaker" : "speaker_S1",
+      "start" : 702.88,
       "text" : "Yeah."
     },
     {
-      "end" : 704.1600000000001,
+      "end" : 704.08,
       "speaker" : "speaker_S4",
-      "start" : 703.52,
+      "start" : 703.44,
       "text" : "That's you?"
     },
     {
-      "end" : 706.96,
+      "end" : 706.8800000000001,
       "speaker" : "speaker_S4",
-      "start" : 704.48,
+      "start" : 704.4,
       "text" : "Yeah, it's functional yeah, exactly."
     },
     {
-      "end" : 707.6,
+      "end" : 707.52,
       "speaker" : "speaker_S1",
-      "start" : 706.96,
+      "start" : 706.88,
       "text" : "Okay."
     },
     {
-      "end" : 711.5200000000001,
+      "end" : 711.28,
       "speaker" : "speaker_S1",
-      "start" : 707.6,
-      "text" : "So we looking for a working design when When we come back?"
+      "start" : 707.52,
+      "text" : "So we looking for a working design when we come back."
     },
     {
       "end" : 713.0400000000001,
       "speaker" : "speaker_S4",
-      "start" : 711.6800000000001,
+      "start" : 711.6,
       "text" : "Uh working design, yeah."
     },
     {
       "end" : 715.44,
       "speaker" : "speaker_S4",
-      "start" : 713.04,
-      "text" : "It's it's uh mainly technical functional design."
+      "start" : 713.28,
+      "text" : "it's uh mainly technical functional design."
     },
     {
-      "end" : 718.0799999999999,
+      "end" : 717.9200000000001,
       "speaker" : "speaker_S1",
-      "start" : 715.76,
+      "start" : 715.6800000000001,
       "text" : "And then the technical function you are the technical function so"
     },
     {
-      "end" : 720.08,
+      "end" : 720,
       "speaker" : "speaker_S1",
-      "start" : 718.88,
-      "text" : "you are the working design."
+      "start" : 718.8000000000001,
+      "text" : "you're the working design."
     },
     {
-      "end" : 723.12,
+      "end" : 724.32,
       "speaker" : "speaker_S1",
-      "start" : 720.08,
-      "text" : "So you have a working design and then a functional design"
+      "start" : 720,
+      "text" : "So you have a working design and then a functional design."
     },
     {
-      "end" : 734.16,
+      "end" : 734.08,
       "speaker" : "speaker_S1",
-      "start" : 724.48,
+      "start" : 724.32,
       "text" : "And the marketing manager is coming up with some user requirement specification like friendliness and what we just discussed in general."
     },
     {
       "end" : 735.84,
       "speaker" : "speaker_S1",
-      "start" : 734.16,
+      "start" : 734.08,
       "text" : "That would be your idea."
     },
     {
-      "end" : 741.28,
+      "end" : 738,
       "speaker" : "speaker_S1",
-      "start" : 735.92,
-      "text" : "And of course price that it that it that the price is a good price."
+      "start" : 735.84,
+      "text" : "And of course price."
     },
     {
-      "end" : 744.16,
+      "end" : 741.1999999999999,
       "speaker" : "speaker_S1",
-      "start" : 741.28,
+      "start" : 738,
+      "text" : "That it that it that the price is a good price."
+    },
+    {
+      "end" : 744.0799999999999,
+      "speaker" : "speaker_S1",
+      "start" : 741.2,
       "text" : "Mm-hmm I mean the price is given but uh that was"
     },
     {
-      "end" : 749.6800000000001,
+      "end" : 749.5200000000001,
       "speaker" : "speaker_S3",
-      "start" : 745.2,
-      "text" : "We have to justify that but that's right by having sufficient features to make it sell at that price."
+      "start" : 745.04,
+      "text" : "We have to justify that but price by having sufficient features to make it sell at that price."
     },
     {
-      "end" : 749.9200000000001,
+      "end" : 749.7600000000001,
       "speaker" : "speaker_S3",
-      "start" : 749.6800000000001,
+      "start" : 749.52,
       "text" : "That's"
     },
     {
-      "end" : 750.16,
+      "end" : 750.1600000000001,
       "speaker" : "speaker_S1",
-      "start" : 749.84,
+      "start" : 749.6800000000001,
       "text" : "right."
     },
     {
-      "end" : 756.08,
+      "end" : 756,
       "speaker" : "speaker_S1",
-      "start" : 751.36,
-      "text" : "And you know, bespi you you will get specific um instructions for that."
+      "start" : 751.28,
+      "text" : "And you know, bespit you you will get specific um instructions for that."
     },
     {
-      "end" : 757.76,
+      "end" : 757.68,
       "speaker" : "speaker_S1",
-      "start" : 756.08,
+      "start" : 756,
       "text" : "I think that's the end of the show."
     },
     {
       "end" : 758.5600000000001,
       "speaker" : "speaker_S1",
-      "start" : 757.76,
+      "start" : 757.6800000000001,
       "text" : "Yeah."
     },
     {
-      "end" : 766.1600000000001,
+      "end" : 766.08,
       "speaker" : "speaker_S1",
-      "start" : 764.72,
-      "text" : "So um Um"
+      "start" : 764.48,
+      "text" : "So So um Um"
     },
     {
-      "end" : 770.88,
+      "end" : 770.8000000000001,
       "speaker" : "speaker_S1",
-      "start" : 767.12,
-      "text" : "we have well we have a fine two two two three minutes."
+      "start" : 767.04,
+      "text" : "we have well we have a try two two two three minutes."
     },
     {
-      "end" : 776.1600000000001,
+      "end" : 776.0000000000001,
       "speaker" : "speaker_S1",
-      "start" : 770.88,
+      "start" : 770.8000000000001,
       "text" : "Um any questions at this point or uh suggestions"
     },
     {
-      "end" : 782.64,
+      "end" : 782.5600000000001,
       "speaker" : "speaker_S1",
       "start" : 777.6,
       "text" : "I think basically basically you will get instructions to work with."
     },
     {
-      "end" : 784.96,
+      "end" : 784.8800000000001,
       "speaker" : "speaker_S1",
-      "start" : 782.64,
+      "start" : 782.5600000000001,
       "text" : "And if you have any questions uh"
     },
     {
-      "end" : 786,
+      "end" : 785.92,
       "speaker" : "speaker_S1",
-      "start" : 785.6,
+      "start" : 785.52,
       "text" : "uh I"
     },
     {
-      "end" : 787.84,
+      "end" : 790.72,
       "speaker" : "speaker_S3",
-      "start" : 786,
-      "text" : "guess you can uh Okay."
+      "start" : 785.9200000000001,
+      "text" : "guess you can uh Okay, I think I have enough to think about to our next meeting."
     },
     {
-      "end" : 790.8000000000001,
+      "end" : 791.2,
       "speaker" : "speaker_S3",
-      "start" : 787.84,
-      "text" : "I think I have enough to think about till our next meeting."
-    },
-    {
-      "end" : 791.2800000000001,
-      "speaker" : "speaker_S3",
-      "start" : 790.8000000000001,
+      "start" : 790.72,
       "text" : "Mm-hmm."
     },
     {
-      "end" : 792.5600000000001,
+      "end" : 792.48,
       "speaker" : "speaker_S3",
-      "start" : 791.6800000000001,
+      "start" : 791.6,
       "text" : "How about you people?"
     },
     {
-      "end" : 793.0400000000001,
+      "end" : 792.96,
       "speaker" : "speaker_S3",
-      "start" : 792.8000000000001,
+      "start" : 792.72,
       "text" : "yeah."
     },
     {
-      "end" : 794.32,
+      "end" : 793.68,
       "speaker" : "speaker_S3",
-      "start" : 793.36,
-      "text" : "I think yeah."
+      "start" : 793.12,
+      "text" : "Uh I think"
     },
     {
-      "end" : 796.2400000000001,
+      "end" : 794.4000000000001,
       "speaker" : "speaker_S1",
-      "start" : 795.44,
+      "start" : 793.76,
+      "text" : "yeah."
+    },
+    {
+      "end" : 796.1600000000001,
+      "speaker" : "speaker_S1",
+      "start" : 795.36,
       "text" : "Okay."
     },
     {
-      "end" : 796.88,
+      "end" : 796.8,
       "speaker" : "speaker_S1",
-      "start" : 796.32,
+      "start" : 796.24,
       "text" : "All right, well"
     },
     {
-      "end" : 803.6800000000001,
+      "end" : 801.7600000000001,
       "speaker" : "speaker_S1",
-      "start" : 798.16,
-      "text" : "then uh we see you in about thirty minutes and see what we can come up with."
+      "start" : 798,
+      "text" : "then uh we see you in about thirty minutes."
     },
     {
-      "end" : 804.8000000000001,
+      "end" : 803.36,
+      "speaker" : "speaker_S1",
+      "start" : 801.76,
+      "text" : "And see what we can come up with."
+    },
+    {
+      "end" : 804.72,
       "speaker" : "speaker_S1",
       "start" : 803.84,
       "text" : "Okay, very good."
     },
     {
-      "end" : 805.36,
+      "end" : 805.1999999999999,
       "speaker" : "speaker_S1",
-      "start" : 804.8000000000001,
+      "start" : 804.72,
       "text" : "Okay."
     },
     {
-      "end" : 805.6800000000001,
+      "end" : 805.5200000000001,
       "speaker" : "speaker_S1",
-      "start" : 805.36,
+      "start" : 805.2,
       "text" : "Yes."
     },
     {
-      "end" : 815.36,
-      "speaker" : "speaker_S1",
+      "end" : 815.2800000000001,
+      "speaker" : "speaker_S2",
       "start" : 814.16,
-      "text" : "So now we have to wait"
+      "text" : "So now we have to it"
     },
     {
-      "end" : 822.96,
-      "speaker" : "speaker_S1",
-      "start" : 821.04,
+      "end" : 822.8800000000001,
+      "speaker" : "speaker_S2",
+      "start" : 820.96,
       "text" : "I think we have to keep it here."
     }
   ],
@@ -1558,9 +1618,19 @@
       "start" : 278.5398864746094
     },
     {
+      "end" : 279.7453308105469,
+      "speaker" : "speaker_S1",
+      "start" : 278.65875244140625
+    },
+    {
       "end" : 292.0033874511719,
       "speaker" : "speaker_S1",
       "start" : 288.08148193359375
+    },
+    {
+      "end" : 291.2733459472656,
+      "speaker" : "speaker_S3",
+      "start" : 290.08489990234375
     },
     {
       "end" : 297.9966125488281,
@@ -1615,12 +1685,12 @@
     {
       "end" : 362.6994934082031,
       "speaker" : "speaker_S3",
-      "start" : 360.50933837890625
+      "start" : 356.1629943847656
     },
     {
       "end" : 364.6519470214844,
       "speaker" : "speaker_S1",
-      "start" : 362.6994934082031
+      "start" : 361.9864196777344
     },
     {
       "end" : 375.9762268066406,
@@ -1655,7 +1725,7 @@
     {
       "end" : 412.66552734375,
       "speaker" : "speaker_S1",
-      "start" : 404.8556823730469
+      "start" : 403.8030700683594
     },
     {
       "end" : 427.6230773925781,
@@ -1666,6 +1736,11 @@
       "end" : 435.02545166015625,
       "speaker" : "speaker_S1",
       "start" : 428.65875244140625
+    },
+    {
+      "end" : 431.001708984375,
+      "speaker" : "speaker_S2",
+      "start" : 428.9303894042969
     },
     {
       "end" : 449.30389404296875,
@@ -1690,7 +1765,7 @@
     {
       "end" : 469.08319091796875,
       "speaker" : "speaker_S2",
-      "start" : 466.553466796875
+      "start" : 465.5347900390625
     },
     {
       "end" : 470.6112060546875,
@@ -1708,9 +1783,19 @@
       "start" : 486.7062683105469
     },
     {
+      "end" : 495.5008544921875,
+      "speaker" : "speaker_S3",
+      "start" : 493.2767333984375
+    },
+    {
       "end" : 506.85906982421875,
       "speaker" : "speaker_S3",
       "start" : 497.0798034667969
+    },
+    {
+      "end" : 504.2275085449219,
+      "speaker" : "speaker_S1",
+      "start" : 502.66552734375
     },
     {
       "end" : 513.4635009765625,
@@ -1720,7 +1805,7 @@
     {
       "end" : 521.0526123046875,
       "speaker" : "speaker_S1",
-      "start" : 513.4635009765625
+      "start" : 513.072998046875
     },
     {
       "end" : 525.4669189453125,
@@ -1730,12 +1815,22 @@
     {
       "end" : 538.7945556640625,
       "speaker" : "speaker_S1",
-      "start" : 525.4669189453125
+      "start" : 524.1935424804688
+    },
+    {
+      "end" : 528.9133911132812,
+      "speaker" : "speaker_S2",
+      "start" : 527.8438110351562
+    },
+    {
+      "end" : 532.1392211914062,
+      "speaker" : "speaker_S2",
+      "start" : 530
     },
     {
       "end" : 539.813232421875,
       "speaker" : "speaker_S3",
-      "start" : 538.7945556640625
+      "start" : 537.0288696289062
     },
     {
       "end" : 551.8505859375,
@@ -1748,9 +1843,24 @@
       "start" : 552.44482421875
     },
     {
+      "end" : 574.0067749023438,
+      "speaker" : "speaker_S2",
+      "start" : 571.9863891601562
+    },
+    {
+      "end" : 576.112060546875,
+      "speaker" : "speaker_S4",
+      "start" : 574.8217163085938
+    },
+    {
+      "end" : 577.7928466796875,
+      "speaker" : "speaker_S4",
+      "start" : 576.706298828125
+    },
+    {
       "end" : 585.670654296875,
       "speaker" : "speaker_S4",
-      "start" : 581.443115234375
+      "start" : 578.52294921875
     },
     {
       "end" : 592.9031982421875,
@@ -1760,12 +1870,12 @@
     {
       "end" : 605.7215576171875,
       "speaker" : "speaker_S3",
-      "start" : 592.9031982421875
+      "start" : 590.6961059570312
     },
     {
       "end" : 611.03564453125,
       "speaker" : "speaker_S1",
-      "start" : 605.7215576171875
+      "start" : 605.6876220703125
     },
     {
       "end" : 613.7351684570312,
@@ -1783,6 +1893,16 @@
       "start" : 620.3056030273438
     },
     {
+      "end" : 628.8455200195312,
+      "speaker" : "speaker_S2",
+      "start" : 627.7928466796875
+    },
+    {
+      "end" : 636.4685668945312,
+      "speaker" : "speaker_S2",
+      "start" : 634.7877807617188
+    },
+    {
       "end" : 639.2869262695312,
       "speaker" : "speaker_S1",
       "start" : 638.2003173828125
@@ -1790,17 +1910,17 @@
     {
       "end" : 641.3242797851562,
       "speaker" : "speaker_S3",
-      "start" : 639.2869262695312
+      "start" : 639.0322875976562
     },
     {
       "end" : 658.52294921875,
       "speaker" : "speaker_S1",
-      "start" : 641.3242797851562
+      "start" : 641.2903442382812
     },
     {
       "end" : 661.7826538085938,
       "speaker" : "speaker_S3",
-      "start" : 658.52294921875
+      "start" : 658.115478515625
     },
     {
       "end" : 665.0254516601562,
@@ -1823,6 +1943,11 @@
       "start" : 670.37353515625
     },
     {
+      "end" : 671.8505859375,
+      "speaker" : "speaker_S1",
+      "start" : 670.4244384765625
+    },
+    {
       "end" : 680.1018676757812,
       "speaker" : "speaker_S3",
       "start" : 677.6909790039062
@@ -1830,7 +1955,7 @@
     {
       "end" : 683.9728393554688,
       "speaker" : "speaker_S1",
-      "start" : 680.1018676757812
+      "start" : 678.1494140625
     },
     {
       "end" : 694.5501098632812,
@@ -1870,7 +1995,7 @@
     {
       "end" : 721.6129150390625,
       "speaker" : "speaker_S1",
-      "start" : 715.8234252929688
+      "start" : 715.6876220703125
     },
     {
       "end" : 723.3616333007812,
@@ -1890,7 +2015,7 @@
     {
       "end" : 757.521240234375,
       "speaker" : "speaker_S1",
-      "start" : 749.966064453125
+      "start" : 749.40576171875
     },
     {
       "end" : 776.0441284179688,
@@ -1908,12 +2033,22 @@
       "start" : 785.9932250976562
     },
     {
+      "end" : 793.9728393554688,
+      "speaker" : "speaker_S1",
+      "start" : 792.5636596679688
+    },
+    {
       "end" : 805.7554931640625,
       "speaker" : "speaker_S1",
       "start" : 795.5517578125
+    },
+    {
+      "end" : 804.7538452148438,
+      "speaker" : "speaker_S2",
+      "start" : 803.7181396484375
     }
   ],
-  "text" : "How does that work? The microphone is supposed to be to your right. Right? So mm-hmm. And then where's the other one? Oh here. Okay. Everybody ready? I think so. Uh I think the first thing we do is introduce ourselves. Yeah, that's a good plan. Uh miss name and what your function is. So maybe we start you yeah my name is Francena and I'm uh an user interface my role is uh the main responsibility is user interface mm and my role is to design uh uh television remote control. Okay and I'm a marketing person. I want to figure out how to sell them. Mm-hmm. And your name is? My name is Eileen. Okay. Yeah uh I'm Janvi. um my role as industrial designer and my responsibilities are uh uh um uh deal with uh technical functional designs and specifications of user interface and dealing with user interface design. Very good. And as you already know, I'm Betsy. I'm the project manager for today. So why don't we look at the presentation to see what we really are supposed to do Okay. Um acquaintance, tool training. Well the tools uh I think we already I guess the tool is really our the computer as far as I can see. Uh we get in s each of us will get instructions and we'll take it from their project plan that falls under the same heading pretty much. Um I don't think we have any great discussion at this point. No. Here is what this thing should be. This thing we are gonna um uh design uh is a new remote control uh, should be original, trendy, and of course user-friendly. So maybe you want to make some notes of that Okay Okay. All right. Here is what the functional design is supposed to achieve. Um That is, it's going to be individual work and then at the meeting we'll discuss what uh we have come up with. The same goes for the conceptual design. There will be individual work which and then discussion afterwards. Detailed design. Same thing basically. Three different types of design that we're going to be concerned with. Mm-hmm. functional conceptual and detail I can't write this this thing. Maybe we should redesign it. Yes. After we finish the remote control we'll get to that. Yeah, okay All right? Then tool training, try out the whiteboard, participant control their favorite animal. Does anybody want to go and see how the whiteboard works so that in case we have to in the next meeting present something on the whitebo You wanna go, Eileen and Okay, I'll see what I can do. Whether you without hanging yourself. See if I remember how to draw a kitty cat or a rabbit or something. And remember you have to press so it works. So that it will record. Okay. Um well um traditional kitty cat. I have a very fat cat And it likes to sit like that. Okay. Okay. And your front scene, right? Would you like just to see um how it feels so that you have a little idea? Am I supposed to wipe off that? no. No, that's okay. No, okay. I don't know. get to that later. Okay. What should I draw? Sneak. I'm going to draw snake. Oh okay. I hope the kitty cat is hungry'cause I don't like snakes. H Yes, a project finance, uh which of course we all have to think about when we design this thing. Um selling price is supposed to be 25 euro Uh profit aim for the company is 50 million euro The market range unlimited, meaning international. Okay. And the production cost should not exceed, hopefully should be less than twelve fifty euro Okay, that should keep everybody on their toes unchallenged. Mm-hmm. Profit. Um So these are all things of course to remember with the budget and when you design to materials, cost, etc Now uh the discussion I guess is um does any uh one of you have experience with remote Remote control. And um now having used in the re the remote control for years. Does anybody already have like an idea, like things you didn't like with it, things you would like to change, things you would like to improve with this thing, you any first ideas? Would you like it to be smaller, bigger, have more have more buttons on it, or maybe clearly better marked buttons, you know, things like that. Yes. I I feel that all the remote should be very compact. Small, right. But those which we get here nowadays it's very long. And um and it should have multipurpose. Like the remote control which we use for TV, it should uh it should be used for uh for some other purpose also like controlling the uh temperature inside the house or for air conditioners or for heating system. So it should be a multifunctional uh gadget that would uh control Control all your household uh uh machines basically. Exactly. Uh at um twelve fifty Euros per Well who knows if we get a really good designer maybe we can do that. We certainly can try to I agree with her that to market something successfully it should do some more things. It should be something new. It should be s i it should do something different than than just what we have. Now of course the other thing to think there is maybe the design. Yeah, design should be yeah, it should be different. All the almost all the time. Like trendy, you know, like earlier we saw maybe it should be something trendy, you know. Maybe different colors or materials or you know. Um so yeah, shapes, right? You know, like kidney shape feels better in your hand or something. Okay. Friendly shape. Yeah. That would help. I think another thing that would help is um if it beeps when you clap because I think one of the big things that happens is people lose them. They can't find it. That is true. They put a newspaper or they put it behind a plant or we know whatever and and they w suddenly the phone rings and they want to turn the T V off and they say where the hell is my my remote control? Yeah. Well or yeah, or if it's really if it's really in a dark spot that it gives out a a a sound or a signal something. Yeah, should either be able to if lost a light should blink. If lost uh signal throw a signal, you know. Yeah, maybe it should have a light so that we can we can just recognize where it is. Exactly. I mean just that's why I'm saying I'm just saying throw signal meaning just whether it's uh B B whether a light or do you think a good c um clue for that is that it would respond to a clap or respond to your voice? Or it would respond what what should you have to do to make it beep or blink? Okay, my my idea is maybe that the minute it's really hidden in in other words if it's like in a dark spot uh meaning you know like a newspaper is on top, a sweater is on top, or it's uh it's behind a plant At that moment it's it's like it's like um what do you call it the light s sensors, you know. Okay. In that moment it has a sensor. Yes it gets a certain darkness, it g has a sensor and it gives out a signal. Whether that be a light signal or a beep, I mean that we can discuss that later, you know. Yeah. And uh So the light sensor would activate the signal. That's right. You know that would be right. You have to have some kind of sensor. And I I think uh voice or clapping that's not specific enough. Uh I know there are the lamps and stuff, you know, you can clap on and off, but I think they only work to a certain degree. But it could be someplace really obvious and you still wouldn't be able to find it What with anything? Well because you're s because you're silly, because people are silly. Oh yeah, well but then those people they can't help everybody. Well i if we're like on top of your bookcase and you usually kept it on the coffee table. Um You know along. Yeah, we have to move along. but uh good points to start with here Okay, the next meeting will be in thirty minutes. I think you all did you get uh notices on your computer for this? Okay, so we'll you got the notice. Um uh Uh the working design I guess that's the function ID uh who is this? The industrial designer. Yeah. That's you? Yeah, it's functional yeah, exactly. Okay. So we looking for a working design when When we come back? Uh working design, yeah. It's it's uh mainly technical functional design. And then the technical function you are the technical function so you are the working design. So you have a working design and then a functional design And the marketing manager is coming up with some user requirement specification like friendliness and what we just discussed in general. That would be your idea. And of course price that it that it that the price is a good price. Mm-hmm I mean the price is given but uh that was We have to justify that but that's right by having sufficient features to make it sell at that price. That's right. And you know, bespi you you will get specific um instructions for that. I think that's the end of the show. Yeah. So um Um we have well we have a fine two two two three minutes. Um any questions at this point or uh suggestions I think basically basically you will get instructions to work with. And if you have any questions uh uh I guess you can uh Okay. I think I have enough to think about till our next meeting. Mm-hmm. How about you people? yeah. I think yeah. Okay. All right, well then uh we see you in about thirty minutes and see what we can come up with. Okay, very good. Okay. Yes. So now we have to wait I think we have to keep it here.",
+  "text" : "The microphone is supposed to be to your right. Right? Mm-hmm. And then where's the other one? Oh here. Okay. Okay. Everybody ready? I think so. Uh I think the first thing we do is introduce ourselves. Yeah, that's a good time. Uh Miss Name and what your function is. So maybe we start with you. Yeah my name is Francena and I'm uh an user interface. My role is uh the main responsibility is user interface and my role is to design uh uh television remote control. Okay And I'm a marketing person. I want to figure out how to sell them. Mm-hmm. And your name is? My name is Eileen. Okay Okay. Yeah uh I'm Janvi. I'm um my role as industrial designer and my responsibilities are uh uh um deal with uh technical functional designs and specifications of user interface and dealing with user interface design. Very good and as you already know I'm Betsy. I'm the project manager for today. So why don't we look at the presentation to see what we really are supposed to do? Okay. Um ce tool training. Well the tools are I think we already I guess the tool is really our the computer as far as I can see. Uh we get in s each of us will get instructions and we'll take it from their project plan that falls under the same heading pretty much. Um I don' I don't think we have any great discussion at this point. No. Here is what this thing should be. This thing we are gonna um uh design uh is a new remote control uh should be original, trendy and of course user friendly. So maybe you want to make some notes of that Okay. Okay. Mm-hmm. Alright. Here is what the functional design is supposed to achieve. Um that is it's gonna be individual work and then at the meeting we'll discuss what uh uh we have come up with the same goes for the conceptual design. There will be individual work which and then discussion afterwards. Detailed design. Okay. Same thing basically. Three different types of design that we're going to be concerned with. Mm-hmm. functional conceptual and detail I can't write this this thing Maybe we should redesign it. Yes. After we finish the remote control we'll get to that. Yeah, okay All right. Then tool training, try out the whiteboard, participant control their favorite animal. Does anybody want to go and see how the whiteboard works so that in case we have to in the next meeting present something on the whiteboard You wanna go, Eileen and Okay, I'll see what I can do. Whether you see if without hanging yourself. See if I remember how to draw a kitty cat or a rabbit or something. And remember you have to press so it works. So that it will record, okay. Um well um traditional kitty cat. A very fat cat And it likes to sit like that. Okay. Okay. And your front scene, right? Would you like just to see um how it feels so that you have a little idea? Am I supposed to wipe off that? no. No, that's okay. No, okay. I don't know. We'll get to that later. Okay. What should I draw? Sneak. I'm going to draw snake. Oh okay. I hope the kitty cat is hungry because I don't like space. Yes, a project finance, Uh which of course we all have to think about when we design this thing. Um selling price is supposed to be twenty five euro Uh profit aim for the company is fifty million euro The market range unlimited meaning international. Okay. And the production cost should not exceed, hopefully should be less than twelve fifty euro Okay, that should keep everybody on their toes unchallenged. Mm-hmm. Profit. So these are all things of course to remember with the budget and when you design to materials, cost, etcetera. Now uh the discussion I guess is um does any uh one of you have experience with remote control Yeah I think that's because we we use them we use them, right? Every day. And um Um now having used in the remote control for years, does anybody already have like an idea, like things you didn't like with it, things you would like to change, things you would like to improve with this thing? You any first ideas? Would you like it to be smaller, bigger? Yeah. Have more have more buttons on it, or maybe clearly better marked buttons, you know, things like that. Yes, I I feel that all the remote should be very compact. Small, right. But those which we get here nowadays it's very long. Mm-hmm. And um and it should have multi purpose. Like uh the remote control which we use for T V it should uh it should be used f uh for some other purpose also, like controlling the uh temperature inside the house or for air conditioners or for heating system. So it should be a multi functional uh gadget that would uh um control all your household uh uh machines basically exactly uh at um twelve fifty euros per well who knows if we get a really good Really good designer, maybe we can do that. We certainly can try to I agree with her that to market something successfully it should do some more things. It should be something new. It should be s it should do something different than than just what we have. Now of course the other thing to think there is maybe the design. Yeah design should be yeah it should be different. All the almost all the time. Like trendy you know like earlier we saw maybe it should be something trendy, you know, maybe different colors or materials or you know. Um so yeah, shapes, right? You know, like kidney shape feels better in your hand or something. Okay. Friendly shape. Yeah. That would help. I think another thing that would help is um if it beeps when you clap. Because I think one of the big things that happens is people lose them. They can't find it. That is true. They put a newspaper or they put it behind a plant or we know whatever and and they w suddenly the phone rings and they want to turn the T V off and they say where the hell is my my remote control? Yeah. Well or yeah, or if it's really if it If it's really in a dark spot that it gives out a a sound or a signal flaw a light should blink. If lost uh signal Throw signal, you know. Yeah, maybe it should have a light so that we can we can just recognize where it is. Exactly. I mean just mean what I'm saying. what I'm saying. I'm just saying throw signal meaning just whether it's uh B B whether a light or do you think a good c um clue for that is that it would respond to a clap or respond to your voice or it would respond what what should you have to do to make it beeper blink? Okay, my my idea is maybe that the minute it's really hidden, in in other words if it's like in a dark spot uh meaning you know like a newspaper is on top, a sweater is on top or it's uh it's behind a plant, at that moment it's it's like it's like um what do you call it the light s sensors, you know. Okay in in that moment it has a sensor. Yes i i it gets a certain darkness, it g has a sensor and it gives out a signal. Whether that be a light signal or a beep, I mean that we can discuss that later, you know. Yeah. Yeah. And uh So the light sensor would activate the signal. That's right. You know, that would be right, you have to have some kind of sensor. And I I think uh voice or clapping that's not specific enough. Uh I know there are the lamps and stuff, you know, you can clap on and off, but I think they only work to a certain degree. But it could be someplace really obvious and you still wouldn't be able to find it. What within the case? Well because you're s because you're silly, because people are silly. Oh yeah, well but then those people they can't help everybody. Well like on top of your bookcase and you usually kept it on the coffee table. Um You know Okay, we have along. Yeah, we have to move along. But I think we have some good good points to start with here. Okay. Next meeting will be in 30 minutes. I think you all did you get uh notices on your computer for this? Okay, so we'll you got the notice. Um Uh the working design, I guess that's the function ID. Uh who is this? The industrial designer. Yeah. That's you? Yeah, it's functional yeah, exactly. Okay. So we looking for a working design when we come back. Uh working design, yeah. it's uh mainly technical functional design. And then the technical function you are the technical function so you're the working design. So you have a working design and then a functional design. And the marketing manager is coming up with some user requirement specification like friendliness and what we just discussed in general. That would be your idea. And of course price. That it that it that the price is a good price. Mm-hmm I mean the price is given but uh that was We have to justify that but price by having sufficient features to make it sell at that price. That's right. And you know, bespit you you will get specific um instructions for that. I think that's the end of the show. Yeah. So So um Um we have well we have a try two two two three minutes. Um any questions at this point or uh suggestions I think basically basically you will get instructions to work with. And if you have any questions uh uh I guess you can uh Okay, I think I have enough to think about to our next meeting. Mm-hmm. How about you people? yeah. Uh I think yeah. Okay. All right, well then uh we see you in about thirty minutes. And see what we can come up with. Okay, very good. Okay. Yes. So now we have to it I think we have to keep it here.",
   "track" : "meeting",
-  "wallSeconds" : 14.561446917
+  "wallSeconds" : 15.131352708
 }

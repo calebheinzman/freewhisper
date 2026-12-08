@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.14,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00140149",
+  "model" : "parakeet-ultra",
+  "rtfx" : 66.54359785887412,
+  "text" : "Yeah, one other little thing. I thought it might be handy to put a battery status display on it.",
+  "track" : "asr",
+  "wallSeconds" : 0.092270334
+}

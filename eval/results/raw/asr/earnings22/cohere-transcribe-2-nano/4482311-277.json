@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.019875,
+  "dataset" : "earnings22",
+  "id" : "4482311-277",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.866171311551906,
+  "text" : "Regarding, uh, selective retailing, uh, we, uh, were, uh, losing money last year. Now we are back to, uh, in the black.",
+  "track" : "asr",
+  "wallSeconds" : 0.475500625
+}

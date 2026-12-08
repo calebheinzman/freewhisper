@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.760125,
+  "dataset" : "earnings22",
+  "id" : "4482311-239",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.626697680173997,
+  "text" : "Uh, the performance was relatively stable, again, uh, for wine and spirits.",
+  "track" : "asr",
+  "wallSeconds" : 0.293484166
+}

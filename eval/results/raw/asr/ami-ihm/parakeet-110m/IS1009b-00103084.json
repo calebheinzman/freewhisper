@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 7.26,
   "dataset" : "ami-ihm",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "IS1009b-00103084",
   "model" : "parakeet-110m",
+  "rtfx" : 122.48831674884829,
+  "text" : "Yeah, a lot of times there's not a clock on the screen and you have to go somewhere, but you just want to look at the news for a minute. Yeah, that's that's good. The clock is good. Okay.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.059270959
 }

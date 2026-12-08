@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 2.665,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4446-2275-0030",
   "model" : "parakeet-110m",
+  "rtfx" : 76.97510538440719,
+  "text" : "Yes, Hilda, I know that he said simply.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.034621583
 }

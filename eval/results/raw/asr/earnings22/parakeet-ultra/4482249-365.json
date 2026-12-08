@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.3399375,
+  "dataset" : "earnings22",
+  "id" : "4482249-365",
+  "model" : "parakeet-ultra",
+  "rtfx" : 33.67258650866031,
+  "text" : "Second question deal with the CapEx.",
+  "track" : "asr",
+  "wallSeconds" : 0.069490875
+}

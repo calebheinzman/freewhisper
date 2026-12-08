@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.48,
+  "dataset" : "earnings22",
+  "id" : "4482249-241",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.841098083971982,
+  "text" : "Any, any color, any thoughts you can give, uh, at the moment would, would be useful.",
+  "track" : "asr",
+  "wallSeconds" : 0.325394459
+}

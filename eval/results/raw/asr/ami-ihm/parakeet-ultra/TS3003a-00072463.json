@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.5,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00072463",
+  "model" : "parakeet-ultra",
+  "rtfx" : 22.230441886942433,
+  "text" : "And I'm gonna draw in black.",
+  "track" : "asr",
+  "wallSeconds" : 0.067475042
+}

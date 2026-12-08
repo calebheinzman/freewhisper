@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.04,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00084120",
+  "model" : "parakeet-ultra",
+  "rtfx" : 31.56864455521428,
+  "text" : "And that's another",
+  "track" : "asr",
+  "wallSeconds" : 0.064621083
+}

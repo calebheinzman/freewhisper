@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.335,
+  "dataset" : "librispeech",
+  "id" : "5142-36586-0002",
+  "model" : "parakeet-ultra",
+  "rtfx" : 33.89420476306332,
+  "text" : "the variability of multiple parts,",
+  "track" : "asr",
+  "wallSeconds" : 0.068890833
+}

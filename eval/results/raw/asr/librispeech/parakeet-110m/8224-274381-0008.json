@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "8224-274381-0008",
   "model" : "parakeet-110m",
-  "rtfx" : 87.30815281866423,
-  "text" : "With these and some reinforcements of the Atholmen and MacDonald's, whom he had recalled, Montreuse fell suddenly upon Argyll's country, and let loose upon it all the rage of war , carrying off the cattle, burning the houses, and putting the inhabitants to the sword.",
+  "rtfx" : 311.52960217981627,
+  "text" : "With these and some reinforcements of the Atholmen and MacDonald's, whom he had recalled, Montreuse fell suddenly upon Argyll's country, and let loose upon it all the rage of war, carrying off the cattle, burning the houses, and putting the inhabitants to the sword",
   "track" : "asr",
-  "wallSeconds" : 0.240298292
+  "wallSeconds" : 0.067345125
 }

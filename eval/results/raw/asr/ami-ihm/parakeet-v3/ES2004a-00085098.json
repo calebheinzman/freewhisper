@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00085098",
   "model" : "parakeet-v3",
-  "rtfx" : 59.896970106848606,
+  "rtfx" : 84.93611107275036,
   "text" : "why everything's doing. 'Cause I mean menus on sort of new phones now they're sort of got all these s pictures and stuff which makes it fairly obvious what you're trying to do.",
   "track" : "asr",
-  "wallSeconds" : 0.182980875
+  "wallSeconds" : 0.129038166
 }

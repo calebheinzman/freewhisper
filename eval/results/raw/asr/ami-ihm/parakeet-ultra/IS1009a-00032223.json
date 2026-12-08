@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.85,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00032223",
+  "model" : "parakeet-ultra",
+  "rtfx" : 42.88815324921326,
+  "text" : "Right. Would you like like just to see um",
+  "track" : "asr",
+  "wallSeconds" : 0.066451917
+}

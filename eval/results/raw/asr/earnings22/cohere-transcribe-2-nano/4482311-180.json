@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.6600625,
+  "dataset" : "earnings22",
+  "id" : "4482311-180",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 23.534445995031643,
+  "text" : "organic growth 36%, um, uh",
+  "track" : "asr",
+  "wallSeconds" : 0.198010291
+}

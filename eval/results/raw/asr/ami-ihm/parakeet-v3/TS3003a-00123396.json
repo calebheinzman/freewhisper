@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00123396",
   "model" : "parakeet-v3",
-  "rtfx" : 20.589008714174405,
+  "rtfx" : 25.511858447555454,
   "text" : "The fledger. Hmm.",
   "track" : "asr",
-  "wallSeconds" : 0.097139208
+  "wallSeconds" : 0.078394916
 }

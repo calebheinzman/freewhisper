@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "4970-29095-0022",
   "model" : "parakeet-v3",
-  "rtfx" : 37.34580883466561,
+  "rtfx" : 57.63038166321958,
   "text" : "Is thee going to the yearly meeting, Ruth? asked one of the girls.",
   "track" : "asr",
-  "wallSeconds" : 0.127591292
+  "wallSeconds" : 0.082682083
 }

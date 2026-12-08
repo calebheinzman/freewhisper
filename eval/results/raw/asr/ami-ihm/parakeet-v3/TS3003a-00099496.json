@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00099496",
   "model" : "parakeet-v3",
-  "rtfx" : 16.717782926964183,
+  "rtfx" : 26.5912725879174,
   "text" : "Yeah, just a blank shape.",
   "track" : "asr",
-  "wallSeconds" : 0.101688125
+  "wallSeconds" : 0.06393075
 }

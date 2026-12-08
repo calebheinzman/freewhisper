@@ -61,8 +61,11 @@ struct MenuBarView: View {
     // MARK: Sections
 
     private var header: some View {
-        HStack(spacing: 8) {
+        HStack(alignment: .top, spacing: 8) {
+            // Pinned to the title line: centred, it drifted down between lines
+            // as the detail below grew to two.
             StatusDot(phase: coordinator.phase)
+                .padding(.top, 5)
             VStack(alignment: .leading, spacing: 1) {
                 Text(statusTitle)
                     .font(.system(size: 13, weight: .semibold))
@@ -71,6 +74,16 @@ struct MenuBarView: View {
                         .font(.system(size: 11))
                         .foregroundStyle(.secondary)
                         .monospacedDigit()
+                }
+                if let ending = recordingEnding {
+                    Text(ending)
+                        .font(.system(size: 11))
+                        .foregroundStyle(.secondary)
+                }
+                if let warning = shortRecordingWarning {
+                    Text(warning)
+                        .font(.system(size: 11))
+                        .foregroundStyle(.orange)
                 }
             }
             Spacer()
@@ -94,15 +107,21 @@ struct MenuBarView: View {
             Button {
                 coordinator.toggleRecording()
             } label: {
-                Label(
-                    coordinator.phase.isActive ? "Stop Recording" : "Start Recording",
-                    systemImage: coordinator.phase.isActive ? "stop.circle.fill" : "record.circle"
-                )
+                Label {
+                    Text(coordinator.phase.isActive ? "Stop Recording" : "Start Recording")
+                } icon: {
+                    // Red dot for record: in the panel's monochrome a ring read
+                    // as a radio button, a setting rather than an action.
+                    Image(systemName: coordinator.phase.isActive ? "stop.circle.fill" : "record.circle.fill")
+                        .foregroundStyle(coordinator.phase.isActive ? Color.primary : Color.red)
+                }
                 .frame(maxWidth: .infinity, alignment: .leading)
             }
             .disabled(!coordinator.permissions.isReadyToRecord && !coordinator.phase.isActive)
 
-            Toggle("Auto-detect meetings", isOn: $coordinator.autoDetectEnabled)
+            // Same word as Settings → Detection ("When a call starts"), which
+            // this is the shortcut for.
+            Toggle("Detect calls", isOn: $coordinator.autoDetectEnabled)
                 .toggleStyle(.switch)
                 .controlSize(.small)
                 .font(.system(size: 12))
@@ -181,7 +200,7 @@ struct MenuBarView: View {
         switch coordinator.phase {
         case .idle:
             (coordinator.permissions.isReadyToRecord && coordinator.models.defaultsAreReady)
-                ? (coordinator.autoDetectEnabled ? "Listening for meetings" : "Idle")
+                ? (coordinator.autoDetectEnabled ? "Listening for calls" : "Idle")
                 : "Setup needed"
         case .meetingDetected(let app, _):
             "\(app) detected"
@@ -207,7 +226,12 @@ struct MenuBarView: View {
             if !coordinator.models.defaultsAreReady {
                 return "Speech models not downloaded"
             }
-            return coordinator.autoDetectEnabled ? nil : "Auto-detect is off"
+            guard coordinator.autoDetectEnabled else { return "Call detection is off" }
+            // Always says what the next call will do — loudest under
+            // auto-record, when nobody is going to be asked.
+            return coordinator.autoRecordEnabled
+                ? "Records calls without asking"
+                : "Asks before recording a call"
         case .meetingDetected(_, let seconds):
             return seconds > 0 ? "Record this call? \(seconds)s" : "Record this call?"
         case .starting:
@@ -215,10 +239,37 @@ struct MenuBarView: View {
             // bare spinner with no explanation reads as a hang.
             return "Waiting for audio permission…"
         case .recording(let startedAt):
-            return Self.durationText(now.timeIntervalSince(startedAt))
+            let elapsed = Self.durationText(now.timeIntervalSince(startedAt))
+            // How it started, then (below) how it ends — the two questions
+            // anyone glancing at a red dot they didn't put there is asking.
+            return switch coordinator.recordingOrigin {
+            case .automatic: "\(elapsed) · started automatically"
+            case .acceptedPrompt, .manual, nil: "\(elapsed) · started by you"
+            }
         case .processing:
             return nil
         }
+    }
+
+    /// What will end the recording. A call-bound recording only ends with
+    /// the call while detection is running to notice that — switch detection
+    /// off mid-call and Stop is the only way out, so that is what this says.
+    private var recordingEnding: String? {
+        guard coordinator.phase.isRecording else { return nil }
+        if let app = coordinator.recordingOrigin?.app, coordinator.autoDetectEnabled {
+            return "Ends with the \(app) call"
+        }
+        return "Ends when you press Stop"
+    }
+
+    /// Only for a recording detection started on its own, and only until it
+    /// passes the keep threshold — after that, saying so is just noise.
+    private var shortRecordingWarning: String? {
+        guard case .recording(let startedAt) = coordinator.phase,
+              coordinator.recordingOrigin?.isAutomatic == true,
+              !AutoRecordPolicy.keeps(duration: now.timeIntervalSince(startedAt))
+        else { return nil }
+        return "Deleted if it stops before \(Int(AutoRecordPolicy.minimumKeptDuration / 60)) minutes"
     }
 
     private func openMeetingsWindow() {

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.279625,
+  "dataset" : "earnings22",
+  "id" : "4482249-510",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 27.175702951097207,
+  "text" : "um, what would prevent you from, from gaining market shares, uh, from 2023 to 2025?",
+  "track" : "asr",
+  "wallSeconds" : 0.341467708
+}

@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 4.7,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "6930-81414-0011",
   "model" : "parakeet-110m",
+  "rtfx" : 149.78090399914058,
+  "text" : "a feeling of freedom, and I was awake Where",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.031379167
 }

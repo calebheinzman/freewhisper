@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.815,
+  "dataset" : "librispeech",
+  "id" : "2961-961-0011",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.453392431055157,
+  "text" : "The genealogies which you have recited to us out of your own annals, Solon, are a mere children's story.",
+  "track" : "asr",
+  "wallSeconds" : 0.401729417
+}

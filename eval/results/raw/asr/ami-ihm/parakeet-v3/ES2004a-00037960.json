@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00037960",
   "model" : "parakeet-v3",
-  "rtfx" : 39.4786606634617,
+  "rtfx" : 55.60274065908708,
   "text" : "Okay, now I'm gonna have to change what it was originally gonna be because that looks like a beak now, so",
   "track" : "asr",
-  "wallSeconds" : 0.123611083
+  "wallSeconds" : 0.087765458
 }

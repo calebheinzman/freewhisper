@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "7176-88083-0023",
   "model" : "parakeet-v3",
-  "rtfx" : 58.84118876624888,
+  "rtfx" : 82.57499254064005,
   "text" : "He had a lot of line out, and the place was none too free for a long cast, but he was impatient to drop his flies again on the spot where the big fish was feeding.",
   "track" : "asr",
-  "wallSeconds" : 0.163915791
+  "wallSeconds" : 0.116802917
 }

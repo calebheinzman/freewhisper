@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.815,
+  "dataset" : "librispeech",
+  "id" : "8224-274384-0002",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 23.77071370668177,
+  "text" : "They informed the English Parliament of this unexpected incident, and assured them that they had entered into no private treaty with the King.",
+  "track" : "asr",
+  "wallSeconds" : 0.412903042
+}

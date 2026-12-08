@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00052105",
   "model" : "parakeet-v3",
-  "rtfx" : 31.97170802242623,
+  "rtfx" : 48.322349126461894,
   "text" : "Yeah, design should be yeah, it should be different. All the almost all the trained you know like",
   "track" : "asr",
-  "wallSeconds" : 0.136057792
+  "wallSeconds" : 0.090020458
 }

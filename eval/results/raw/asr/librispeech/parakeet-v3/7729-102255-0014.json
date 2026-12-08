@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "7729-102255-0014",
   "model" : "parakeet-v3",
-  "rtfx" : 43.06961497635035,
+  "rtfx" : 63.21365923136345,
   "text" : "The leaders of the conspiracy became distrustful of their power to crush the town",
   "track" : "asr",
-  "wallSeconds" : 0.1229405
+  "wallSeconds" : 0.083763542
 }

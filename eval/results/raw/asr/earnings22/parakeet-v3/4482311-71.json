@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-71",
   "model" : "parakeet-v3",
-  "rtfx" : 59.0816193243175,
+  "rtfx" : 85.42465101068757,
   "text" : "But you said I'm going to establish my um shop there and nowhere else.",
   "track" : "asr",
-  "wallSeconds" : 0.118142708
+  "wallSeconds" : 0.081710167
 }

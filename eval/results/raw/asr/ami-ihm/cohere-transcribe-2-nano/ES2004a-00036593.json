@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.91,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00036593",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 8.69919351598734,
+  "text" : "Because if you make a dog, it should,",
+  "track" : "asr",
+  "wallSeconds" : 0.219560583
+}

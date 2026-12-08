@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.11,
+  "dataset" : "librispeech",
+  "id" : "121-127105-0004",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.426253129229693,
+  "text" : "The story's written.",
+  "track" : "asr",
+  "wallSeconds" : 0.184662459
+}

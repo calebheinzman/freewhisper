@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-123",
   "model" : "parakeet-v3",
-  "rtfx" : 34.28171848392383,
+  "rtfx" : 51.66559031848207,
   "text" : "Well um Shumir needs no introduction.",
   "track" : "asr",
-  "wallSeconds" : 0.107347667
+  "wallSeconds" : 0.0712285
 }

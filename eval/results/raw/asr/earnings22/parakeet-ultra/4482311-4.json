@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.440125,
+  "dataset" : "earnings22",
+  "id" : "4482311-4",
+  "model" : "parakeet-ultra",
+  "rtfx" : 52.968461029724594,
+  "text" : "It's a very pleasant meeting.",
+  "track" : "asr",
+  "wallSeconds" : 0.064946667
+}

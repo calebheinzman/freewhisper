@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-2",
   "model" : "parakeet-v3",
-  "rtfx" : 21.325191472418695,
+  "rtfx" : 33.11489929309085,
   "text" : "I apologize for being on Zoom.",
   "track" : "asr",
-  "wallSeconds" : 0.106921666
+  "wallSeconds" : 0.068854958
 }

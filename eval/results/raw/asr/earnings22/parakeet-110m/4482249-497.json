@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 9.1599375,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482249-497",
   "model" : "parakeet-110m",
+  "rtfx" : 196.09335905827447,
+  "text" : "And therefore, it's a good visibility , but I wouldn't say that this five hundred is, as I said, a scientifically precise number.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.046712125
 }

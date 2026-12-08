@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.9800625,
+  "dataset" : "earnings22",
+  "id" : "4482311-92",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 24.264257227961977,
+  "text" : "Extraordinary success in 2021, the Sauvage Line become the world's leading fragrance, not just for men, but also beating all the existing women's.",
+  "track" : "asr",
+  "wallSeconds" : 0.493732917
+}

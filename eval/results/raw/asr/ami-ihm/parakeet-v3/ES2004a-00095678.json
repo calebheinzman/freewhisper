@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00095678",
   "model" : "parakeet-v3",
-  "rtfx" : 16.498508788628722,
+  "rtfx" : 25.054534222304916,
   "text" : "Yeah, but it might have been a good thing.",
   "track" : "asr",
-  "wallSeconds" : 0.110313
+  "wallSeconds" : 0.072641542
 }

@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "5683-32866-0005",
   "model" : "parakeet-v3",
-  "rtfx" : 35.996565221862824,
+  "rtfx" : 55.133479475090844,
   "text" : "and he made a little dip of his cane towards Brandon Hall, over his shoulder.",
   "track" : "asr",
-  "wallSeconds" : 0.127512166
+  "wallSeconds" : 0.0832525
 }

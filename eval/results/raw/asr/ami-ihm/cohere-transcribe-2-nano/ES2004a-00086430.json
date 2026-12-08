@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.44,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00086430",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.520330015619418,
+  "text" : "I don't know. I don't know how. I don't like the, you know, the new phones that are kind of got a Windows based running system.",
+  "track" : "asr",
+  "wallSeconds" : 0.47937125
+}

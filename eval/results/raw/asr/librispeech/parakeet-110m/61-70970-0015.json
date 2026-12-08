@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 8.415,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "61-70970-0015",
   "model" : "parakeet-110m",
+  "rtfx" : 55.14141249495233,
+  "text" : "Will, cried he softly, and Stutley, who had chosen his couch across the door of his young master's chamber, sprang up at once in answer.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.152607625
 }

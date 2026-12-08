@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 9.06,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "1089-134691-0016",
   "model" : "parakeet-110m",
+  "rtfx" : 215.56416067381647,
+  "text" : "They were voyaging across the deserts of the sky, a host of nomads on the march, voyaging high over Ireland westward bound.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.04202925
 }

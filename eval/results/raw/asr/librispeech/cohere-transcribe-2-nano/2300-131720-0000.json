@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.08,
+  "dataset" : "librispeech",
+  "id" : "2300-131720-0000",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.62424310461092,
+  "text" : "The Paris plant, like that at the Crystal Palace, was a temporary exhibit.",
+  "track" : "asr",
+  "wallSeconds" : 0.32513575
+}

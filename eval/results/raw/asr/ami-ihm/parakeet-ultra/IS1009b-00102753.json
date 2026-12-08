@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.39,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00102753",
+  "model" : "parakeet-ultra",
+  "rtfx" : 45.04599255635569,
+  "text" : "Yeah, you're sitting there already, maybe you have no other",
+  "track" : "asr",
+  "wallSeconds" : 0.075256417
+}

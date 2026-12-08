@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.4400625,
+  "dataset" : "earnings22",
+  "id" : "4482311-244",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.96475534318881,
+  "text" : "And selective retailing, of course, all in all, we're, uh, in the red at -18%. But, uh, Q four is, uh, reaching, uh, is getting back to the levels of, uh, twenty nineteen.",
+  "track" : "asr",
+  "wallSeconds" : 0.636805917
+}

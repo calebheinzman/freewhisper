@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.46,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00009559",
+  "model" : "parakeet-ultra",
+  "rtfx" : 23.564334069820994,
+  "text" : "You're a participant for",
+  "track" : "asr",
+  "wallSeconds" : 0.061958042
+}

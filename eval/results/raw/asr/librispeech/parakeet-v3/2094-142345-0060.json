@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "2094-142345-0060",
   "model" : "parakeet-v3",
-  "rtfx" : 23.444537551652168,
+  "rtfx" : 34.924612067461254,
   "text" : "Oh, I've no doubt. It's in capital order.",
   "track" : "asr",
-  "wallSeconds" : 0.115591958
+  "wallSeconds" : 0.077595708
 }

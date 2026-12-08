@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.78,
+  "dataset" : "earnings22",
+  "id" : "4482311-128",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 12.197467325782114,
+  "text" : "There was the Diffie, uh, watch.",
+  "track" : "asr",
+  "wallSeconds" : 0.227916167
+}

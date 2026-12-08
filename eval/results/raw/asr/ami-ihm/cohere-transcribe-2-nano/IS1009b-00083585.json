@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.51,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00083585",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 14.191796514210939,
+  "text" : "Yeah, well, yeah, well, that has been that has been eliminated. So that's, that's unfortunately a mute point now, mm-hmm.",
+  "track" : "asr",
+  "wallSeconds" : 0.458715709
+}

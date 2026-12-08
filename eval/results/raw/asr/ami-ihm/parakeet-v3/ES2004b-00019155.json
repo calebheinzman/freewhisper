@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004b-00019155",
   "model" : "parakeet-v3",
-  "rtfx" : 16.909656843257874,
+  "rtfx" : 26.494328791626597,
   "text" : "Want to have to press all F eight.",
   "track" : "asr",
-  "wallSeconds" : 0.104673916
+  "wallSeconds" : 0.06680675
 }

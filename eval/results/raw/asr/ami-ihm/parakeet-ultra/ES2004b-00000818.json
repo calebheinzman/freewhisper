@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.62,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004b-00000818",
+  "model" : "parakeet-ultra",
+  "rtfx" : 35.35617384447151,
+  "text" : "It's up there, but the screen's black.",
+  "track" : "asr",
+  "wallSeconds" : 0.074103041
+}

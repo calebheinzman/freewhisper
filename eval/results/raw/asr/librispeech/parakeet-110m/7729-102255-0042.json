@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 9.225,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "7729-102255-0042",
   "model" : "parakeet-110m",
+  "rtfx" : 155.12816377794204,
+  "text" : "Relocated Footnote Governor Robinson, being on his way east, the steamboat on which he was travelling, stopped at Lexington, Missouri",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.059466958
 }

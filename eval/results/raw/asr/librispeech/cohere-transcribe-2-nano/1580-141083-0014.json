@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.855,
+  "dataset" : "librispeech",
+  "id" : "1580-141083-0014",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.445707058052385,
+  "text" : "To the best of my belief, they were rolled up.",
+  "track" : "asr",
+  "wallSeconds" : 0.2494385
+}

@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00138219",
   "model" : "parakeet-v3",
-  "rtfx" : 23.069885000439985,
+  "rtfx" : 37.62531685842437,
   "text" : "Yeah. No, uh I I would I mean uh",
   "track" : "asr",
-  "wallSeconds" : 0.117902625
+  "wallSeconds" : 0.07229175
 }

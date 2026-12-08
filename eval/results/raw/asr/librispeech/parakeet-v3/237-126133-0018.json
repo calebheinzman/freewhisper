@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "237-126133-0018",
   "model" : "parakeet-v3",
-  "rtfx" : 31.50411976950832,
+  "rtfx" : 48.467704471278886,
   "text" : "Don't mind it, Polly, whispered Jasper. Twasn't her fault.",
   "track" : "asr",
-  "wallSeconds" : 0.129983
+  "wallSeconds" : 0.08448925
 }

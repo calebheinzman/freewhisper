@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00197287",
   "model" : "parakeet-v3",
-  "rtfx" : 23.747054217649854,
+  "rtfx" : 36.52705537265322,
   "text" : "Five minutes, that was I guess that that's the old message.",
   "track" : "asr",
-  "wallSeconds" : 0.113277208
+  "wallSeconds" : 0.073644042
 }

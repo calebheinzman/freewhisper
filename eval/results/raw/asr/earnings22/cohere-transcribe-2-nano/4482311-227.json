@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.3001875,
+  "dataset" : "earnings22",
+  "id" : "4482311-227",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.182749156043002,
+  "text" : "And even then, even then, we're looking at travel retail as, uh, Mr.",
+  "track" : "asr",
+  "wallSeconds" : 0.327520834
+}

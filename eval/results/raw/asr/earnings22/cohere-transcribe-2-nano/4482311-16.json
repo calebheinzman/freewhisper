@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.3400625,
+  "dataset" : "earnings22",
+  "id" : "4482311-16",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 26.091963521939576,
+  "text" : "And Sephora, that was, um, quite, uh, affected during the course of the year 2021, uh, rebounded well last year.",
+  "track" : "asr",
+  "wallSeconds" : 0.396293
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.54,
+  "dataset" : "librispeech",
+  "id" : "7729-102255-0010",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.150868830681354,
+  "text" : "Of the lynchings, the mobs, and the murders, it would be impossible, except in a very extended work, to note the frequent and atrocious details.",
+  "track" : "asr",
+  "wallSeconds" : 0.497933958
+}

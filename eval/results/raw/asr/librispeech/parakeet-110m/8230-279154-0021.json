@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 6.56,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "8230-279154-0021",
   "model" : "parakeet-110m",
+  "rtfx" : 124.39644730573129,
+  "text" : "Remembering has to be a present occurrence in some way resembling, or related to what is remembered.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.052734625
 }

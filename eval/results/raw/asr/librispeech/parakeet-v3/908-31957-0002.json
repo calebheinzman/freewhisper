@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "908-31957-0002",
   "model" : "parakeet-v3",
-  "rtfx" : 37.486499968766466,
+  "rtfx" : 64.0508127533325,
   "text" : "I did not wrong myself so, but I placed a wrong on thee.",
   "track" : "asr",
-  "wallSeconds" : 0.127779334
+  "wallSeconds" : 0.074784375
 }

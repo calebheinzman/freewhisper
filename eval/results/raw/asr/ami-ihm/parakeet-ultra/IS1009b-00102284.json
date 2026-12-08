@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.45,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00102284",
+  "model" : "parakeet-ultra",
+  "rtfx" : 35.46219089236565,
+  "text" : "Because the clock could be really friendly.",
+  "track" : "asr",
+  "wallSeconds" : 0.069087666
+}

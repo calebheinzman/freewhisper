@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.3399375,
+  "dataset" : "earnings22",
+  "id" : "4482249-365",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.346311396991487,
+  "text" : "Second question deal with the capex.",
+  "track" : "asr",
+  "wallSeconds" : 0.206228916
+}

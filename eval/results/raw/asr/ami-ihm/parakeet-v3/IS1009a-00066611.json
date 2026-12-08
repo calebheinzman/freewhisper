@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00066611",
   "model" : "parakeet-v3",
-  "rtfx" : 10.359219172659566,
+  "rtfx" : 16.98268809270092,
   "text" : "Because you're silly.",
   "track" : "asr",
-  "wallSeconds" : 0.100393667
+  "wallSeconds" : 0.061238833
 }

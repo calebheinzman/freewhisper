@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.1200625,
+  "dataset" : "earnings22",
+  "id" : "4482311-99",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.771318132766034,
+  "text" : "and many, uh, perfume successes with its haute parfumerie, um, l'art et la matière, and aqua allegoria.",
+  "track" : "asr",
+  "wallSeconds" : 0.464834625
+}

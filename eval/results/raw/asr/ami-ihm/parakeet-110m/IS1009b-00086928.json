@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 5.35,
   "dataset" : "ami-ihm",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "IS1009b-00086928",
   "model" : "parakeet-110m",
+  "rtfx" : 115.94056162995005,
+  "text" : "Is the budget we're looking at if you build one mold, I don't think that's going to make a big difference whether it's going to be square or",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.046144334
 }

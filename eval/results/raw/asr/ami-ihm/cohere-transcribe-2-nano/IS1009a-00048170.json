@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.64,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00048170",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 13.30509924076971,
+  "text" : "temperature inside the house or for air",
+  "track" : "asr",
+  "wallSeconds" : 0.198420166
+}

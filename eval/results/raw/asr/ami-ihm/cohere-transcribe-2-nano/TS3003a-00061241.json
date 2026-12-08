@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.27,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00061241",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.182878760653757,
+  "text" : "You've got no text tool, no,",
+  "track" : "asr",
+  "wallSeconds" : 0.222923208
+}

@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "237-134500-0010",
   "model" : "parakeet-v3",
-  "rtfx" : 29.052784750143104,
+  "rtfx" : 49.69268587723295,
   "text" : "It's exciting to see everything growing so fast, and to get the grass cut.",
   "track" : "asr",
-  "wallSeconds" : 0.137508333
+  "wallSeconds" : 0.080394125
 }

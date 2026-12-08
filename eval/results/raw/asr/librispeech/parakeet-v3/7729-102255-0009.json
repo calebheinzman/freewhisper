@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "7729-102255-0009",
   "model" : "parakeet-v3",
-  "rtfx" : 74.10176316082347,
-  "text" : "All dissent, all noncompliance, all hesitation, all mere silence even, were in their stronghold towns, like Leavenworth, branded as abolitionism, declared to be hostility to the public welfare, and punished with proscription, personal violence, expulsion, and frequently death",
+  "rtfx" : 89.26308074940279,
+  "text" : "All dissent, all noncompliance, all hesitation, all mere silence even, were in their stronghold towns, like Leavenworth, branded as abolitionism, declared to be hostility to the public welfare, and punished with proscription, personal violence, expulsion, and frequently death.",
   "track" : "asr",
-  "wallSeconds" : 0.250466375
+  "wallSeconds" : 0.207924708
 }

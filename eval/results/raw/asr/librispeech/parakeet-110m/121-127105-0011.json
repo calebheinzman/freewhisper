@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 5.78,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "121-127105-0011",
   "model" : "parakeet-110m",
+  "rtfx" : 132.77932042487086,
+  "text" : "She was the most agreeable woman I've ever known in her position. She would have been worthy of any whatever",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.043530875
 }

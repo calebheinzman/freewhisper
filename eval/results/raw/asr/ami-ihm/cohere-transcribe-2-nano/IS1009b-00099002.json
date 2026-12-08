@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.56,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00099002",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 8.86835387676539,
+  "text" : "Yeah, shapes also different. You know, like the a tribe.",
+  "track" : "asr",
+  "wallSeconds" : 0.288666875
+}

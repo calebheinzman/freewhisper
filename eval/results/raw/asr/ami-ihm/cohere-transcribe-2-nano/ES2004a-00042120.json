@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.35,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00042120",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 14.865495028181003,
+  "text" : "Yeah, and, uh, I'll have to think on the spot of, uh, things that it is, um,",
+  "track" : "asr",
+  "wallSeconds" : 0.359893834
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.68,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00082937",
+  "model" : "parakeet-ultra",
+  "rtfx" : 59.01794368696974,
+  "text" : "Yeah. My granddad's actually better than me at using teletech, so",
+  "track" : "asr",
+  "wallSeconds" : 0.079297917
+}

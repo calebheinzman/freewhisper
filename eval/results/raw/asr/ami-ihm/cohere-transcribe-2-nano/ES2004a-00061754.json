@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.05,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00061754",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 9.04625616871379,
+  "text" : "Okay, pretty huge margin. Half.",
+  "track" : "asr",
+  "wallSeconds" : 0.226613083
+}

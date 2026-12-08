@@ -30,6 +30,49 @@ enum AppPhase: Equatable {
     }
 }
 
+/// What detection does when a call starts.
+enum DetectionMode: String, CaseIterable, Identifiable {
+    case off, ask, record
+
+    var id: Self { self }
+
+    var title: String {
+        switch self {
+        case .off: "Do nothing"
+        case .ask: "Ask before recording"
+        case .record: "Record automatically"
+        }
+    }
+}
+
+/// Why a recording is running, which decides what ends it and whether it
+/// survives being short.
+enum RecordingOrigin: Equatable {
+    /// The user pressed Start. Only the user stops it, and it is always kept.
+    case manual
+    /// The user clicked Record on the detection panel for this app's call.
+    case acceptedPrompt(app: String)
+    /// Detection started it with no prompt, under the auto-record setting.
+    /// Deleted on stop if shorter than `AutoRecordPolicy.minimumKeptDuration`.
+    case automatic(app: String)
+
+    /// Both detection paths are about *that* call, so that call ending is
+    /// where the recording belongs. A manual Start is never ours to end.
+    var endsWithCall: Bool { self != .manual }
+
+    var isAutomatic: Bool {
+        if case .automatic = self { return true }
+        return false
+    }
+
+    var app: String? {
+        switch self {
+        case .manual: nil
+        case .acceptedPrompt(let app), .automatic(let app): app
+        }
+    }
+}
+
 @Observable
 @MainActor
 final class AppCoordinator {
@@ -55,10 +98,10 @@ final class AppCoordinator {
     @ObservationIgnored private var pendingMeeting: DetectedMeeting?
     /// Meetings the user declined, so we don't re-prompt for the same call.
     @ObservationIgnored private var declinedMeetingKey: String?
-    /// True when this recording is bound to a detected call — the user answered
-    /// the prompt about *that* call, so that call ending is where the recording
-    /// belongs. A manually started recording is never stopped automatically.
-    @ObservationIgnored private var recordingFollowsDetectedCall = false
+    /// How the current recording began, or nil when nothing is recording.
+    /// Observed, not just bookkeeping: the menu bar uses it to say why it is
+    /// recording and what will end it.
+    private(set) var recordingOrigin: RecordingOrigin?
 
     /// Master switch. Off means we never auto-start, never listen for meetings,
     /// and the menu bar says so plainly.
@@ -70,6 +113,39 @@ final class AppCoordinator {
     }
 
     private static let autoDetectKey = SettingsKeys.autoDetect
+
+    /// Record detected calls straight away instead of asking. Depends on
+    /// detection, so turning it on turns detection on too — a switch that
+    /// silently does nothing is worse than one that pulls its prerequisite in.
+    var autoRecordEnabled: Bool {
+        didSet {
+            UserDefaults.standard.set(autoRecordEnabled, forKey: SettingsKeys.autoRecord)
+            if autoRecordEnabled, !autoDetectEnabled { autoDetectEnabled = true }
+            Log.detection.notice("auto-record \(self.autoRecordEnabled ? "on" : "off", privacy: .public)")
+        }
+    }
+
+    /// Both switches as the one three-way choice Settings shows. Reading it
+    /// never contradicts the menu bar's quick toggle: with detection off, the
+    /// auto-record preference is kept but reported as `.off`, and turning
+    /// detection back on picks it up again.
+    var detectionMode: DetectionMode {
+        get {
+            guard autoDetectEnabled else { return .off }
+            return autoRecordEnabled ? .record : .ask
+        }
+        set {
+            switch newValue {
+            case .off:
+                autoDetectEnabled = false
+            case .ask:
+                autoRecordEnabled = false
+                autoDetectEnabled = true
+            case .record:
+                autoRecordEnabled = true
+            }
+        }
+    }
 
     /// Which speech model meetings use. Read here rather than passed in so
     /// the setting applies to auto-transcription as well as manual runs.
@@ -93,12 +169,16 @@ final class AppCoordinator {
     init() {
         SettingsKeys.registerDefaults()
         autoDetectEnabled = UserDefaults.standard.bool(forKey: Self.autoDetectKey)
+        autoRecordEnabled = UserDefaults.standard.bool(forKey: SettingsKeys.autoRecord)
     }
 
     func onAppear() async {
         await permissions.refresh()
         reloadMeetings()
-        Log.app.info("FreeWhisper ready; auto-detect=\(self.autoDetectEnabled, privacy: .public)")
+        Log.app.info("""
+            FreeWhisper ready; auto-detect=\(self.autoDetectEnabled, privacy: .public) \
+            auto-record=\(self.autoRecordEnabled, privacy: .public)
+            """)
     }
 
     @ObservationIgnored private var hasStarted = false
@@ -216,7 +296,11 @@ final class AppCoordinator {
     private func handle(_ event: MeetingDetector.Event) {
         switch event {
         case .meetingStarted(let meeting):
-            askAbout(meeting)
+            if autoRecordEnabled {
+                autoRecord(meeting)
+            } else {
+                askAbout(meeting)
+            }
         case .meetingEnded(let meeting):
             dismissPrompt()
             // `declinedMeetingKey` is deliberately not cleared here. An app that
@@ -228,11 +312,30 @@ final class AppCoordinator {
             //
             // Only stop what the prompt started. If the user hit Start
             // themselves, it is not ours to end.
-            if phase.isRecording, recordingFollowsDetectedCall {
+            if phase.isRecording, recordingOrigin?.endsWithCall == true {
                 Log.detection.notice("\(meeting.displayName, privacy: .public) ended; stopping recording")
                 stopRecording()
             }
         }
+    }
+
+    /// The auto-record path: no panel, no question. The call ending stops it,
+    /// exactly as if the user had clicked Record on the prompt, and
+    /// `stopRecording` throws it away if it turns out too short to be a meeting.
+    private func autoRecord(_ meeting: DetectedMeeting) {
+        guard !phase.isActive, session == nil, !isStarting else {
+            Log.detection.info("not auto-recording \(meeting.displayName, privacy: .public): already recording")
+            return
+        }
+        // A prompt left over from before the setting was turned on would now be
+        // asking about a call that is already being recorded.
+        dismissPrompt()
+        Log.detection.notice("auto-recording \(meeting.displayName, privacy: .public)")
+        startRecording(
+            detectedApp: meeting.app.displayName,
+            meetingKind: meeting.app.kind.rawValue,
+            origin: .automatic(app: meeting.app.displayName)
+        )
     }
 
     private func askAbout(_ meeting: DetectedMeeting) {
@@ -318,7 +421,7 @@ final class AppCoordinator {
         startRecording(
             detectedApp: meeting.app.displayName,
             meetingKind: meeting.app.kind.rawValue,
-            stopWhenCallEnds: true
+            origin: .acceptedPrompt(app: meeting.app.displayName)
         )
     }
 
@@ -373,14 +476,10 @@ final class AppCoordinator {
     func startRecording(
         detectedApp: String? = nil,
         meetingKind: String? = nil,
-        /// Whether detection should stop this recording when the call ends.
-        /// True only for a recording started from the detection panel: the user
-        /// answered a question about *that* call, so that call ending is where
-        /// the recording belongs. A manual Start is never ours to end.
-        stopWhenCallEnds: Bool = false
+        origin: RecordingOrigin = .manual
     ) {
         guard session == nil, !isStarting else { return }
-        recordingFollowsDetectedCall = stopWhenCallEnds
+        recordingOrigin = origin
         lastError = nil
         isStarting = true
         phase = .starting
@@ -406,6 +505,7 @@ final class AppCoordinator {
             } catch {
                 self.isStarting = false
                 self.phase = .idle
+                self.recordingOrigin = nil
                 self.lastError = error.localizedDescription
                 Log.app.error("could not start recording: \(error.localizedDescription, privacy: .public)")
             }
@@ -417,17 +517,45 @@ final class AppCoordinator {
         stopStatusPolling()
 
         let metadata = session.stop()
+        let wasAutoStarted = recordingOrigin?.isAutomatic == true
         self.session = nil
-        recordingFollowsDetectedCall = false
+        recordingOrigin = nil
         status = RecordingStatus()
         phase = .idle
-        reloadMeetings()
 
         Log.app.info("recording finished: \(metadata.id, privacy: .public)")
+
+        if wasAutoStarted, !AutoRecordPolicy.keeps(duration: metadata.duration) {
+            discardShortRecording(metadata)
+            return
+        }
+
+        reloadMeetings()
 
         if autoTranscribe {
             transcribeInBackground(meetingID: metadata.id)
         }
+    }
+
+    /// An auto-started recording too short to be a meeting: gone, audio and
+    /// all, before anything spends a minute transcribing it.
+    private func discardShortRecording(_ metadata: MeetingMetadata) {
+        do {
+            try store.delete(id: metadata.id)
+            Log.app.notice("""
+                discarded auto-recording \(metadata.id, privacy: .public): \
+                \(Int(metadata.duration), privacy: .public)s is under the \
+                \(Int(AutoRecordPolicy.minimumKeptDuration), privacy: .public)s minimum
+                """)
+        } catch {
+            // Left on disk is the safe failure: it shows up in the list and the
+            // user can delete it by hand.
+            Log.app.error("""
+                could not discard short auto-recording \(metadata.id, privacy: .public): \
+                \(error.localizedDescription, privacy: .public)
+                """)
+        }
+        reloadMeetings()
     }
 
     /// Transcribe after the call ends rather than during it. Whisper on a

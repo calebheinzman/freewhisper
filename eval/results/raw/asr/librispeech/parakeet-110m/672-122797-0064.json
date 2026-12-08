@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "672-122797-0064",
   "model" : "parakeet-110m",
-  "rtfx" : 78.37826610819526,
+  "rtfx" : 250.99323958667347,
   "text" : "At last the little mice stayed away also, and the tree sighed After all, it was very pleasant when the sleek little mice sat round me and listened to what I told them",
   "track" : "asr",
-  "wallSeconds" : 0.194824417
+  "wallSeconds" : 0.060838292
 }

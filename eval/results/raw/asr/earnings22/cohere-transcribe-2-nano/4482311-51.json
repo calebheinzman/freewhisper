@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.820125,
+  "dataset" : "earnings22",
+  "id" : "4482311-51",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 26.681530966444722,
+  "text" : "success, uh, credit where credit is due, first and foremost. Louis Vuitton, remarkable performance, uh, buoyed by regular ongoing innovation.",
+  "track" : "asr",
+  "wallSeconds" : 0.44300775
+}

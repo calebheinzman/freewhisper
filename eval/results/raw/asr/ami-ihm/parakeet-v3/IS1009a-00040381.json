@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00040381",
   "model" : "parakeet-v3",
-  "rtfx" : 65.64634513417768,
+  "rtfx" : 95.16384738756388,
   "text" : "So these are all things of course to remember with the budget and when you design to materials, cost, et cetera.",
   "track" : "asr",
-  "wallSeconds" : 0.134965625
+  "wallSeconds" : 0.093102583
 }

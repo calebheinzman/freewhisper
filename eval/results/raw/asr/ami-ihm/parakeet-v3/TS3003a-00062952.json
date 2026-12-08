@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00062952",
   "model" : "parakeet-v3",
-  "rtfx" : 68.17812679803461,
+  "rtfx" : 98.35581696995234,
   "text" : "Okay. This is typically uh undo action, I think. Yeah. Pen.",
   "track" : "asr",
-  "wallSeconds" : 0.118513083
+  "wallSeconds" : 0.082150708
 }

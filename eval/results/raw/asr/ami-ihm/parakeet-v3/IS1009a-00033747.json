@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00033747",
   "model" : "parakeet-v3",
-  "rtfx" : 21.65125935652658,
+  "rtfx" : 36.011453442767476,
   "text" : "What should I do?",
   "track" : "asr",
-  "wallSeconds" : 0.09976325
+  "wallSeconds" : 0.059980917
 }

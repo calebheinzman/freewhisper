@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 5.295,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "7729-102255-0014",
   "model" : "parakeet-110m",
+  "rtfx" : 146.40333457856812,
+  "text" : "The leaders of the conspiracy became distrustful of their power to crush the town,",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.036167209
 }

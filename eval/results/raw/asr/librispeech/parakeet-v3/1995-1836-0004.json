@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "1995-1836-0004",
   "model" : "parakeet-v3",
-  "rtfx" : 100.34024991113702,
-  "text" : "As she awaited her guest, she surveyed the table with both satisfaction and disquietude, for her social functions were few. To night there were, she checked them off on her fingers, Sir James Crichton, the rich English manufacturer, and Lady Crichton, Mr. and Mrs. Vanderpool, Mr. Harry Cresswell and his sister, John Taylor and his sister, and Mr. Charles Smith, whom the evening papers mentioned as likely to be United States Senator from New Jersey, a selection of guests that had been determined unknown to the hostess by the meeting of cotton interests earlier in the day",
+  "rtfx" : 115.44640368366288,
+  "text" : "As she awaited her guest, she surveyed the table with both satisfaction and disquietude, for her social functions were few. To night there were, she checked them off on her fingers, Sir James Crichton, the rich English manufacturer, and Lady Crichton, mister and Mrs. Vanderpool, Mr Harry Creswell and his sister, John Taylor and his sister, and Mr Charles Smith, whom the evening papers mentioned as likely to be United States Senator from New Jersey, a selection of guests that had been determined unknown to the hostess by the meeting of cotton interests earlier in the day.",
   "track" : "asr",
-  "wallSeconds" : 0.337950125
+  "wallSeconds" : 0.293729375
 }

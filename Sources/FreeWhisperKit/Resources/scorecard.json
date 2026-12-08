@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2026-08-27",
-  "measuredOn": "Apple M1 Max, 32 GB, macOS 26.5.1",
+  "generatedAt": "2026-12-08",
+  "measuredOn": "Apple M1 Max, 32 GB, macOS 26.6.2",
   "models": {
+    "cohere-transcribe-2-nano": {
+      "asr": {
+        "accuracy": 0.894,
+        "speed": 17.13,
+        "speedUnit": "realtimeFactor",
+        "track": "asr"
+      },
+      "meeting": {
+        "accuracy": 0.454,
+        "speed": 20.81,
+        "speedUnit": "realtimeFactor",
+        "track": "meeting"
+      }
+    },
     "distil-whisper-large-v3": {
       "asr": {
         "accuracy": 0.818,
@@ -18,28 +32,42 @@
     },
     "parakeet-110m": {
       "asr": {
-        "accuracy": 0.084,
-        "speed": 74.62,
+        "accuracy": 0.855,
+        "speed": 152.4,
         "speedUnit": "realtimeFactor",
         "track": "asr"
       },
       "meeting": {
-        "accuracy": 0.592,
-        "speed": 79.58,
+        "accuracy": 0.597,
+        "speed": 100.77,
+        "speedUnit": "realtimeFactor",
+        "track": "meeting"
+      }
+    },
+    "parakeet-ultra": {
+      "asr": {
+        "accuracy": 0.892,
+        "speed": 67.36,
+        "speedUnit": "realtimeFactor",
+        "track": "asr"
+      },
+      "meeting": {
+        "accuracy": 0.623,
+        "speed": 63.59,
         "speedUnit": "realtimeFactor",
         "track": "meeting"
       }
     },
     "parakeet-v3": {
       "asr": {
-        "accuracy": 0.875,
-        "speed": 44.47,
+        "accuracy": 0.88,
+        "speed": 65.62,
         "speedUnit": "realtimeFactor",
         "track": "asr"
       },
       "meeting": {
-        "accuracy": 0.61,
-        "speed": 61.21,
+        "accuracy": 0.619,
+        "speed": 60.81,
         "speedUnit": "realtimeFactor",
         "track": "meeting"
       }

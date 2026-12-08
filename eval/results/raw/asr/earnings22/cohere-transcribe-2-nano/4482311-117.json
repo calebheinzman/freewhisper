@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.58,
+  "dataset" : "earnings22",
+  "id" : "4482311-117",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.361934553259896,
+  "text" : "Watch, um, wonderful watch. It's, uh, so successful that it's difficult to, to find.",
+  "track" : "asr",
+  "wallSeconds" : 0.358350041
+}

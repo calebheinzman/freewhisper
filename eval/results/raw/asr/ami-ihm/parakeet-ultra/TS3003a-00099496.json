@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.7,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00099496",
+  "model" : "parakeet-ultra",
+  "rtfx" : 26.623894284221066,
+  "text" : "Yeah, just a blank shape.",
+  "track" : "asr",
+  "wallSeconds" : 0.063852417
+}

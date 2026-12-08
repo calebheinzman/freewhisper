@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "260-123286-0026",
   "model" : "parakeet-v3",
-  "rtfx" : 48.068903490060755,
+  "rtfx" : 74.48233329496169,
   "text" : "Two monsters only were creating all this commotion, and before my eyes are two reptiles of the primitive world",
   "track" : "asr",
-  "wallSeconds" : 0.144376083
+  "wallSeconds" : 0.093176458
 }

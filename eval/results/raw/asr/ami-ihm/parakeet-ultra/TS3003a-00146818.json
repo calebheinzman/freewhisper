@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.21,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00146818",
+  "model" : "parakeet-ultra",
+  "rtfx" : 94.51171180268588,
+  "text" : "Okay, then I'll meet you in about a half an hour, I think. Okay. So good luck.",
+  "track" : "asr",
+  "wallSeconds" : 0.086867541
+}

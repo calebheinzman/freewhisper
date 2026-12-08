@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.38,
+  "dataset" : "earnings22",
+  "id" : "4482311-100",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.81803802804944,
+  "text" : "Other smaller brands such as Givenchy, Benefit, Fresh, Maison, Curjan, Aqua Departement.",
+  "track" : "asr",
+  "wallSeconds" : 0.4299195
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 14.56,
+  "dataset" : "librispeech",
+  "id" : "8230-279154-0013",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 20.105237191004136,
+  "text" : "In an image of a well-known face, for example, some parts may feel more familiar than others. When this happens, we have more belief in the accuracy of the familiar part. Than in that of the unfamiliar parts.",
+  "track" : "asr",
+  "wallSeconds" : 0.724189417
+}

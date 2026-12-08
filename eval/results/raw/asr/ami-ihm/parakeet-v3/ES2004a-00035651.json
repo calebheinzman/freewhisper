@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00035651",
   "model" : "parakeet-v3",
-  "rtfx" : 41.00746260068424,
+  "rtfx" : 58.66110966397499,
   "text" : "Please please leave me a space at the bottom, I'm little. I can get to the top. We standing on a chair.",
   "track" : "asr",
-  "wallSeconds" : 0.137292084
+  "wallSeconds" : 0.095975
 }

@@ -115,6 +115,9 @@ struct ModelCatalogTests {
     @Test("the added models are all opt-in")
     func addedModelsAreOptIn() {
         let added = [
+            ModelCatalog.whisperTurbo,
+            ModelCatalog.parakeetV3,
+            ModelCatalog.cohereNano,
             ModelCatalog.whisperLargeV3,
             ModelCatalog.distilWhisper,
             ModelCatalog.parakeet110M,
@@ -130,29 +133,33 @@ struct ModelCatalogTests {
         #expect(Set(ids).count == ids.count)
     }
 
-    /// The defaults have to cover the shipped configuration exactly: Whisper
-    /// for meetings with its diarizer, and Parakeet for dictation. Miss one and
+    /// The defaults have to cover the shipped configuration exactly: the
+    /// meeting model with its diarizer, and the dictation model. Miss one and
     /// the first meeting stalls on an unexpected download.
     @Test("defaults cover the shipped configuration")
     func defaultsCoverShippedConfiguration() {
         let defaults = ModelCatalog.defaults
 
         #expect(defaults.contains(ModelCatalog.defaultTranscriber))
-        #expect(defaults.contains(ModelCatalog.speakerKitDiarizer))
+        #expect(defaults.contains(ModelCatalog.fluidAudioDiarizer))
         #expect(defaults.contains(ModelCatalog.defaultDictationTranscriber))
-
-        // The two roles ship with different models on purpose — accuracy for
-        // meetings, latency for dictation — so a change that collapsed them
-        // into one would quietly make one of the two features worse.
-        #expect(ModelCatalog.defaultTranscriber != ModelCatalog.defaultDictationTranscriber)
     }
 
-    /// Dictation never diarizes and meetings default to Whisper, so FluidAudio's
-    /// diarizer is only reachable after the user switches engines. Downloading
-    /// it up front would be 13 MB nobody asked for.
+    /// Both roles ship with Parakeet Ultra. Listed twice, its 632 MB would be
+    /// counted twice in the setup panel's total and fetched twice in a row.
+    @Test("a model shared by both roles is downloaded once")
+    func sharedDefaultListedOnce() {
+        let ids = ModelCatalog.defaults.map(\.id)
+        #expect(Set(ids).count == ids.count)
+    }
+
+    /// Dictation never diarizes and meetings default to Parakeet, so
+    /// SpeakerKit is only reachable after the user switches meetings to
+    /// Whisper or the cloud. Downloading it up front would be 12 MB nobody
+    /// asked for.
     @Test("the diarizer no default configuration uses is opt-in")
     func unusedDiarizerIsOptIn() {
-        #expect(!ModelCatalog.defaults.contains(ModelCatalog.fluidAudioDiarizer))
+        #expect(!ModelCatalog.defaults.contains(ModelCatalog.speakerKitDiarizer))
     }
 
     @Test("total size sums the models given")

@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00048126",
   "model" : "parakeet-v3",
-  "rtfx" : 30.42192623150782,
+  "rtfx" : 45.28754132587461,
   "text" : "Oh dear, it doesn't look qu like what I want it to be.",
   "track" : "asr",
-  "wallSeconds" : 0.112418917
+  "wallSeconds" : 0.075517458
 }

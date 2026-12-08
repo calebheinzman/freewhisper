@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.039875,
+  "dataset" : "earnings22",
+  "id" : "4482311-245",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.270708001353594,
+  "text" : "Uh, for Sephora, we were ahead of 2019, but DFS is still, uh, lagging behind, but we're getting close to the, uh, 2019, uh, numbers.",
+  "track" : "asr",
+  "wallSeconds" : 0.523422375
+}

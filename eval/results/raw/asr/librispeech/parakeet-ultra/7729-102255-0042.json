@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.225,
+  "dataset" : "librispeech",
+  "id" : "7729-102255-0042",
+  "model" : "parakeet-ultra",
+  "rtfx" : 87.02310266689445,
+  "text" : "Relocated footnote. Governor Robinson being on his way east, the steamboat on which he was travelling stopped at Lexington, Missouri,",
+  "track" : "asr",
+  "wallSeconds" : 0.106006333
+}

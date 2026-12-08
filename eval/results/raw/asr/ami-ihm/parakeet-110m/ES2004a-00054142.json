@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 8.1,
   "dataset" : "ami-ihm",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "ES2004a-00054142",
   "model" : "parakeet-110m",
+  "rtfx" : 209.47598496190005,
+  "text" : "And birds of prey, aren't they? Oh dear intrepid intrepid",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.038667917
 }

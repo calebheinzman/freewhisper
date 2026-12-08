@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.3000625,
+  "dataset" : "earnings22",
+  "id" : "4482311-30",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 26.667222567006892,
+  "text" : "Well, we have this, uh, uh, life 360 carbon trajectory, and we are pursuing that very actively.",
+  "track" : "asr",
+  "wallSeconds" : 0.386244292
+}

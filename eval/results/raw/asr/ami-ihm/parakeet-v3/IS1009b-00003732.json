@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00003732",
   "model" : "parakeet-v3",
-  "rtfx" : 14.083549993219249,
+  "rtfx" : 18.780591182509614,
   "text" : "Okay, is everybody ready?",
   "track" : "asr",
-  "wallSeconds" : 0.094436417
+  "wallSeconds" : 0.070817792
 }

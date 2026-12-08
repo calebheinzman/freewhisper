@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 2.505,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "6829-68769-0038",
   "model" : "parakeet-110m",
+  "rtfx" : 75.35808174965041,
+  "text" : "and it ruins a man's disposition.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.033241292
 }

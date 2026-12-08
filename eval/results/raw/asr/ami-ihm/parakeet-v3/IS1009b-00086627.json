@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00086627",
   "model" : "parakeet-v3",
-  "rtfx" : 25.752376123943726,
+  "rtfx" : 35.3601528542538,
   "text" : "The it's just a shape, so it doesn't matter.",
   "track" : "asr",
-  "wallSeconds" : 0.116105791
+  "wallSeconds" : 0.084558458
 }

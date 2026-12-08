@@ -4,11 +4,11 @@
   "host" : {
     "chip" : "Apple M1 Max",
     "memoryGB" : 32,
-    "os" : "macOS 26.5.1"
+    "os" : "macOS 26.6.2"
   },
   "itemCount" : 250,
   "model" : "parakeet-v3",
-  "modelLoadSeconds" : 0.269691791,
-  "totalWallSeconds" : 33.519106709,
+  "modelLoadSeconds" : 0.540633458,
+  "totalWallSeconds" : 23.207069125,
   "track" : "asr"
 }

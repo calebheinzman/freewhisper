@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.47,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00102143",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.715299926667402,
+  "text" : "Yeah, that's, that's a good, that's a good one because the clock could be really friendly. When, when is your favorite show coming on?",
+  "track" : "asr",
+  "wallSeconds" : 0.475332958
+}

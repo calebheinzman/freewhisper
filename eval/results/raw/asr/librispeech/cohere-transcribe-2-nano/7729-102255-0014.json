@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.295,
+  "dataset" : "librispeech",
+  "id" : "7729-102255-0014",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.17835813973667,
+  "text" : "The leaders of the conspiracy became distrustful of their power to crush the town.",
+  "track" : "asr",
+  "wallSeconds" : 0.327289083
+}

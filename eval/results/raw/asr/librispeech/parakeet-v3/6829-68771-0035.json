@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "6829-68771-0035",
   "model" : "parakeet-v3",
-  "rtfx" : 35.26523408307274,
+  "rtfx" : 55.14261399856177,
   "text" : "Will you leave me alone in my own room, or must I go away to escape you?",
   "track" : "asr",
-  "wallSeconds" : 0.124485208
+  "wallSeconds" : 0.07961175
 }

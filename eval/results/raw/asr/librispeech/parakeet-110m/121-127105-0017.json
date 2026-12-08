@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 2.695,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "121-127105-0017",
   "model" : "parakeet-110m",
+  "rtfx" : 80.09282327291194,
+  "text" : "It was almost the tone of hope. Everybody will stay.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.033648458
 }

@@ -1,0 +1,14 @@
+{
+  "dataset" : "notsofar",
+  "failureCount" : 0,
+  "host" : {
+    "chip" : "Apple M1 Max",
+    "memoryGB" : 32,
+    "os" : "macOS 26.6.2"
+  },
+  "itemCount" : 5,
+  "model" : "parakeet-ultra",
+  "modelLoadSeconds" : 0.878749125,
+  "totalWallSeconds" : 43.317806917,
+  "track" : "meeting"
+}

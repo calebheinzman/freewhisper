@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 11.4400625,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-244",
   "model" : "parakeet-110m",
+  "rtfx" : 230.37007017791157,
+  "text" : "And selective retailing, of course, all in all, we're in a red at minus eighteen percent, but Q four is reaching is getting back to the levels of twenty nine percent.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.0496595
 }

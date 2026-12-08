@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.67,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00102232",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 8.56232239141337,
+  "text" : "I would, yeah, probably,",
+  "track" : "asr",
+  "wallSeconds" : 0.195040542
+}

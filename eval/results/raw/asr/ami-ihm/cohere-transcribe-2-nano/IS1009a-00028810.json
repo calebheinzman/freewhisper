@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.05,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00028810",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 13.319821822534013,
+  "text" : "And remember, you have to press so it works.",
+  "track" : "asr",
+  "wallSeconds" : 0.228982042
+}

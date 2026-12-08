@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.38,
+  "dataset" : "earnings22",
+  "id" : "4482311-255",
+  "model" : "parakeet-ultra",
+  "rtfx" : 109.57607145923582,
+  "text" : "That's up five percent, but sales were up fourteen per cent, not including scope or currency, and gross margin was up two per cent.",
+  "track" : "asr",
+  "wallSeconds" : 0.103854791
+}

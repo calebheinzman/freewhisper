@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-185",
   "model" : "parakeet-v3",
-  "rtfx" : 28.76985567328085,
+  "rtfx" : 41.89698338076513,
   "text" : "Now it's more significant if you move back to twenty nineteen.",
   "track" : "asr",
-  "wallSeconds" : 0.111924875
+  "wallSeconds" : 0.076856667
 }

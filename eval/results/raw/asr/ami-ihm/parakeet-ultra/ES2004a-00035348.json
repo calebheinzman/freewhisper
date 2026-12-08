@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.07,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00035348",
+  "model" : "parakeet-ultra",
+  "rtfx" : 35.622785676026254,
+  "text" : "Ja, klar.",
+  "track" : "asr",
+  "wallSeconds" : 0.058108875
+}

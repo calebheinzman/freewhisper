@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 7.845,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "5142-33396-0031",
   "model" : "parakeet-110m",
+  "rtfx" : 155.84983394691878,
+  "text" : "They set up a crane over the fire and hung the pot upon it, and we sat and watched it boil while we joked. At last the supper began.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.050336916
 }

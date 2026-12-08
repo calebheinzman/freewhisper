@@ -3,19 +3,13 @@
   "dataset" : "notsofar",
   "id" : "MTG_32005",
   "model" : "parakeet-110m",
-  "rtfx" : 78.55012834083217,
+  "rtfx" : 95.88612462800286,
   "segments" : [
     {
-      "end" : 12.24,
+      "end" : 14.4,
       "speaker" : "speaker_S1",
       "start" : 7.36,
-      "text" : "Okay guys, I think we have to discuss the issue of our students using"
-    },
-    {
-      "end" : 14.24,
-      "speaker" : "speaker_S1",
-      "start" : 13.68,
-      "text" : "GPT"
+      "text" : "Okay guys, I think we have to discuss the issue of our students using check GTP GPT"
     },
     {
       "end" : 15.360000000000001,
@@ -50,8 +44,8 @@
     {
       "end" : 32.64,
       "speaker" : "speaker_S1",
-      "start" : 29.36,
-      "text" : "We're talking serious plagiarism here and a serious educational issue."
+      "start" : 28.96,
+      "text" : "talking We're talking serious plagiarism here and a serious educational issue."
     },
     {
       "end" : 42.4,
@@ -90,9 +84,9 @@
       "text" : "that's being used."
     },
     {
-      "end" : 53.36,
+      "end" : 53.76,
       "speaker" : "speaker_S2",
-      "start" : 52.160000000000004,
+      "start" : 52.32,
       "text" : "It's not always accurate."
     },
     {
@@ -114,19 +108,13 @@
       "text" : "But for the most part"
     },
     {
-      "end" : 66.24,
-      "speaker" : "speaker_S2",
-      "start" : 65.2,
-      "text" : "you know, we can rely on"
-    },
-    {
       "end" : 70.72,
       "speaker" : "speaker_S2",
-      "start" : 67.2,
-      "text" : "technology like software to identify Chat GPT"
+      "start" : 65.36,
+      "text" : "you know, we can rely on technology like software to identify Chat GPT"
     },
     {
-      "end" : 78.4,
+      "end" : 78.64,
       "speaker" : "speaker_S3",
       "start" : 72,
       "text" : "And except for that software, I feel like there's also the problem that creativity stop for the students because everything"
@@ -134,8 +122,8 @@
     {
       "end" : 86,
       "speaker" : "speaker_S3",
-      "start" : 79.52,
-      "text" : "Everything is competition and win not just competition, but everything you have to write a paper about an original idea."
+      "start" : 79.92,
+      "text" : "is competition and win not just competition, but everything you have to write a paper about an original idea."
     },
     {
       "end" : 89.03999999999999,
@@ -174,16 +162,10 @@
       "text" : "And we were talking about time"
     },
     {
-      "end" : 110.72,
-      "speaker" : "speaker_S4",
-      "start" : 102.24000000000001,
-      "text" : "earlier on another subject and again, they can gain time, but what's the point of having more time if the creativity is not there"
-    },
-    {
       "end" : 115.76,
       "speaker" : "speaker_S4",
-      "start" : 111.76,
-      "text" : "and it doesn't teach them how to think and how to research?"
+      "start" : 102.24000000000001,
+      "text" : "earlier on another subject and again, they can gain time, but what's the point of having more time if the creativity is not there and they're and it doesn't teach them how to think and how to research?"
     },
     {
       "end" : 118,
@@ -222,16 +204,10 @@
       "text" : "So how do you stop that?"
     },
     {
-      "end" : 131.84,
-      "speaker" : "speaker_S2",
-      "start" : 129.6,
-      "text" : "Well, I think, you know, one thing that we might consider"
-    },
-    {
       "end" : 133.68,
       "speaker" : "speaker_S2",
-      "start" : 133.04,
-      "text" : "what it's called?"
+      "start" : 129.68,
+      "text" : "Well, I think, you know, one thing that we might consider Sorry, what it's called?"
     },
     {
       "end" : 134.16000000000003,
@@ -241,15 +217,21 @@
     },
     {
       "end" : 136.08,
-      "speaker" : "speaker_S2",
+      "speaker" : "speaker_S1",
       "start" : 136,
       "text" : "Okay"
     },
     {
+      "end" : 137.20000000000002,
+      "speaker" : "speaker_S1",
+      "start" : 137.12,
+      "text" : "you"
+    },
+    {
       "end" : 137.76000000000002,
       "speaker" : "speaker_S2",
-      "start" : 137.12,
-      "text" : "you can't imagine"
+      "start" : 137.20000000000002,
+      "text" : "can't imagine"
     },
     {
       "end" : 139.36,
@@ -258,10 +240,16 @@
       "text" : "when you come back"
     },
     {
-      "end" : 147.28,
+      "end" : 141.68,
       "speaker" : "speaker_S2",
       "start" : 140.32,
-      "text" : "One thing we might do is what other schools, let's say like I schools like Princeton and actually Harvard have done"
+      "text" : "One thing we might do is what"
+    },
+    {
+      "end" : 147.28,
+      "speaker" : "speaker_S2",
+      "start" : 142.48,
+      "text" : "other schools, let's say like I schools like Princeton and actually Harvard have done"
     },
     {
       "end" : 150.00000000000003,
@@ -282,10 +270,16 @@
       "text" : "a document"
     },
     {
-      "end" : 156,
+      "end" : 155.44000000000003,
       "speaker" : "speaker_S2",
       "start" : 153.20000000000002,
-      "text" : "saying stating from the very beginning that"
+      "text" : "saying stating from the very beginning"
+    },
+    {
+      "end" : 156.32000000000002,
+      "speaker" : "speaker_S2",
+      "start" : 156.08,
+      "text" : "that"
     },
     {
       "end" : 159.12,
@@ -378,22 +372,10 @@
       "text" : "technologically"
     },
     {
-      "end" : 191.52,
-      "speaker" : "speaker_S1",
-      "start" : 189.92000000000002,
-      "text" : "astute enough to always"
-    },
-    {
-      "end" : 193.60000000000002,
-      "speaker" : "speaker_S1",
-      "start" : 192.64000000000001,
-      "text" : "to always be able to"
-    },
-    {
       "end" : 196.4,
       "speaker" : "speaker_S1",
-      "start" : 194.48000000000002,
-      "text" : "even sort of sense when they miss"
+      "start" : 189.92000000000002,
+      "text" : "astute enough to always um, you know, to always be able to able to even sort of sense when they miss"
     },
     {
       "end" : 198.72000000000003,
@@ -420,16 +402,10 @@
       "text" : "It's kind of kind of an arms race between the students"
     },
     {
-      "end" : 205.44000000000003,
+      "end" : 207.68,
       "speaker" : "speaker_S1",
       "start" : 205.36,
-      "text" : "of"
-    },
-    {
-      "end" : 207.44000000000003,
-      "speaker" : "speaker_S1",
-      "start" : 206.16,
-      "text" : "knowledge and me and the faculty"
+      "text" : "of national knowledge and me and the faculty"
     },
     {
       "end" : 209.84,
@@ -456,7 +432,7 @@
       "text" : "a form, a document that's signed by students"
     },
     {
-      "end" : 220.08,
+      "end" : 220.32000000000002,
       "speaker" : "speaker_S2",
       "start" : 218.4,
       "text" : "saying that they won't cheat"
@@ -486,10 +462,16 @@
       "text" : "Plagiarism rules, you know?"
     },
     {
-      "end" : 233.36,
+      "end" : 231.60000000000002,
       "speaker" : "speaker_S2",
       "start" : 229.92000000000002,
-      "text" : "Well, it really isn't, but any threat of them"
+      "text" : "Well, it really isn't, but"
+    },
+    {
+      "end" : 233.92000000000002,
+      "speaker" : "speaker_S2",
+      "start" : 232.4,
+      "text" : "any threat of them"
     },
     {
       "end" : 235.04000000000002,
@@ -516,9 +498,9 @@
       "text" : "understandable that they can be"
     },
     {
-      "end" : 245.92000000000002,
+      "end" : 246.48000000000002,
       "speaker" : "speaker_S2",
-      "start" : 245.6,
+      "start" : 245.76,
       "text" : "they can be"
     },
     {
@@ -534,16 +516,16 @@
       "text" : "Then they start to"
     },
     {
-      "end" : 258.88,
+      "end" : 258.96000000000004,
       "speaker" : "speaker_S2",
       "start" : 255.28,
-      "text" : "you know, understand and be afraid because schools cost so much these"
+      "text" : "you know, understand and be afraid because schools cost so much"
     },
     {
       "end" : 260.15999999999997,
       "speaker" : "speaker_S2",
-      "start" : 259.92,
-      "text" : "days"
+      "start" : 259.76,
+      "text" : "these days"
     },
     {
       "end" : 261.52000000000004,
@@ -570,16 +552,10 @@
       "text" : "We've got an actual action item we can assign to somebody"
     },
     {
-      "end" : 270.24,
+      "end" : 272.08,
       "speaker" : "speaker_S1",
       "start" : 269.2,
-      "text" : "to take on, to"
-    },
-    {
-      "end" : 272.08000000000004,
-      "speaker" : "speaker_S1",
-      "start" : 270.88,
-      "text" : "help us try to figure out"
+      "text" : "to take on, to help to help us try to figure out"
     },
     {
       "end" : 274.96000000000004,
@@ -620,7 +596,7 @@
     {
       "end" : 286.72,
       "speaker" : "speaker_S4",
-      "start" : 284,
+      "start" : 284.16,
       "text" : "how many students use it compared to"
     },
     {
@@ -642,22 +618,16 @@
       "text" : "how bad the problem is and how"
     },
     {
-      "end" : 297.2,
+      "end" : 297.44,
       "speaker" : "speaker_S1",
       "start" : 296.24,
       "text" : "to quantify that?"
     },
     {
-      "end" : 297.92,
-      "speaker" : "speaker_S1",
-      "start" : 297.2,
-      "text" : "We have to identify"
-    },
-    {
       "end" : 299.44,
       "speaker" : "speaker_S1",
-      "start" : 298.56,
-      "text" : "the uses of"
+      "start" : 297.44,
+      "text" : "We have to identify the uses of"
     },
     {
       "end" : 302.08,
@@ -690,16 +660,16 @@
       "text" : "Yeah, okay."
     },
     {
-      "end" : 310.88,
+      "end" : 309.92,
       "speaker" : "speaker_S2",
       "start" : 306.48,
-      "text" : "If we're going to have let's say software, let's let's all agree"
+      "text" : "If we're going to have let's say software, let's"
     },
     {
       "end" : 312.32,
       "speaker" : "speaker_S2",
-      "start" : 311.52,
-      "text" : "on a software"
+      "start" : 310.56,
+      "text" : "let's all agree on a software"
     },
     {
       "end" : 313.68,
@@ -816,22 +786,22 @@
       "text" : "You might know the most about to Yes assignment of what"
     },
     {
-      "end" : 377.04,
-      "speaker" : "speaker_S4",
-      "start" : 373.2,
-      "text" : "of finding out that who we're just saying now lately that find out"
-    },
-    {
       "end" : 378.72,
       "speaker" : "speaker_S4",
-      "start" : 377.76,
-      "text" : "we're proposing"
+      "start" : 373.2,
+      "text" : "of finding out that who we're just saying now lately that find out yeah, we're proposing"
     },
     {
       "end" : 383.92,
       "speaker" : "speaker_S4",
       "start" : 379.44,
       "text" : "find a few assignments that cannot be found on Charge GPT"
+    },
+    {
+      "end" : 385.28,
+      "speaker" : "speaker_S3",
+      "start" : 385.2,
+      "text" : "think"
     },
     {
       "end" : 388.4,
@@ -900,7 +870,7 @@
       "text" : "Writing prompts is considered to be a skill."
     },
     {
-      "end" : 413.92,
+      "end" : 414.40000000000003,
       "speaker" : "speaker_S1",
       "start" : 410.8,
       "text" : "I'm not so sure if it really is, but it's considered to be a skill already"
@@ -924,16 +894,10 @@
       "text" : "we're going to have to be a part of our lives now and it's technology that we have."
     },
     {
-      "end" : 426.24,
-      "speaker" : "speaker_S1",
-      "start" : 425.44,
-      "text" : "We're going to have to have"
-    },
-    {
       "end" : 431.12,
       "speaker" : "speaker_S1",
-      "start" : 427.12,
-      "text" : "the faculty's going to have to take some action also to educate itself."
+      "start" : 425.52,
+      "text" : "We're going to have to have aren't the faculty's going to have to take some action also to educate itself."
     },
     {
       "end" : 434.72,
@@ -948,33 +912,27 @@
       "text" : "Right."
     },
     {
-      "end" : 436.15999999999997,
-      "speaker" : "speaker_S1",
-      "start" : 435.68,
-      "text" : "All right, so"
-    },
-    {
       "end" : 438,
       "speaker" : "speaker_S1",
-      "start" : 436.96000000000004,
-      "text" : "we can't leave it behind us."
+      "start" : 435.68,
+      "text" : "All right, so leave it we can't leave it behind us."
     },
     {
-      "end" : 438.32,
+      "end" : 438.24,
       "speaker" : "speaker_S1",
       "start" : 438.16,
-      "text" : "How do"
+      "text" : "How"
     },
     {
-      "end" : 439.12,
+      "end" : 439.36,
       "speaker" : "speaker_S2",
       "start" : 438.32,
-      "text" : "we where do we start?"
+      "text" : "do we where do we start?"
     },
     {
       "end" : 440.64000000000004,
       "speaker" : "speaker_S2",
-      "start" : 439.12,
+      "start" : 439.44,
       "text" : "What do we do first?"
     },
     {
@@ -1008,16 +966,10 @@
       "text" : "Yeah, doing"
     },
     {
-      "end" : 452.32,
-      "speaker" : "speaker_S1",
-      "start" : 448.16,
-      "text" : "different assignments, creating different assignments, assigning different things, creating different"
-    },
-    {
       "end" : 453.59999999999997,
       "speaker" : "speaker_S1",
-      "start" : 452.96000000000004,
-      "text" : "assignments."
+      "start" : 448.16,
+      "text" : "different assignments, creating different assignments, assigning different things, creating different assignments."
     },
     {
       "end" : 457.04,
@@ -1108,6 +1060,11 @@
       "start" : 92.29202270507812
     },
     {
+      "end" : 98.52291870117188,
+      "speaker" : "speaker_S4",
+      "start" : 97.01188659667969
+    },
+    {
       "end" : 101.74872589111328,
       "speaker" : "speaker_S4",
       "start" : 99.71137237548828
@@ -1128,14 +1085,29 @@
       "start" : 117.9966049194336
     },
     {
+      "end" : 121.71476745605469,
+      "speaker" : "speaker_S4",
+      "start" : 120.50933837890625
+    },
+    {
       "end" : 134.5670623779297,
       "speaker" : "speaker_S2",
       "start" : 129.21900939941406
     },
     {
+      "end" : 133.5483856201172,
+      "speaker" : "speaker_S3",
+      "start" : 132.22410583496094
+    },
+    {
       "end" : 135.9083251953125,
       "speaker" : "speaker_S2",
       "start" : 134.85568237304688
+    },
+    {
+      "end" : 136.34974670410156,
+      "speaker" : "speaker_S1",
+      "start" : 134.8896484375
     },
     {
       "end" : 165.8404083251953,
@@ -1145,7 +1117,7 @@
     {
       "end" : 179.33786010742188,
       "speaker" : "speaker_S1",
-      "start" : 165.8404083251953
+      "start" : 164.702880859375
     },
     {
       "end" : 188.96434020996094,
@@ -1158,9 +1130,24 @@
       "start" : 189.5076446533203
     },
     {
+      "end" : 198.4380340576172,
+      "speaker" : "speaker_S2",
+      "start" : 195.89134216308594
+    },
+    {
       "end" : 210.23768615722656,
       "speaker" : "speaker_S1",
       "start" : 200.6791229248047
+    },
+    {
+      "end" : 202.1052703857422,
+      "speaker" : "speaker_S2",
+      "start" : 200.7300567626953
+    },
+    {
+      "end" : 205.9932098388672,
+      "speaker" : "speaker_S2",
+      "start" : 204.29541015625
     },
     {
       "end" : 220.4923553466797,
@@ -1240,12 +1227,12 @@
     {
       "end" : 316.82513427734375,
       "speaker" : "speaker_S2",
-      "start" : 304.0068054199219
+      "start" : 302.4617919921875
     },
     {
       "end" : 326.84210205078125,
       "speaker" : "speaker_S3",
-      "start" : 316.82513427734375
+      "start" : 315.82342529296875
     },
     {
       "end" : 332.32598876953125,
@@ -1271,6 +1258,11 @@
       "end" : 361.9015197753906,
       "speaker" : "speaker_S1",
       "start" : 360.6621398925781
+    },
+    {
+      "end" : 361.9864196777344,
+      "speaker" : "speaker_S4",
+      "start" : 360.6791076660156
     },
     {
       "end" : 366.1629943847656,
@@ -1340,7 +1332,7 @@
     {
       "end" : 433.1069641113281,
       "speaker" : "speaker_S1",
-      "start" : 425.2461853027344
+      "start" : 424.7368469238281
     },
     {
       "end" : 434.9066162109375,
@@ -1355,7 +1347,7 @@
     {
       "end" : 440.3565368652344,
       "speaker" : "speaker_S2",
-      "start" : 438.3361511230469
+      "start" : 437.8947448730469
     },
     {
       "end" : 443.7181701660156,
@@ -1378,7 +1370,7 @@
       "start" : 455.4499206542969
     }
   ],
-  "text" : "Okay guys, I think we have to discuss the issue of our students using GPT to either do their assignments or edit their assignments or improve their assignments or whatever the heck they're doing There's been a lot of plagiarism in that a lot, a lot. We're talking serious plagiarism here and a serious educational issue. That's an issue, but how do we go forward with, you know, grading, evaluating anything, anything for the future of these students and for the future of the college. Who wants to start? Okay, go ahead. Well, there's software that's available to identify chat GPT that's being used. It's not always accurate. I remember writing an assignment and having it having it tagged as being chat g when I wrote it myself. But for the most part you know, we can rely on technology like software to identify Chat GPT And except for that software, I feel like there's also the problem that creativity stop for the students because everything Everything is competition and win not just competition, but everything you have to write a paper about an original idea. You go and chat GPT, you give me this original idea. It might not be as original because it's chatted to had to be put in there, but also they don't only have to think about it twice. They're like, oh, here's an idea and done it. And we were talking about three minutes. Yeah. And we were talking about time earlier on another subject and again, they can gain time, but what's the point of having more time if the creativity is not there and it doesn't teach them how to think and how to research? How to think, how to research, and how to be creativity. I like creativity and also just hard work in general. They become lazier, they can just type out, write me this, write me this essay. It's in there. So how do you stop that? Well, I think, you know, one thing that we might consider what it's called? Okay, good Okay you can't imagine when you come back One thing we might do is what other schools, let's say like I schools like Princeton and actually Harvard have done where you actually have the students sign a document saying stating from the very beginning that they will not be cheating and they won't use chaff GPT. You can just add that to that document. okay, but that's okay. But that's a way to catch them after the fact, okay? Maybe. No, not even. But it's not a way to catch them. It's a way to trust them. It's always been frowned upon and not allowed to cheat. Okay. But here we've got here we've got software that cheats for them, software that helps them cheat. Software that frankly, the faculty isn't yet technologically astute enough to always to always be able to even sort of sense when they miss what come ashes. Hi, what come back? What did I miss? It's kind of kind of an arms race between the students of knowledge and me and the faculty knowledge of digital What I suggested is that we might have in place a form, a document that's signed by students saying that they won't cheat and they won't use chat GPT. How is that different from the regular plagiarism? The regular plagiarism rules. Plagiarism rules, you know? Well, it really isn't, but any threat of them not adhering to this you know, this rule that we put in place and make it very understandable that they can be they can be expelled from school, suspended, and thrown out of school. Then they start to you know, understand and be afraid because schools cost so much these days nobody wants to get thrown out of school. okay. We've got an actual action item we can assign to somebody to take on, to help us try to figure out what might be recommended to do. Maybe if we had contact really exactly how many in personage how many students use it compared to the total total student on a specific assignment, would that give us more of how bad the problem is and how to quantify that? We have to identify the uses of chat chat GPT. What do we do this sound? Let's start with this. Yeah, okay. If we're going to have let's say software, let's let's all agree on a software that can be used Okay. And I think it's more from software. I think it comes from the root of the assignment that you give to students. If you give them assignments that can't be done on Chat GPT, it comes to understanding or if it comes to can anything be done on Chat? There's certain things as of right now that can't be done on Chat GPT. So maybe understanding what can't be done on Chat GPT and then following that then we can know that fine change tracks it can change but adapting to the assignments and creating assignments that can't be done on chapter having problems problem solving skills that can be done through that. I mean, for a while we thought that the chat GPT wasn't good at math. It turned that now all of a sudden it is. And these things are just racing ahead. So Sarah, are you would you be ready to take this assignment on your and make it you know You might know the most about to Yes assignment of what of finding out that who we're just saying now lately that find out we're proposing find a few assignments that cannot be found on Charge GPT I think for all of us we're teaching different things. So I think for all of us, we have to find something that can be do differently. You mean each one of us? Yes. Okay, that could be also an object. Also, we haven't even talked yet about the skill or the art of prompt writing. I mean, who's who's going to win that arms race? The students or us Writing prompts is considered to be a skill. I'm not so sure if it really is, but it's considered to be a skill already And we're not skilled at it, frankly Well, we better start being because we're going to have to be a part of our lives now and it's technology that we have. We're going to have to have the faculty's going to have to take some action also to educate itself. Okay, not just to deal with the problem, but using this stuff. Right. All right, so we can't leave it behind us. How do we where do we start? What do we do first? Okay we had a suggestion for Sarah. Yeah, for Sarah, right? Yeah, doing different assignments, creating different assignments, assigning different things, creating different assignments. Okay, and here we're going to get off topic again",
+  "text" : "Okay guys, I think we have to discuss the issue of our students using check GTP GPT to either do their assignments or edit their assignments or improve their assignments or whatever the heck they're doing There's been a lot of plagiarism in that a lot, a lot. talking We're talking serious plagiarism here and a serious educational issue. That's an issue, but how do we go forward with, you know, grading, evaluating anything, anything for the future of these students and for the future of the college. Who wants to start? Okay, go ahead. Well, there's software that's available to identify chat GPT that's being used. It's not always accurate. I remember writing an assignment and having it having it tagged as being chat g when I wrote it myself. But for the most part you know, we can rely on technology like software to identify Chat GPT And except for that software, I feel like there's also the problem that creativity stop for the students because everything is competition and win not just competition, but everything you have to write a paper about an original idea. You go and chat GPT, you give me this original idea. It might not be as original because it's chatted to had to be put in there, but also they don't only have to think about it twice. They're like, oh, here's an idea and done it. And we were talking about three minutes. Yeah. And we were talking about time earlier on another subject and again, they can gain time, but what's the point of having more time if the creativity is not there and they're and it doesn't teach them how to think and how to research? How to think, how to research, and how to be creativity. I like creativity and also just hard work in general. They become lazier, they can just type out, write me this, write me this essay. It's in there. So how do you stop that? Well, I think, you know, one thing that we might consider Sorry, what it's called? Okay, good Okay you can't imagine when you come back One thing we might do is what other schools, let's say like I schools like Princeton and actually Harvard have done where you actually have the students sign a document saying stating from the very beginning that they will not be cheating and they won't use chaff GPT. You can just add that to that document. okay, but that's okay. But that's a way to catch them after the fact, okay? Maybe. No, not even. But it's not a way to catch them. It's a way to trust them. It's always been frowned upon and not allowed to cheat. Okay. But here we've got here we've got software that cheats for them, software that helps them cheat. Software that frankly, the faculty isn't yet technologically astute enough to always um, you know, to always be able to able to even sort of sense when they miss what come ashes. Hi, what come back? What did I miss? It's kind of kind of an arms race between the students of national knowledge and me and the faculty knowledge of digital What I suggested is that we might have in place a form, a document that's signed by students saying that they won't cheat and they won't use chat GPT. How is that different from the regular plagiarism? The regular plagiarism rules. Plagiarism rules, you know? Well, it really isn't, but any threat of them not adhering to this you know, this rule that we put in place and make it very understandable that they can be they can be expelled from school, suspended, and thrown out of school. Then they start to you know, understand and be afraid because schools cost so much these days nobody wants to get thrown out of school. okay. We've got an actual action item we can assign to somebody to take on, to help to help us try to figure out what might be recommended to do. Maybe if we had contact really exactly how many in personage how many students use it compared to the total total student on a specific assignment, would that give us more of how bad the problem is and how to quantify that? We have to identify the uses of chat chat GPT. What do we do this sound? Let's start with this. Yeah, okay. If we're going to have let's say software, let's let's all agree on a software that can be used Okay. And I think it's more from software. I think it comes from the root of the assignment that you give to students. If you give them assignments that can't be done on Chat GPT, it comes to understanding or if it comes to can anything be done on Chat? There's certain things as of right now that can't be done on Chat GPT. So maybe understanding what can't be done on Chat GPT and then following that then we can know that fine change tracks it can change but adapting to the assignments and creating assignments that can't be done on chapter having problems problem solving skills that can be done through that. I mean, for a while we thought that the chat GPT wasn't good at math. It turned that now all of a sudden it is. And these things are just racing ahead. So Sarah, are you would you be ready to take this assignment on your and make it you know You might know the most about to Yes assignment of what of finding out that who we're just saying now lately that find out yeah, we're proposing find a few assignments that cannot be found on Charge GPT think I think for all of us we're teaching different things. So I think for all of us, we have to find something that can be do differently. You mean each one of us? Yes. Okay, that could be also an object. Also, we haven't even talked yet about the skill or the art of prompt writing. I mean, who's who's going to win that arms race? The students or us Writing prompts is considered to be a skill. I'm not so sure if it really is, but it's considered to be a skill already And we're not skilled at it, frankly Well, we better start being because we're going to have to be a part of our lives now and it's technology that we have. We're going to have to have aren't the faculty's going to have to take some action also to educate itself. Okay, not just to deal with the problem, but using this stuff. Right. All right, so leave it we can't leave it behind us. How do we where do we start? What do we do first? Okay we had a suggestion for Sarah. Yeah, for Sarah, right? Yeah, doing different assignments, creating different assignments, assigning different things, creating different assignments. Okay, and here we're going to get off topic again",
   "track" : "meeting",
-  "wallSeconds" : 5.867433125
+  "wallSeconds" : 4.806614375
 }

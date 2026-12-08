@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00057676",
   "model" : "parakeet-v3",
-  "rtfx" : 35.65059036888771,
+  "rtfx" : 51.642284571867485,
   "text" : "One point four or something like that. One point four euro would make a pound or something like that. Yeah, yeah.",
   "track" : "asr",
-  "wallSeconds" : 0.132957125
+  "wallSeconds" : 0.09178525
 }

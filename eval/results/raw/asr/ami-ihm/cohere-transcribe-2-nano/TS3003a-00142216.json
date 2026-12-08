@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.21,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00142216",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 8.8731857145725,
+  "text" : "But maybe just a little lead, I don't know,",
+  "track" : "asr",
+  "wallSeconds" : 0.249065
+}

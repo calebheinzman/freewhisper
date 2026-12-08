@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 10.28,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "8555-284447-0019",
   "model" : "parakeet-110m",
+  "rtfx" : 163.5527657257933,
+  "text" : "Before any could stop him, he butted his Majesty so furiously that the king soared far into the air, and tumbled in a heap among the benches, where he lay moaning and groaning.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.062854333
 }

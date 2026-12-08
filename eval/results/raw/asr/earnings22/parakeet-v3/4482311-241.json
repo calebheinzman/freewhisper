@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-241",
   "model" : "parakeet-v3",
-  "rtfx" : 26.717564349763663,
+  "rtfx" : 40.65015190270108,
   "text" : "Uh perfumes and cosmetics back to their levels of twenty.",
   "track" : "asr",
-  "wallSeconds" : 0.114538416
+  "wallSeconds" : 0.075281084
 }

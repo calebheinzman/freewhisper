@@ -122,6 +122,27 @@ public enum ModelCatalog {
         group: .transcription(.parakeet(.tdtCtc110m))
     )
 
+    /// moondream's post-training of Parakeet v3. Same architecture, languages,
+    /// speed and word timings, so everything that works with v3 works with
+    /// this; upstream reports it ahead of v3 on every set it was run on.
+    public static let parakeetUltra = Model(
+        id: "parakeet-ultra",
+        name: "Parakeet Ultra",
+        detail: "Parakeet v3 retrained for accuracy, at the same speed. 25 European languages.",
+        approximateBytes: 632_314_500,
+        group: .transcription(.parakeet(.ultra))
+    )
+
+    /// Cohere Transcribe 2.0 Nano, released 2026-12-07. No word timings, so
+    /// meeting speaker labels are per phrase; see ``CohereEngine``.
+    public static let cohereNano = Model(
+        id: "cohere-transcribe-2-nano",
+        name: "Cohere Transcribe 2.0 Nano",
+        detail: "Small and fast, 14 languages. Speaker labels per phrase, not per word. macOS 15+.",
+        approximateBytes: 531_434_124,
+        group: .transcription(.cohere(.transcribe2Nano))
+    )
+
     /// A real choice in the same list, with nothing to download. Listing it
     /// beside the local models is the point: cloud transcription already
     /// worked, but behind a separate engine picker nobody thought to open.
@@ -134,14 +155,21 @@ public enum ModelCatalog {
     )
 
     /// Ordered as offered: the two defaults first, then the rest by size.
-    public static let transcribers: [Model] = [
-        whisperTurbo,
-        parakeetV3,
-        whisperLargeV3,
-        distilWhisper,
-        parakeet110M,
-        cloudTranscription,
-    ]
+    ///
+    /// Cohere is left out on macOS 14, where its encoder cannot load: a row
+    /// that downloads half a gigabyte and then fails is worse than no row.
+    public static let transcribers: [Model] = {
+        var models = [
+            whisperTurbo,
+            parakeetV3,
+            parakeetUltra,
+            whisperLargeV3,
+            distilWhisper,
+        ]
+        if CohereVersion.isSupportedOnThisMac { models.append(cohereNano) }
+        models += [parakeet110M, cloudTranscription]
+        return models
+    }()
 
     // MARK: Speaker labels
 
@@ -225,11 +253,15 @@ public enum ModelCatalog {
 
     // MARK: Selection
 
-    /// Meetings can afford to wait for accuracy.
-    public static let defaultTranscriber = whisperTurbo
-    /// Dictation cannot: the whole value is the text landing the moment you
-    /// stop talking, which is why the two roles ship with different defaults.
-    public static let defaultDictationTranscriber = parakeetV3
+    /// Parakeet Ultra for both jobs. The two roles used to ship with different
+    /// models — Whisper for accuracy in meetings, Parakeet for latency in
+    /// dictation — because no single model won both. Measured, Ultra does: the
+    /// top dictation score at Parakeet's speed, and the top meeting score,
+    /// where Whisper turbo's 0.48 trailed it at 0.62 (`docs/MODEL_SCORECARD.md`).
+    /// What it gives up is Whisper's 90+ languages for 25 European ones; anyone
+    /// who needs the rest picks Whisper, and the roles stay separately chosen.
+    public static let defaultTranscriber = parakeetUltra
+    public static let defaultDictationTranscriber = parakeetUltra
 
     /// Resolves a persisted choice, falling back rather than failing.
     ///
@@ -258,12 +290,20 @@ public enum ModelCatalog {
     /// What a first run needs before the app can do anything useful.
     ///
     /// The two shipped defaults and the diarizer that pairs with the meeting
-    /// one. Everything else is opt-in: FluidAudio's diarizer is only reached if
-    /// meetings switch to Parakeet, and the summarizers stay out because
-    /// summarization ships off — 2 GB pulled on first launch for a feature
-    /// nobody has turned on is indefensible.
+    /// one, each once — the two roles can share a model, and listing it twice
+    /// would count its download twice. Everything else is opt-in: SpeakerKit
+    /// is only reached if meetings switch to Whisper or the cloud, and the
+    /// summarizers stay out because summarization ships off — 2 GB pulled on
+    /// first launch for a feature nobody has turned on is indefensible.
     public static var defaults: [Model] {
-        [defaultTranscriber, diarizer(for: defaultTranscriber.engine ?? .whisperKit), defaultDictationTranscriber]
+        let wanted = [
+            defaultTranscriber,
+            diarizer(for: defaultTranscriber.engine ?? .whisperKit),
+            defaultDictationTranscriber,
+        ]
+        return wanted.enumerated()
+            .filter { index, model in !wanted[..<index].contains(model) }
+            .map(\.element)
     }
 
     public static var defaultsAreReady: Bool {
@@ -287,6 +327,14 @@ public enum ModelCatalog {
             return directoryHasCompiledModels(whisperDirectory(folder))
         case .transcription(.parakeet(let version)):
             return directoryHasCompiledModels(AsrModels.defaultCacheDirectory(for: version.asrVersion))
+        case .transcription(.cohere(let version)):
+            // By name, like the offline diarizer: the encoder alone is a
+            // `.mlmodelc`, and an interrupted download that got that far but
+            // not the decoder or vocabulary would otherwise pass.
+            let directory = CohereEngine.modelDirectory(for: version)
+            return ModelNames.CohereTranscribe.requiredModels.allSatisfy {
+                FileManager.default.fileExists(atPath: directory.appendingPathComponent($0).path)
+            }
         case .diarization(engine: .whisperKit), .diarization(engine: .cloud):
             return directoryHasCompiledModels(speakerKitDirectory())
         case .diarization(engine: .fluidAudio):
@@ -326,6 +374,10 @@ public enum ModelCatalog {
                 version: version.asrVersion,
                 progressHandler: { progress?($0.fractionCompleted) }
             )
+
+        case .transcription(.cohere(let version)):
+            try await CohereEngine.download(version, progress: progress)
+            progress?(1)
 
         case .diarization(engine: .whisperKit), .diarization(engine: .cloud):
             // SpeakerKit reports no download progress, so this is a long
@@ -406,6 +458,8 @@ public enum ModelCatalog {
             return whisperDirectory(folder)
         case .transcription(.parakeet(let version)):
             return AsrModels.defaultCacheDirectory(for: version.asrVersion)
+        case .transcription(.cohere(let version)):
+            return CohereEngine.modelDirectory(for: version)
         case .diarization(engine: .whisperKit), .diarization(engine: .cloud):
             return speakerKitDirectory()
         case .diarization(engine: .fluidAudio):

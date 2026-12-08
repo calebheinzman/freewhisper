@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-43",
   "model" : "parakeet-v3",
-  "rtfx" : 25.833254362966525,
+  "rtfx" : 38.6487101689169,
   "text" : "We hope to be able to organise that next year.",
   "track" : "asr",
-  "wallSeconds" : 0.106843875
+  "wallSeconds" : 0.071415708
 }

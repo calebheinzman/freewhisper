@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.39,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00031347",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.8885970649421,
+  "text" : "It's actually sitting, so sorry, it's sitting, it's not standing. Okay, I see it as one thing, it's very supportive.",
+  "track" : "asr",
+  "wallSeconds" : 0.444183333
+}

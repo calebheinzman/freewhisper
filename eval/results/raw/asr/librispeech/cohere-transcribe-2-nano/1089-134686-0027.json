@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.71,
+  "dataset" : "librispeech",
+  "id" : "1089-134686-0027",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.334398909033574,
+  "text" : "He clasped his hands on the desk and said",
+  "track" : "asr",
+  "wallSeconds" : 0.239095167
+}

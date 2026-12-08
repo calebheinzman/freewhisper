@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.855,
+  "dataset" : "librispeech",
+  "id" : "1580-141083-0014",
+  "model" : "parakeet-ultra",
+  "rtfx" : 41.60852282457016,
+  "text" : "To the best of my belief, they were rolled up.",
+  "track" : "asr",
+  "wallSeconds" : 0.06861575
+}

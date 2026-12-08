@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "5639-40744-0030",
   "model" : "parakeet-v3",
-  "rtfx" : 82.79873470454999,
-  "text" : "Just then Leocadia came to herself, and embracing the cross seemed changed into a sea of tears, and the gentleman remaining in utter bewilderment, until his wife had repeated to him, from beginning to end, Leocadia's whole story, and he believed it, through the blessed dispensation of heaven which had confirmed it by so many convincing testimonies",
+  "rtfx" : 101.55281800571154,
+  "text" : "Just then Leocadia came to herself, and embracing the cross seemed changed into a sea of tears, and the gentleman remaining in utter bewilderment, until his wife had repeated to him, from beginning to end, Leocadia's whole story. , and he believed it, through the blessed dispensation of heaven which had confirmed it by so many convincing testimonies",
   "track" : "asr",
-  "wallSeconds" : 0.269146625
+  "wallSeconds" : 0.219442458
 }

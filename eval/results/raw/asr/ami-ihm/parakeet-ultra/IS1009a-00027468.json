@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.27,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00027468",
+  "model" : "parakeet-ultra",
+  "rtfx" : 20.163891154680467,
+  "text" : "You wanna go, Eileen and",
+  "track" : "asr",
+  "wallSeconds" : 0.062983875
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.2200625,
+  "dataset" : "earnings22",
+  "id" : "4482311-185",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 12.630544142306597,
+  "text" : "Now, it's more significant if you move back to 2019.",
+  "track" : "asr",
+  "wallSeconds" : 0.2549425
+}

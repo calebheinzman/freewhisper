@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00102232",
   "model" : "parakeet-v3",
-  "rtfx" : 18.076755918971234,
+  "rtfx" : 28.23752192783074,
   "text" : "I would yeah, probably.",
   "track" : "asr",
-  "wallSeconds" : 0.092383833
+  "wallSeconds" : 0.059141167
 }

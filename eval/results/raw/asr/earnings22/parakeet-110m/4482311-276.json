@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 5.7000625,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-276",
   "model" : "parakeet-110m",
+  "rtfx" : 153.76984769290564,
+  "text" : "We don't often mention that Zenith also had a remarkable performance in twenty twenty one.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.037068792
 }

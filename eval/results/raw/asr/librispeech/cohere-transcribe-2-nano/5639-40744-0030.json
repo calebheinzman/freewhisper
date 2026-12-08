@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 22.285,
+  "dataset" : "librispeech",
+  "id" : "5639-40744-0030",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.653852693367092,
+  "text" : "Just then, Leocadia came to herself, and embracing the cross, seemed changed into a sea of tears, and the gentleman remaining in utter bewilderment. Until his wife had repeated to him from beginning to end Leocadia's whole story, and he believed it, through the blessed dispensation of heaven, which had confirmed it. By so many convincing testimonies.",
+  "track" : "asr",
+  "wallSeconds" : 1.194659375
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.29,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00087295",
+  "model" : "parakeet-ultra",
+  "rtfx" : 82.36367976556271,
+  "text" : "I find it really confusing. I kept getting lost in the front. I d I have not got a new one but um my friend got a new one and I was trying to do things with it and I just kept getting lost",
+  "track" : "asr",
+  "wallSeconds" : 0.124933709
+}

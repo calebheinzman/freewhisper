@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.21,
+  "dataset" : "librispeech",
+  "id" : "1089-134686-0037",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.345786675955484,
+  "text" : "In the silence, their dark fire kindled the dusk into a tawny glow.",
+  "track" : "asr",
+  "wallSeconds" : 0.300361125
+}

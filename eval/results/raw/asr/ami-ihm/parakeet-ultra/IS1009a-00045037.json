@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.21,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00045037",
+  "model" : "parakeet-ultra",
+  "rtfx" : 94.84304548877755,
+  "text" : "Would you like it to be smaller, bigger, have more have more buttons on it, or maybe clearly better marked buttons, you know, things like that?",
+  "track" : "asr",
+  "wallSeconds" : 0.107651541
+}

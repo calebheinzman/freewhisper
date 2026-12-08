@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.54,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00001099",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.059743704498645,
+  "text" : "Are we? We're not allowed to dim the lights so people can see that a bit better.",
+  "track" : "asr",
+  "wallSeconds" : 0.32007975
+}

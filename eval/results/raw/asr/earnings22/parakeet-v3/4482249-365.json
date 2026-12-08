@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482249-365",
   "model" : "parakeet-v3",
-  "rtfx" : 21.2656506418681,
+  "rtfx" : 32.513902287722594,
   "text" : "Second question deal with the CapEx. Uh",
   "track" : "asr",
-  "wallSeconds" : 0.110033666
+  "wallSeconds" : 0.071967292
 }

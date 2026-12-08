@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.5000625,
+  "dataset" : "earnings22",
+  "id" : "4482311-37",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.757616919710877,
+  "text" : "and the rapid growth of our rosé wines, in particular Chateau d'Esclan.",
+  "track" : "asr",
+  "wallSeconds" : 0.328990208
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.26,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00114021",
+  "model" : "parakeet-ultra",
+  "rtfx" : 18.7969689261041,
+  "text" : "That's it, that's it from me now.",
+  "track" : "asr",
+  "wallSeconds" : 0.067032084
+}

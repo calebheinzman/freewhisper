@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.65,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00056614",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.490924993006697,
+  "text" : "Well, or yeah, or if it's really, if it's really in a dark spot, that it gives out a, a, a sound or a signal. Yeah, so if lost.",
+  "track" : "asr",
+  "wallSeconds" : 0.495102208
+}

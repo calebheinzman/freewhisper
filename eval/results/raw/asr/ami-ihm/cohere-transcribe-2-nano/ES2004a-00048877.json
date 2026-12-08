@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.64,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00048877",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.885511272342761,
+  "text" : "It's not a vampire bat, honestly,",
+  "track" : "asr",
+  "wallSeconds" : 0.242524208
+}

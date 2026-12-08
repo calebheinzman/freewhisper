@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "5683-32866-0001",
   "model" : "parakeet-v3",
-  "rtfx" : 35.05226049603575,
+  "rtfx" : 50.75254320701489,
   "text" : "and he added something still less complimentary",
   "track" : "asr",
-  "wallSeconds" : 0.098995042
+  "wallSeconds" : 0.068370958
 }

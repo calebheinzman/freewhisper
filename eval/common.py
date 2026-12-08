@@ -172,6 +172,8 @@ SPEECH_MODELS = [
     "whisper-large-v3",
     "distil-whisper-large-v3",
     "parakeet-110m",
+    "parakeet-ultra",
+    "cohere-transcribe-2-nano",
 ]
 
 SUMMARY_MODELS = [

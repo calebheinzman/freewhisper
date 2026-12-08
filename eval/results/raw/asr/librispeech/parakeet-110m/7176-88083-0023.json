@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 9.645,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "7176-88083-0023",
   "model" : "parakeet-110m",
+  "rtfx" : 177.55959333495963,
+  "text" : "He had a lot of line out, and the place was none too free for a long cast, but he was impatient to drop his flies again on the spot where the big fish was feeding.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.054319791
 }

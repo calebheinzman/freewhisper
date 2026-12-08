@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00072964",
   "model" : "parakeet-v3",
-  "rtfx" : 54.46274209084154,
+  "rtfx" : 81.35682183512122,
   "text" : "There. Okay, I'm not much of an artist, but here we go.",
   "track" : "asr",
-  "wallSeconds" : 0.113839292
+  "wallSeconds" : 0.0762075
 }

@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00200029",
   "model" : "parakeet-v3",
-  "rtfx" : 55.39562152701397,
+  "rtfx" : 81.70946585540304,
   "text" : "Mm-hmm yeah. Do we agree uh uh removing like money?",
   "track" : "asr",
-  "wallSeconds" : 0.13069625
+  "wallSeconds" : 0.088606625
 }

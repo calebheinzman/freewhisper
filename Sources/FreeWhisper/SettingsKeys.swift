@@ -16,6 +16,11 @@ enum SettingsKeys {
     /// 0 means it waits until answered. It never starts a recording on its own —
     /// the key keeps its old name only so existing preferences carry over.
     static let autoStartCountdown = "autoStartCountdown"
+    /// Record a detected call straight away instead of asking. Off by default:
+    /// it is the one setting under which the app records without a click, so
+    /// it has to be something the user chose. Recordings it starts that come
+    /// in under `AutoRecordPolicy.minimumKeptDuration` are deleted.
+    static let autoRecord = "autoRecordDetectedCalls"
     static let watchedApps = "watchedApps"
     static let dictationMode = "dictationMode"
     /// The built-in ⌘⎋ hold-to-talk chord. On by default so dictation works
@@ -34,6 +39,7 @@ enum SettingsKeys {
             autoDetect: true,
             autoTranscribe: true,
             autoStartCountdown: 5,
+            autoRecord: false,
             dictationModel: ModelCatalog.defaultDictationTranscriber.id,
             chordEnabled: true,
             screenshotAllDisplays: true,

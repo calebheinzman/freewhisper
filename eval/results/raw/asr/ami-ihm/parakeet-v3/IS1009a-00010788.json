@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00010788",
   "model" : "parakeet-v3",
-  "rtfx" : 65.1182537362563,
+  "rtfx" : 88.02159908043518,
   "text" : "Very good. And as you already know, I'm Betty, I'm the project manager for today. So why don't we look at the presentation to see what we really are supposed to do?",
   "track" : "asr",
-  "wallSeconds" : 0.158020208
+  "wallSeconds" : 0.116903125
 }

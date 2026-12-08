@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-255",
   "model" : "parakeet-v3",
-  "rtfx" : 73.09655103751497,
+  "rtfx" : 98.647283949012,
   "text" : "That's up five percent, but s uh sales were up fourteen percent, not including scope or currency, and uh gross margin was up uh uh uh uh two percent. You",
   "track" : "asr",
-  "wallSeconds" : 0.1556845
+  "wallSeconds" : 0.1153605
 }

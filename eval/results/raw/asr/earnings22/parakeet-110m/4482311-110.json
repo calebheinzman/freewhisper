@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 3.420125,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-110",
   "model" : "parakeet-110m",
+  "rtfx" : 107.6947478120502,
+  "text" : "Bungari was very successful in its stores.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.031757584
 }

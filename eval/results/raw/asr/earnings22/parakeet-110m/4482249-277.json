@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 6.3799375,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482249-277",
   "model" : "parakeet-110m",
+  "rtfx" : 163.80059459684838,
+  "text" : "Yes, lead times, of course, are a function of the book to bill ratio. You could",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.038949416
 }

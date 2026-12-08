@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.06,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00137977",
+  "model" : "parakeet-ultra",
+  "rtfx" : 16.97348835593879,
+  "text" : "Follow a lot.",
+  "track" : "asr",
+  "wallSeconds" : 0.062450333
+}

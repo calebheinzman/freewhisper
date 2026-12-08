@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00071124",
+  "model" : "parakeet-ultra",
+  "rtfx" : 34.277218236467284,
+  "text" : "Yeah. Okay.",
+  "track" : "asr",
+  "wallSeconds" : 0.058347792
+}

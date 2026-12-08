@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00045037",
   "model" : "parakeet-v3",
-  "rtfx" : 66.20585918870991,
+  "rtfx" : 89.50879746114127,
   "text" : "Would you like it to be smaller, bigger? Yeah. Have more have more buttons on it or maybe clearly better marked buttons, you know, things like that.",
   "track" : "asr",
-  "wallSeconds" : 0.154215958
+  "wallSeconds" : 0.114067
 }

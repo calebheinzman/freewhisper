@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.62,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00069157",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 8.511679821625455,
+  "text" : "It lives for the fun.",
+  "track" : "asr",
+  "wallSeconds" : 0.190326708
+}

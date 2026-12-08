@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 11.18,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-111",
   "model" : "parakeet-110m",
+  "rtfx" : 270.0358053468876,
+  "text" : "It seeks to concentrate now as Tiffany is doing all its dual resales in its own stores.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.041401917
 }

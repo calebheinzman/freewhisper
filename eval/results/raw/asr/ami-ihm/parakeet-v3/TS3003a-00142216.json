@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00142216",
   "model" : "parakeet-v3",
-  "rtfx" : 20.42392735358754,
+  "rtfx" : 32.11656878670026,
   "text" : "But maybe just a little lead. I don't know.",
   "track" : "asr",
-  "wallSeconds" : 0.108206417
+  "wallSeconds" : 0.068811834
 }

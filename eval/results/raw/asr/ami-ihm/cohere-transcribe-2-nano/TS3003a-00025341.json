@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.55,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00025341",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.576864377121353,
+  "text" : "And we've got our user interface designer, it's also, uh,",
+  "track" : "asr",
+  "wallSeconds" : 0.298758708
+}

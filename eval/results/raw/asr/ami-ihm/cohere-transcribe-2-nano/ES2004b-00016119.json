@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.61,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004b-00016119",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 22.988387995635893,
+  "text" : "Okay, um, three presentations I've got written here so",
+  "track" : "asr",
+  "wallSeconds" : 0.24403625
+}

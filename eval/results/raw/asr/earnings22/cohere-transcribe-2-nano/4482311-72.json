@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.3400625,
+  "dataset" : "earnings22",
+  "id" : "4482311-72",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.616283931142664,
+  "text" : "Will be reopening as of early March this year, and I invite you all to come and visit it.",
+  "track" : "asr",
+  "wallSeconds" : 0.340565417
+}

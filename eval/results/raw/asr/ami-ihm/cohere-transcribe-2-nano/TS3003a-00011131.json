@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.22,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00011131",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.979873323420948,
+  "text" : "Let's do it read only,",
+  "track" : "asr",
+  "wallSeconds" : 0.202188125
+}

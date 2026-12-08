@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "2094-142345-0055",
   "model" : "parakeet-v3",
-  "rtfx" : 27.565227322279554,
+  "rtfx" : 35.582220345827814,
   "text" : "But you know more about that than I do, sir.",
   "track" : "asr",
-  "wallSeconds" : 0.096317
+  "wallSeconds" : 0.074615917
 }

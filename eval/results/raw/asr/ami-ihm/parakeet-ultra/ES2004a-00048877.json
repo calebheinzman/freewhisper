@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.64,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00048877",
+  "model" : "parakeet-ultra",
+  "rtfx" : 39.19841265434041,
+  "text" : "It's not a vampire bat, honestly.",
+  "track" : "asr",
+  "wallSeconds" : 0.067349666
+}

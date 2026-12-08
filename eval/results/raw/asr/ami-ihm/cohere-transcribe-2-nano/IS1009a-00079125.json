@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.7,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00079125",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.30246424948929,
+  "text" : "How about two people? Yeah, I think. Yeah.",
+  "track" : "asr",
+  "wallSeconds" : 0.238885958
+}

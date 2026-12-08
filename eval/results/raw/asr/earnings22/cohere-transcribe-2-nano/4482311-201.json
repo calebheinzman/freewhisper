@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.240125,
+  "dataset" : "earnings22",
+  "id" : "4482311-201",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.01064204891518,
+  "text" : "The first region is Asia, 35% of sales, up five points in two years.",
+  "track" : "asr",
+  "wallSeconds" : 0.290946041
+}

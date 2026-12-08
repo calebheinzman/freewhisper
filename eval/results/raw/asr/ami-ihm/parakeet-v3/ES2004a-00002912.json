@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00002912",
   "model" : "parakeet-v3",
-  "rtfx" : 13.569446220722648,
+  "rtfx" : 21.520633057271613,
   "text" : "She's gonna answer me.",
   "track" : "asr",
-  "wallSeconds" : 0.100225166
+  "wallSeconds" : 0.063195167
 }

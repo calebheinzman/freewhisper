@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.605,
+  "dataset" : "librispeech",
+  "id" : "2300-131720-0009",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 22.123303556349494,
+  "text" : "For some years, it was not found feasible to operate motors on alternating current circuits, and that reason was often urged against it seriously.",
+  "track" : "asr",
+  "wallSeconds" : 0.434157583
+}

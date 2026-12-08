@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00006154",
   "model" : "parakeet-v3",
-  "rtfx" : 10.242204061855276,
+  "rtfx" : 16.80560304679383,
   "text" : "Yeah, that's a good plan.",
   "track" : "asr",
-  "wallSeconds" : 0.100564292
+  "wallSeconds" : 0.061289083
 }

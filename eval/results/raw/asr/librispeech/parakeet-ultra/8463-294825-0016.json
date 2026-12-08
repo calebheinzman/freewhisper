@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.475,
+  "dataset" : "librispeech",
+  "id" : "8463-294825-0016",
+  "model" : "parakeet-ultra",
+  "rtfx" : 54.98055181233898,
+  "text" : "milligram, roughly one twenty eight thousandth of an ounce.",
+  "track" : "asr",
+  "wallSeconds" : 0.081392417
+}

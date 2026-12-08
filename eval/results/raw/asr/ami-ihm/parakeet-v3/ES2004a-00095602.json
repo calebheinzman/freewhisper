@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00095602",
   "model" : "parakeet-v3",
-  "rtfx" : 18.95887285006266,
+  "rtfx" : 29.232261008441707,
   "text" : "But it might have been a little bit more.",
   "track" : "asr",
-  "wallSeconds" : 0.108128791
+  "wallSeconds" : 0.070128
 }

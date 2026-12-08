@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.03,
+  "dataset" : "librispeech",
+  "id" : "8555-284449-0018",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.017983382703378,
+  "text" : "So Gip Gisizel ordered the captain to take a file of soldiers and escort the raving beauties to their new home.",
+  "track" : "asr",
+  "wallSeconds" : 0.39016575
+}

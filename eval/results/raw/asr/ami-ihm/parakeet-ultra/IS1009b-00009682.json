@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.04,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00009682",
+  "model" : "parakeet-ultra",
+  "rtfx" : 29.02336050451023,
+  "text" : "From partition four, I believe, yes.",
+  "track" : "asr",
+  "wallSeconds" : 0.070288208
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.08,
+  "dataset" : "librispeech",
+  "id" : "260-123288-0001",
+  "model" : "parakeet-ultra",
+  "rtfx" : 67.96399497660454,
+  "text" : "The weather if we may use the term, will change before long.",
+  "track" : "asr",
+  "wallSeconds" : 0.074745459
+}

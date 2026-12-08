@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.3600625,
+  "dataset" : "earnings22",
+  "id" : "4482311-102",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.350031560401316,
+  "text" : "Moving on to watches and jewelry.",
+  "track" : "asr",
+  "wallSeconds" : 0.228024667
+}

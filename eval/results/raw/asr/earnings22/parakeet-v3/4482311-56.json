@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-56",
   "model" : "parakeet-v3",
-  "rtfx" : 24.63189765239774,
+  "rtfx" : 39.603212591202684,
   "text" : "It was far more than um a fashion show.",
   "track" : "asr",
-  "wallSeconds" : 0.110428459
+  "wallSeconds" : 0.068682875
 }

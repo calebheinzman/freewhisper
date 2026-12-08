@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.025,
+  "dataset" : "librispeech",
+  "id" : "61-70968-0024",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.455417747664033,
+  "text" : "Spoke the squire, losing all patient, and it was to you that I gave another person consolation.",
+  "track" : "asr",
+  "wallSeconds" : 0.345165042
+}

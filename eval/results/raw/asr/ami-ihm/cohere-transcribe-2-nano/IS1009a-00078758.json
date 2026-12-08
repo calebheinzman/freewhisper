@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.35,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00078758",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.111860490159739,
+  "text" : "Okay, I think I have enough to think about till our next meeting. Mm-hmm, how about you people? Yeah, I think, yeah.",
+  "track" : "asr",
+  "wallSeconds" : 0.42019975
+}

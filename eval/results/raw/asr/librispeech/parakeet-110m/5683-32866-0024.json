@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 9.855,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "5683-32866-0024",
   "model" : "parakeet-110m",
+  "rtfx" : 145.07928387805538,
+  "text" : "I shan't trouble you about my train of thoughts or fancies, but I began to feel very like a gentleman in a ghost story, watching experimentally in a haunted chamber.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.067928375
 }

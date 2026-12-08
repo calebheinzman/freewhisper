@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.60025,
+  "dataset" : "earnings22",
+  "id" : "4482249-397",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.496887755052306,
+  "text" : "Good afternoon and also congratulations on the numbers and indeed, uh, the new emissions initiative.",
+  "track" : "asr",
+  "wallSeconds" : 0.320071208
+}

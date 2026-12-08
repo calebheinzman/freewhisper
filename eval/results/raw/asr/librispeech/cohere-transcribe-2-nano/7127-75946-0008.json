@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.46,
+  "dataset" : "librispeech",
+  "id" : "7127-75946-0008",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.903492940813305,
+  "text" : "Does your Majesty then no longer believe the disloyal attempt?",
+  "track" : "asr",
+  "wallSeconds" : 0.263850792
+}

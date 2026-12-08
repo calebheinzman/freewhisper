@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482249-358",
   "model" : "parakeet-v3",
-  "rtfx" : 30.94871524000628,
+  "rtfx" : 48.37845100271637,
   "text" : "Um two questions if I may.",
   "track" : "asr",
-  "wallSeconds" : 0.099517459
+  "wallSeconds" : 0.063663417
 }

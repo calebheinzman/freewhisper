@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00027231",
   "model" : "parakeet-v3",
-  "rtfx" : 31.846213412681568,
+  "rtfx" : 50.66258752996297,
   "text" : "No, who would like to go next? Me. Okay.",
   "track" : "asr",
-  "wallSeconds" : 0.109589167
+  "wallSeconds" : 0.068887125
 }

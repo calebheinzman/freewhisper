@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5,
+  "dataset" : "librispeech",
+  "id" : "6930-81414-0020",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.82561640830022,
+  "text" : "I say, you do know what this means, and you must tell us.",
+  "track" : "asr",
+  "wallSeconds" : 0.280495209
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.9000625,
+  "dataset" : "earnings22",
+  "id" : "4482311-84",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.390927008186203,
+  "text" : "Great brand growing strong with, uh, J.W. Anderson.",
+  "track" : "asr",
+  "wallSeconds" : 0.266439125
+}

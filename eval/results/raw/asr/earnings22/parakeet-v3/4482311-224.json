@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-224",
   "model" : "parakeet-v3",
-  "rtfx" : 23.8132690620399,
+  "rtfx" : 35.66298338837431,
   "text" : "Now looking at the various business lines then uh",
   "track" : "asr",
-  "wallSeconds" : 0.108340333
+  "wallSeconds" : 0.072342167
 }

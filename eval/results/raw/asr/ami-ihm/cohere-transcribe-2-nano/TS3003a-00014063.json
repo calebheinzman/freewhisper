@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.14,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00014063",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 6.30171535179395,
+  "text" : "This is our agenda,",
+  "track" : "asr",
+  "wallSeconds" : 0.180903125
+}

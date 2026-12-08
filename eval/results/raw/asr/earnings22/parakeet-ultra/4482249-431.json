@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.019875,
+  "dataset" : "earnings22",
+  "id" : "4482249-431",
+  "model" : "parakeet-ultra",
+  "rtfx" : 33.480255554361754,
+  "text" : "That would be my first question.",
+  "track" : "asr",
+  "wallSeconds" : 0.060330334
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.515,
+  "dataset" : "librispeech",
+  "id" : "1580-141084-0005",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.930499503686477,
+  "text" : "That is very important, said Holmes.",
+  "track" : "asr",
+  "wallSeconds" : 0.21080425
+}

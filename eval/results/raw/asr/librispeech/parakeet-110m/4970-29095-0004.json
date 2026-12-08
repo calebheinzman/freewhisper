@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 9.61,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4970-29095-0004",
   "model" : "parakeet-110m",
+  "rtfx" : 192.4342887465489,
+  "text" : "I heard Father tell Cousin Abner that he was whipped so often for whistling when he was a boy that he was determined to have what compensation he could get now.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.049939125
 }

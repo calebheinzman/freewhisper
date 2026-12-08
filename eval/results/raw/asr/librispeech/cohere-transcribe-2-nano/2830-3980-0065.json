@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.515,
+  "dataset" : "librispeech",
+  "id" : "2830-3980-0065",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.133481818158536,
+  "text" : "Paul answers, \"The man who is named Jesus Christ and the Son of God gave himself for our sins.\"",
+  "track" : "asr",
+  "wallSeconds" : 0.340502584
+}

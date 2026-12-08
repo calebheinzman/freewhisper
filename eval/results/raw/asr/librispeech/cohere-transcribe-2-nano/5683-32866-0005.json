@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.59,
+  "dataset" : "librispeech",
+  "id" : "5683-32866-0005",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.31739162173718,
+  "text" : "And he made a little dip of his cane towards Brandon Hall over his shoulder.",
+  "track" : "asr",
+  "wallSeconds" : 0.299659375
+}

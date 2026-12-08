@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-129",
   "model" : "parakeet-v3",
-  "rtfx" : 65.44088560248292,
+  "rtfx" : 96.6345987721608,
   "text" : "This year they launched the Chronomaster Sport that received the chronograph watch prize at the Grand Prix of Geneva.",
   "track" : "asr",
-  "wallSeconds" : 0.157393958
+  "wallSeconds" : 0.106587083
 }

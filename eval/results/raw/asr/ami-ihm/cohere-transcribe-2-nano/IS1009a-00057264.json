@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.12,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00057264",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 14.64885414831745,
+  "text" : "You know, so it should either be floss or a light should blink.",
+  "track" : "asr",
+  "wallSeconds" : 0.281250667
+}

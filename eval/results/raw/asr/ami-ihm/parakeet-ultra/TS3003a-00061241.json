@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.27,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00061241",
+  "model" : "parakeet-ultra",
+  "rtfx" : 33.752618169774834,
+  "text" : "Have you got no text tool? No.",
+  "track" : "asr",
+  "wallSeconds" : 0.067254042
+}

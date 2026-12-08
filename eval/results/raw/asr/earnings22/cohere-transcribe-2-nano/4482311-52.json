@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.680125,
+  "dataset" : "earnings22",
+  "id" : "4482311-52",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.911508777898646,
+  "text" : "Louis Vuitton is far more than just a fashion company.",
+  "track" : "asr",
+  "wallSeconds" : 0.259230209
+}

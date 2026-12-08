@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.71,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00025453",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 12.86682517360825,
+  "text" : "And I see them as majestic,",
+  "track" : "asr",
+  "wallSeconds" : 0.210619167
+}

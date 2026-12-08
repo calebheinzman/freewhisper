@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.24,
+  "dataset" : "earnings22",
+  "id" : "4482311-183",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.941658779149797,
+  "text" : "have so all in all not much of a currency in effect in, uh, 2021.",
+  "track" : "asr",
+  "wallSeconds" : 0.30929675
+}

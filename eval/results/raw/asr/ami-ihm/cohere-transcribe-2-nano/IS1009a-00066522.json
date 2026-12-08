@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.71,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00066522",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 8.998439395010946,
+  "text" : "Well, because you're, because you're silly, because people are silly.",
+  "track" : "asr",
+  "wallSeconds" : 0.301163333
+}

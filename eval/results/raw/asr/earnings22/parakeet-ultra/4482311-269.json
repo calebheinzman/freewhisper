@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.92025,
+  "dataset" : "earnings22",
+  "id" : "4482311-269",
+  "model" : "parakeet-ultra",
+  "rtfx" : 60.86866428214657,
+  "text" : "This is more than the growth in revenue, so we can certainly be pleased with that.",
+  "track" : "asr",
+  "wallSeconds" : 0.080833875
+}

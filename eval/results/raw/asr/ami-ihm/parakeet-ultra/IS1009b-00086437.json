@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.11,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00086437",
+  "model" : "parakeet-ultra",
+  "rtfx" : 43.146952833166274,
+  "text" : "It just build the mold basically and uh you know.",
+  "track" : "asr",
+  "wallSeconds" : 0.07207925
+}

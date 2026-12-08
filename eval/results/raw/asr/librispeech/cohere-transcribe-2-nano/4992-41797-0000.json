@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.485,
+  "dataset" : "librispeech",
+  "id" : "4992-41797-0000",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 20.892289934461896,
+  "text" : "Yes, dead these four years, and a good job for her too.",
+  "track" : "asr",
+  "wallSeconds" : 0.262537042
+}

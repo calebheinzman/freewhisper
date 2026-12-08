@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 11.6450625,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "6930-75918-0019",
   "model" : "parakeet-110m",
+  "rtfx" : 191.50582880917975,
+  "text" : "Upon the large square in front of the hotel the shadows of the tenths, intersected by the golden moon beams, formed, as it were, a huge mosaic of jet and yellow flagstones,",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.060807875
 }

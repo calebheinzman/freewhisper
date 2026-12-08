@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.0000625,
+  "dataset" : "earnings22",
+  "id" : "4482311-225",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 14.506144498256766,
+  "text" : "Uh, the 14%, which is, uh, an organic growth, uh, compared with twenty nineteen.",
+  "track" : "asr",
+  "wallSeconds" : 0.344685833
+}

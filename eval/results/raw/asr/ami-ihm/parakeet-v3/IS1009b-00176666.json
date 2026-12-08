@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00176666",
   "model" : "parakeet-v3",
-  "rtfx" : 14.179579917550203,
+  "rtfx" : 22.98534939547406,
   "text" : "And a middle aged.",
   "track" : "asr",
-  "wallSeconds" : 0.10084925
+  "wallSeconds" : 0.062213542
 }

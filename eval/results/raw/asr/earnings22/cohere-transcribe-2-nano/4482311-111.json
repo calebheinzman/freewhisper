@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.18,
+  "dataset" : "earnings22",
+  "id" : "4482311-111",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 25.046605336461543,
+  "text" : "It seeks to, to, to concentrate now, as, as Tiffany is doing, all its jewelry sales in its own, uh, stores.",
+  "track" : "asr",
+  "wallSeconds" : 0.446367875
+}

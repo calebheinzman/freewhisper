@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "908-157963-0027",
   "model" : "parakeet-v3",
-  "rtfx" : 38.140797516849396,
+  "rtfx" : 68.40198957757902,
   "text" : "And lay me down in thy cold bed, And leave my shining lot.",
   "track" : "asr",
-  "wallSeconds" : 0.136992416
+  "wallSeconds" : 0.076386667
 }

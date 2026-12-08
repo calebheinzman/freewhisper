@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "908-31957-0008",
   "model" : "parakeet-v3",
-  "rtfx" : 63.81223067754654,
+  "rtfx" : 92.56025552366393,
   "text" : "Nay, I rather thrill'd, distrusting every light that seemed to gild the onward path, and feared to overlean a finger even.",
   "track" : "asr",
-  "wallSeconds" : 0.156788125
+  "wallSeconds" : 0.10809175
 }

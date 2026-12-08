@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.67,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00085882",
+  "model" : "parakeet-ultra",
+  "rtfx" : 22.71006802726084,
+  "text" : "You have to go really slow when you're writing.",
+  "track" : "asr",
+  "wallSeconds" : 0.073535667
+}

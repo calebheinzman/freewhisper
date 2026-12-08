@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.280125,
+  "dataset" : "earnings22",
+  "id" : "4482249-324",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 12.835045634388718,
+  "text" : "maybe max 10%.",
+  "track" : "asr",
+  "wallSeconds" : 0.177648375
+}

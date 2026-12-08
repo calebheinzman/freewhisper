@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.25,
+  "dataset" : "librispeech",
+  "id" : "1580-141083-0031",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.23632380828549,
+  "text" : "Holmes held out a small chip with the letters N N and a space of clear wood after them. You see.",
+  "track" : "asr",
+  "wallSeconds" : 0.342722583
+}

@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00025453",
   "model" : "parakeet-v3",
-  "rtfx" : 27.422361375359124,
+  "rtfx" : 43.21755493892132,
   "text" : "And I see them as majestic.",
   "track" : "asr",
-  "wallSeconds" : 0.098824458
+  "wallSeconds" : 0.062706
 }

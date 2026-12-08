@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.04,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00042895",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 20.231989572486167,
+  "text" : "I guess we, we use them, we use them right every day, and, um.",
+  "track" : "asr",
+  "wallSeconds" : 0.298537125
+}

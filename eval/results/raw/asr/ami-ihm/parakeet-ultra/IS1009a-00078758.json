@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.35,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00078758",
+  "model" : "parakeet-ultra",
+  "rtfx" : 74.9601958408896,
+  "text" : "Okay, I think I have enough to think about till our next meeting. How about you people?",
+  "track" : "asr",
+  "wallSeconds" : 0.084711625
+}

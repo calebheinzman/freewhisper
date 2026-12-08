@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 6.58,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-117",
   "model" : "parakeet-110m",
+  "rtfx" : 190.46240683117446,
+  "text" : "watch wonderful watch. It's so successful that it's difficult to find",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.0345475
 }

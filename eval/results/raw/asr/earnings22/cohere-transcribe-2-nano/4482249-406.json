@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.7600625,
+  "dataset" : "earnings22",
+  "id" : "4482249-406",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.12588302601088,
+  "text" : "So roughly two-thirds of our sales revenue of the group are single-use products.",
+  "track" : "asr",
+  "wallSeconds" : 0.319989583
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.1600625,
+  "dataset" : "earnings22",
+  "id" : "4482311-212",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.362064763424065,
+  "text" : "Japan, uh, had an overall growth of 5% over the year.",
+  "track" : "asr",
+  "wallSeconds" : 0.270801
+}

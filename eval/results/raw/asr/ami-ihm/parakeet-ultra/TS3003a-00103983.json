@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.62,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00103983",
+  "model" : "parakeet-ultra",
+  "rtfx" : 42.34523080777164,
+  "text" : "Mine is a bit more skinny.",
+  "track" : "asr",
+  "wallSeconds" : 0.061872375
+}

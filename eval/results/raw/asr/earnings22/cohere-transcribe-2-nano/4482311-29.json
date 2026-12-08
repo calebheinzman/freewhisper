@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.2400625,
+  "dataset" : "earnings22",
+  "id" : "4482311-29",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 12.124114496163248,
+  "text" : "Lastly, the climate.",
+  "track" : "asr",
+  "wallSeconds" : 0.184760916
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 15.27,
+  "dataset" : "librispeech",
+  "id" : "672-122797-0064",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 22.669643758499262,
+  "text" : "At last, the little mice stayed away also, and the tree sighed. After all. It was very pleasant when the sleek little mice sat round me and listened to what I told them.",
+  "track" : "asr",
+  "wallSeconds" : 0.673588
+}

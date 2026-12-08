@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482249-84",
   "model" : "parakeet-v3",
-  "rtfx" : 42.64957584713661,
+  "rtfx" : 63.04553630717784,
   "text" : "It's a f yeah, rather small company still but fast growing and highly profitable.",
   "track" : "asr",
-  "wallSeconds" : 0.13364875
+  "wallSeconds" : 0.090411833
 }

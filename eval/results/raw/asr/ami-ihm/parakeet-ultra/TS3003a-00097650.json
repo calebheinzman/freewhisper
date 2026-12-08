@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.11,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00097650",
+  "model" : "parakeet-ultra",
+  "rtfx" : 17.382351041277214,
+  "text" : "Garfield, yeah.",
+  "track" : "asr",
+  "wallSeconds" : 0.063857875
+}

@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-29",
   "model" : "parakeet-v3",
-  "rtfx" : 23.633797062268055,
-  "text" : "",
+  "rtfx" : 19.07611843568203,
+  "text" : "Lastly the climate well",
   "track" : "asr",
-  "wallSeconds" : 0.094782167
+  "wallSeconds" : 0.117427584
 }

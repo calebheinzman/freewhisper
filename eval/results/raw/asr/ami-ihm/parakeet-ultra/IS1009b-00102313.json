@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.27,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00102313",
+  "model" : "parakeet-ultra",
+  "rtfx" : 20.153198585556485,
+  "text" : "Because the clock could be",
+  "track" : "asr",
+  "wallSeconds" : 0.063017292
+}

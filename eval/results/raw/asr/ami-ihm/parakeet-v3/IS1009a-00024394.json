@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00024394",
   "model" : "parakeet-v3",
-  "rtfx" : 15.266680240868583,
+  "rtfx" : 23.318302551114957,
   "text" : "I can't write this thing.",
   "track" : "asr",
-  "wallSeconds" : 0.098908209
+  "wallSeconds" : 0.064756
 }

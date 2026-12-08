@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00149432",
   "model" : "parakeet-v3",
-  "rtfx" : 31.006523049878805,
+  "rtfx" : 46.511069531647934,
   "text" : "Timer. Yeah. And then you can use a timer as well.",
   "track" : "asr",
-  "wallSeconds" : 0.109331833
+  "wallSeconds" : 0.072885875
 }

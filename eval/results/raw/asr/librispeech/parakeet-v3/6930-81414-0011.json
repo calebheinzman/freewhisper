@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "6930-81414-0011",
   "model" : "parakeet-v3",
-  "rtfx" : 40.536286444924556,
+  "rtfx" : 64.52129516423737,
   "text" : "a feeling of freedom, and I was awake. Where?",
   "track" : "asr",
-  "wallSeconds" : 0.1159455
+  "wallSeconds" : 0.072844167
 }

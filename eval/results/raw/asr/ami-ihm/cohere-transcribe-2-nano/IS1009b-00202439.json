@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.51,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00202439",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.088684642642088,
+  "text" : "and we'll see you once we're lunch.",
+  "track" : "asr",
+  "wallSeconds" : 0.248793583
+}

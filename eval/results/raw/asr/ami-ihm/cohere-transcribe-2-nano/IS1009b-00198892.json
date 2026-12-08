@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.31,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00198892",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 22.666430323871165,
+  "text" : "But I think I, I think to sum it up, the target group is basically everybody. If money permits, we can address some features for some subgroups within that.",
+  "track" : "asr",
+  "wallSeconds" : 0.498975791
+}

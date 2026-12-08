@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.3399375,
+  "dataset" : "earnings22",
+  "id" : "4482311-237",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.278812988287536,
+  "text" : "So, uh, that is, of course, that, uh, fashion and leather goods were the main driver.",
+  "track" : "asr",
+  "wallSeconds" : 0.3494995
+}

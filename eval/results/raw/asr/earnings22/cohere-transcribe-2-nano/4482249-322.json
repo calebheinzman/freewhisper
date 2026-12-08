@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.5399375,
+  "dataset" : "earnings22",
+  "id" : "4482249-322",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 23.98702452380309,
+  "text" : "So all those fundamentals are fully intact, very strong, uh, and has of course led to quite a strong underlying market growth.",
+  "track" : "asr",
+  "wallSeconds" : 0.397712417
+}

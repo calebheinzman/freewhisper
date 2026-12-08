@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 14.81,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4970-29095-0007",
   "model" : "parakeet-110m",
+  "rtfx" : 232.26393174658543,
+  "text" : "I have not asked him, Ruth replied, with a look that might imply that she was one of those determined little bodies, who first made up her own mind and then compelled others to make up theirs, in accordance with hers.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.063763667
 }

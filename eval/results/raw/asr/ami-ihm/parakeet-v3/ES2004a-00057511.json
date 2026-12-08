@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00057511",
   "model" : "parakeet-v3",
-  "rtfx" : 25.737222294235977,
-  "text" : "",
+  "rtfx" : 7.288833739953071,
+  "text" : "It's about seventeen point",
   "track" : "asr",
-  "wallSeconds" : 0.099078291
+  "wallSeconds" : 0.349850208
 }

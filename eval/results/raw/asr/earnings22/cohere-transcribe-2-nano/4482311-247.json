@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.580125,
+  "dataset" : "earnings22",
+  "id" : "4482311-247",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.409233108561846,
+  "text" : "And then for the second half of this presentation, looking at the profit, I, I showed here you have the, uh, income statement, well, the first line is revenue, so that was already, uh, discussed.",
+  "track" : "asr",
+  "wallSeconds" : 0.545107833
+}

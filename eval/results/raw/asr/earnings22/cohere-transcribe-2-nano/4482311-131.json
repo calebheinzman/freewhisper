@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.72,
+  "dataset" : "earnings22",
+  "id" : "4482311-131",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 20.24439264388848,
+  "text" : "Well, um, I'll, uh, skip over DFS.",
+  "track" : "asr",
+  "wallSeconds" : 0.282547375
+}

@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00085882",
   "model" : "parakeet-v3",
-  "rtfx" : 14.551564650018182,
+  "rtfx" : 24.298964683681024,
   "text" : "You have to go really slow on when you're writing.",
   "track" : "asr",
-  "wallSeconds" : 0.114764291
+  "wallSeconds" : 0.068727208
 }

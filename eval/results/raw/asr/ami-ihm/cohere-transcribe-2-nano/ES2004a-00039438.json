@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.89,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00039438",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.195134666003803,
+  "text" : "Yeah, it can be a crocodile. It can be a crocodile. Well, it was, it was an first, firstly, it was an attempt at a T Rex, and then it sort of changed into a pelican, but it can be a crocodile.",
+  "track" : "asr",
+  "wallSeconds" : 0.691474666
+}

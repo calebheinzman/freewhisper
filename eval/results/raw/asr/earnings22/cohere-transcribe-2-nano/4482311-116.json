@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.14,
+  "dataset" : "earnings22",
+  "id" : "4482311-116",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 13.444031925185405,
+  "text" : "It's the watch that I'm wearing here, the Carrera Porsche.",
+  "track" : "asr",
+  "wallSeconds" : 0.307943333
+}

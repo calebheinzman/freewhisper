@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00097550",
   "model" : "parakeet-v3",
-  "rtfx" : 19.416076837071525,
+  "rtfx" : 28.743432792865093,
   "text" : "Garfield. Garfield. Yeah. Yeah.",
   "track" : "asr",
-  "wallSeconds" : 0.108157792
+  "wallSeconds" : 0.073060167
 }

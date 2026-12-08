@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.7000625,
+  "dataset" : "earnings22",
+  "id" : "4482311-259",
+  "model" : "parakeet-ultra",
+  "rtfx" : 111.63485660695501,
+  "text" : "Operating margin stands at twenty seven percent.",
+  "track" : "asr",
+  "wallSeconds" : 0.077933208
+}

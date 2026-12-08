@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.06,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00043941",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.45103683565222,
+  "text" : "Here is the simple toolbar. It's what I just said. It's save, print, move back or forward one page. You can switch between the different drawings.",
+  "track" : "asr",
+  "wallSeconds" : 0.468975
+}

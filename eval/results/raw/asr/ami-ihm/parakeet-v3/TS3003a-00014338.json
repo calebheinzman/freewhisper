@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00014338",
   "model" : "parakeet-v3",
-  "rtfx" : 34.29667016646191,
+  "rtfx" : 49.552010254513235,
   "text" : "Uh we have our opening acquaintance tool training project plan discussion closing.",
   "track" : "asr",
-  "wallSeconds" : 0.12595975
+  "wallSeconds" : 0.087181125
 }

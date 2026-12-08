@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 7.815,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "1320-122617-0023",
   "model" : "parakeet-110m",
+  "rtfx" : 161.18913733306252,
+  "text" : "Uncas, who had already approached the door in readiness to lead the way, now recoiled, and placed himself once more in the bottom of the lodge.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.048483416
 }

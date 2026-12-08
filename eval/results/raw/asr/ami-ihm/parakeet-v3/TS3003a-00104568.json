@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00104568",
   "model" : "parakeet-v3",
-  "rtfx" : 11.577699008103442,
+  "rtfx" : 20.800545226412755,
   "text" : "Well the most interesting too.",
   "track" : "asr",
-  "wallSeconds" : 0.114012292
+  "wallSeconds" : 0.063459875
 }

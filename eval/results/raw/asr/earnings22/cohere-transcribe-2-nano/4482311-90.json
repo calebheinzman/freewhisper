@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.7400625,
+  "dataset" : "earnings22",
+  "id" : "4482311-90",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.661475201616774,
+  "text" : "also strong growth, strong growth of, uh, perfume and skin",
+  "track" : "asr",
+  "wallSeconds" : 0.268384291
+}

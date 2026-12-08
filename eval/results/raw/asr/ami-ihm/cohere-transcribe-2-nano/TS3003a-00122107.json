@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.01,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00122107",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 5.624203005885923,
+  "text" : "Does it do anything?",
+  "track" : "asr",
+  "wallSeconds" : 0.179581
+}

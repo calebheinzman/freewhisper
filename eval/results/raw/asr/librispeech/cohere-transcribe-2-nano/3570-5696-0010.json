@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.57,
+  "dataset" : "librispeech",
+  "id" : "3570-5696-0010",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.542501100334263,
+  "text" : "An article may be useful and wasteful both, and its utility to the consumer may be made up of use and waste in the most varying proportions.",
+  "track" : "asr",
+  "wallSeconds" : 0.431523416
+}

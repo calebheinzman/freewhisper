@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.2400625,
+  "dataset" : "earnings22",
+  "id" : "4482249-318",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 14.499370211418041,
+  "text" : "and respective of course also recurring business.",
+  "track" : "asr",
+  "wallSeconds" : 0.223462292
+}

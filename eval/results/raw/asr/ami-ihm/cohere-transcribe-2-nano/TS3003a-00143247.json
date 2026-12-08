@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.46,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00143247",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 20.167607817388827,
+  "text" : "Okay, any questions about this, uh, presentation, kickoff presentation?",
+  "track" : "asr",
+  "wallSeconds" : 0.270731167
+}

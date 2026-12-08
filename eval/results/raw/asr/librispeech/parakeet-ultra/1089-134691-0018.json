@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.09,
+  "dataset" : "librispeech",
+  "id" : "1089-134691-0018",
+  "model" : "parakeet-ultra",
+  "rtfx" : 54.10295256095537,
+  "text" : "again again",
+  "track" : "asr",
+  "wallSeconds" : 0.057113334
+}

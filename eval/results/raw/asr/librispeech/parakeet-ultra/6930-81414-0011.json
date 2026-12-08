@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.7,
+  "dataset" : "librispeech",
+  "id" : "6930-81414-0011",
+  "model" : "parakeet-ultra",
+  "rtfx" : 63.69491490969213,
+  "text" : "a feeling of freedom, and I was awake. Where?",
+  "track" : "asr",
+  "wallSeconds" : 0.07378925
+}

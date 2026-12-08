@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.1000625,
+  "dataset" : "earnings22",
+  "id" : "4482311-145",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 20.79819646161727,
+  "text" : "The numbers for January confirm growth at the same pace at the end of last year.",
+  "track" : "asr",
+  "wallSeconds" : 0.293297667
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.93,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00089635",
+  "model" : "parakeet-ultra",
+  "rtfx" : 57.380115891773514,
+  "text" : "Like a little network or",
+  "track" : "asr",
+  "wallSeconds" : 0.068490625
+}

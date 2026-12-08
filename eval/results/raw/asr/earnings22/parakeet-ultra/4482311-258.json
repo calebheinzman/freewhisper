@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.12025,
+  "dataset" : "earnings22",
+  "id" : "4482311-258",
+  "model" : "parakeet-ultra",
+  "rtfx" : 78.59201607106147,
+  "text" : "Well, this may not be uh uh significant, but it's still uh quite good to see that the profits are so up.",
+  "track" : "asr",
+  "wallSeconds" : 0.090597625
+}

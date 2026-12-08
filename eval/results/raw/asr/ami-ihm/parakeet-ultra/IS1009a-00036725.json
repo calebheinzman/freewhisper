@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.68,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00036725",
+  "model" : "parakeet-ultra",
+  "rtfx" : 82.24042005223062,
+  "text" : "Here's a project finance, which of course we all have to think about when we design this thing. Selling price is supposed to be 25 euro.",
+  "track" : "asr",
+  "wallSeconds" : 0.105544208
+}

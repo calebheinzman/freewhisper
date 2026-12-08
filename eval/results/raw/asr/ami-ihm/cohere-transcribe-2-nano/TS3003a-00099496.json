@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.7,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00099496",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 8.257048405945719,
+  "text" : "Yeah, just a blank sheet,",
+  "track" : "asr",
+  "wallSeconds" : 0.205884708
+}

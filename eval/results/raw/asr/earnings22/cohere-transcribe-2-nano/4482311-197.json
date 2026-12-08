@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.94,
+  "dataset" : "earnings22",
+  "id" : "4482311-197",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 24.19559510300264,
+  "text" : "And there was no slowdown at the end of the year because in, in Q4 we were at 51% above, uh, uh, the same period in 2019.",
+  "track" : "asr",
+  "wallSeconds" : 0.452148416
+}

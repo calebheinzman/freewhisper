@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.06,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00104642",
+  "model" : "parakeet-ultra",
+  "rtfx" : 29.763015456959742,
+  "text" : "Do we go back to our room? I think so, yeah.",
+  "track" : "asr",
+  "wallSeconds" : 0.069213417
+}

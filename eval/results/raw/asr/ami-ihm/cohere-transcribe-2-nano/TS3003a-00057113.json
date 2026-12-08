@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.87,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00057113",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.99563936671299,
+  "text" : "uh, I was trying to draw a dolphin, but I think his nose has to be a little bit, but it's close.",
+  "track" : "asr",
+  "wallSeconds" : 0.404221333
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.66,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00095879",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 8.292352046630912,
+  "text" : "I mean, you and I...",
+  "track" : "asr",
+  "wallSeconds" : 0.200184458
+}

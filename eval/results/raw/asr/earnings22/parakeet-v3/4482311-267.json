@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-267",
   "model" : "parakeet-v3",
-  "rtfx" : 55.87591021004808,
+  "rtfx" : 82.26808509480156,
   "text" : "So uh now let's look at uh profit from recurring operation at seventeen uh billion, l going line by line again.",
   "track" : "asr",
-  "wallSeconds" : 0.142817584
+  "wallSeconds" : 0.097000708
 }

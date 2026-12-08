@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.88,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00037960",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 13.744360770453437,
+  "text" : "Okay, now I'm gonna have to change what it was originally gonna be because that looks like a beak now, so",
+  "track" : "asr",
+  "wallSeconds" : 0.355054708
+}

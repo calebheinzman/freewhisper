@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.3800625,
+  "dataset" : "earnings22",
+  "id" : "4482311-23",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.794016759996637,
+  "text" : "As regards our commitment for the environment.",
+  "track" : "asr",
+  "wallSeconds" : 0.200975458
+}

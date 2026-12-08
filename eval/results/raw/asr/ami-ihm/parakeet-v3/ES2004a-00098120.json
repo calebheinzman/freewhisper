@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00098120",
   "model" : "parakeet-v3",
-  "rtfx" : 57.94995931055114,
+  "rtfx" : 79.10496812326805,
   "text" : "I think that's probably about it and then we'll come back and lose again. Yeah. And I get to do another fantastic PowerPoint presentation.",
   "track" : "asr",
-  "wallSeconds" : 0.143399583
+  "wallSeconds" : 0.105050292
 }

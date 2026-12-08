@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.71,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00027570",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 9.291086058684618,
+  "text" : "A silver sizzle.",
+  "track" : "asr",
+  "wallSeconds" : 0.184047375
+}

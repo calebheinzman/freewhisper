@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.94,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00045400",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 9.424023342703196,
+  "text" : "I hope that clicks in. I'll just, I'll hold it on, okay?",
+  "track" : "asr",
+  "wallSeconds" : 0.311968667
+}

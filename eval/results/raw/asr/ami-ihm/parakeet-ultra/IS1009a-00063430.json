@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.32,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00063430",
+  "model" : "parakeet-ultra",
+  "rtfx" : 48.09703431803077,
+  "text" : "I mean that we can discuss that later, you know.",
+  "track" : "asr",
+  "wallSeconds" : 0.069027125
+}

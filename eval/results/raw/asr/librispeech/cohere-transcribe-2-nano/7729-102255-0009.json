@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 18.56,
+  "dataset" : "librispeech",
+  "id" : "7729-102255-0009",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.879320081110926,
+  "text" : "All dissent, all non-compliance, all hesitation, all mere silence-even were in their stronghold towns, like Leavenworth, branded as abolitionism. Declared to be hostility to the public welfare, and punished with proscription, personal violence, expulsion, and frequently death.",
+  "track" : "asr",
+  "wallSeconds" : 0.933633541
+}

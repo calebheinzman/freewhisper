@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.740125,
+  "dataset" : "earnings22",
+  "id" : "4482249-253",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.0679195090006,
+  "text" : "But of course, with, uh, M&A, it's always difficult to make, uh, such projections.",
+  "track" : "asr",
+  "wallSeconds" : 0.357241334
+}

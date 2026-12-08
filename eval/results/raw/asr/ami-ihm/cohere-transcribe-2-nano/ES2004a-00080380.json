@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.12,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00080380",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.451115138175549,
+  "text" : "With menus and with menus,",
+  "track" : "asr",
+  "wallSeconds" : 0.202849167
+}

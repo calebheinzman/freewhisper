@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.35,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00014966",
+  "model" : "parakeet-ultra",
+  "rtfx" : 113.52919941260599,
+  "text" : "Uh maybe I can sit down, then I can take some notes or let's see",
+  "track" : "asr",
+  "wallSeconds" : 0.082357667
+}

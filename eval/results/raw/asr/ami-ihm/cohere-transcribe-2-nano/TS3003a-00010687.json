@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.88,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00010687",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.027007326597865,
+  "text" : "It's being modified by the administrator. Okay, let's do it read only,",
+  "track" : "asr",
+  "wallSeconds" : 0.32719825
+}

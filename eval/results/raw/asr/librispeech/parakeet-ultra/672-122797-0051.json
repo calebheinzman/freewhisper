@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.665,
+  "dataset" : "librispeech",
+  "id" : "672-122797-0051",
+  "model" : "parakeet-ultra",
+  "rtfx" : 67.74734009275097,
+  "text" : "I am by no means old, said the fir tree.",
+  "track" : "asr",
+  "wallSeconds" : 0.068858792
+}

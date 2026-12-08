@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.21,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00120040",
+  "model" : "parakeet-ultra",
+  "rtfx" : 20.262349872942504,
+  "text" : "You are number two.",
+  "track" : "asr",
+  "wallSeconds" : 0.059716667
+}

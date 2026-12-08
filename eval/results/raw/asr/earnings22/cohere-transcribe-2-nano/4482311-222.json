@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.12,
+  "dataset" : "earnings22",
+  "id" : "4482311-222",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.82072668498965,
+  "text" : "And we can be proud of this because it means that our people were able to make up for the, uh, uh, absence of tourists, uh, of tourists.",
+  "track" : "asr",
+  "wallSeconds" : 0.455649208
+}

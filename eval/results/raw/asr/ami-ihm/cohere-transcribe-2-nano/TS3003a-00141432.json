@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.62,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00141432",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.084405771186443,
+  "text" : "But they will also really drag up the production costs, so we'll have to see about that too.",
+  "track" : "asr",
+  "wallSeconds" : 0.328954959
+}

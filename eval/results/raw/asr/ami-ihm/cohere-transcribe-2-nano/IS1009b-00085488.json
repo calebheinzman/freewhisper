@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.98,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00085488",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.229363541644709,
+  "text" : "The fun, the fun shape.",
+  "track" : "asr",
+  "wallSeconds" : 0.195674625
+}

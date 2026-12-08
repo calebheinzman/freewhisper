@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00057762",
   "model" : "parakeet-v3",
-  "rtfx" : 12.53903984590037,
+  "rtfx" : 20.07285988454275,
   "text" : "I'm thinking about a sword fish.",
   "track" : "asr",
-  "wallSeconds" : 0.104473709
+  "wallSeconds" : 0.06526225
 }

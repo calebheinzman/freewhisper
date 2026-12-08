@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00066770",
   "model" : "parakeet-v3",
-  "rtfx" : 35.08818106396223,
+  "rtfx" : 51.73666346852514,
   "text" : "Oh yeah, well but then those people they can't help everybody.",
   "track" : "asr",
-  "wallSeconds" : 0.110863541
+  "wallSeconds" : 0.075188459
 }

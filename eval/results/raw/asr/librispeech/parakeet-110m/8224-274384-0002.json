@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 9.815,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "8224-274384-0002",
   "model" : "parakeet-110m",
+  "rtfx" : 174.0927312072085,
+  "text" : "They informed the English Parliament of this unexpected incident, and assured them that they had entered into no private treaty with the king.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.056378
 }

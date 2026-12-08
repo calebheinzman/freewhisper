@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.69,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00081627",
+  "model" : "parakeet-ultra",
+  "rtfx" : 41.48644290133726,
+  "text" : "My granddad can answer his",
+  "track" : "asr",
+  "wallSeconds" : 0.064840459
+}

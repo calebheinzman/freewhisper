@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "1580-141084-0007",
   "model" : "parakeet-v3",
-  "rtfx" : 20.361047537996058,
+  "rtfx" : 33.647085745117295,
   "text" : "Tomorrow is the examination",
   "track" : "asr",
-  "wallSeconds" : 0.099209041
+  "wallSeconds" : 0.060034917
 }

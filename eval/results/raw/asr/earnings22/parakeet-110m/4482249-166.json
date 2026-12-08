@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 11.78,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482249-166",
   "model" : "parakeet-110m",
+  "rtfx" : 207.93158380145886,
+  "text" : "Yes, the very significant increase of the ABTA margin is obvious and has been seen has to do with economies of scale and deferred cost developments as talked about.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.05665325
 }

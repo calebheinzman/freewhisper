@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.28,
+  "dataset" : "librispeech",
+  "id" : "8555-284447-0019",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.06975708437087,
+  "text" : "Before any could stop him, he butted his Majesty so furiously that the king soared far into the air and tumbled in a heap among the benches, where he lay moaning and groaning.",
+  "track" : "asr",
+  "wallSeconds" : 0.568906375
+}

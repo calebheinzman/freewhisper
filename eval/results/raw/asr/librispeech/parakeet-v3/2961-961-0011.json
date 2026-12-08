@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "2961-961-0011",
   "model" : "parakeet-v3",
-  "rtfx" : 55.04936127948382,
+  "rtfx" : 78.87874096811922,
   "text" : "The genealogies which you have recited to us out of your own annals, Solon, are a mere children's story.",
   "track" : "asr",
-  "wallSeconds" : 0.1419635
+  "wallSeconds" : 0.099076125
 }

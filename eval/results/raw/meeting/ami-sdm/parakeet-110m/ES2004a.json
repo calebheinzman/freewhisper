@@ -3,7 +3,7 @@
   "dataset" : "ami-sdm",
   "id" : "ES2004a",
   "model" : "parakeet-110m",
-  "rtfx" : 79.96703338701046,
+  "rtfx" : 97.8167819381171,
   "segments" : [
     {
       "end" : 11.84,
@@ -15,7 +15,7 @@
       "end" : 15.52,
       "speaker" : "speaker_S1",
       "start" : 11.92,
-      "text" : "We're not allowed to din lightsabers goes around the back side"
+      "text" : "We're not allowed to din lightsabers this goes around the back side"
     },
     {
       "end" : 20.56,
@@ -36,10 +36,10 @@
       "text" : "Am I supposed to be standing up there?"
     },
     {
-      "end" : 25.04,
+      "end" : 25.84,
       "speaker" : "speaker_S1",
       "start" : 24.48,
-      "text" : "You don't have to"
+      "text" : "You don't have to Back"
     },
     {
       "end" : 26.8,
@@ -66,28 +66,28 @@
       "text" : "Sorry for that."
     },
     {
-      "end" : 34.56,
+      "end" : 34.96,
       "speaker" : "speaker_S1",
       "start" : 34.4,
-      "text" : "Yes"
+      "text" : "Yes definitely"
     },
     {
-      "end" : 41.12,
+      "end" : 35.68,
+      "speaker" : "speaker_S1",
+      "start" : 35.6,
+      "text" : "something"
+    },
+    {
+      "end" : 40.96,
       "speaker" : "speaker_S2",
       "start" : 39.84,
-      "text" : "I'm going to stay away."
+      "text" : "Would you straight away?"
     },
     {
       "end" : 41.36,
       "speaker" : "speaker_S2",
       "start" : 41.2,
       "text" : "Yeah"
-    },
-    {
-      "end" : 44.08,
-      "speaker" : "speaker_S2",
-      "start" : 43.92,
-      "text" : "so"
     },
     {
       "end" : 50.72,
@@ -144,7 +144,7 @@
       "text" : "this is our first meeting."
     },
     {
-      "end" : 91.76,
+      "end" : 91.84,
       "speaker" : "speaker_S1",
       "start" : 90.4,
       "text" : "Surprisingly."
@@ -174,7 +174,7 @@
       "text" : "do some stuff, get to know each other a bit better, feel more comfortable with each other"
     },
     {
-      "end" : 104.88,
+      "end" : 105.36,
       "speaker" : "speaker_S1",
       "start" : 102.56,
       "text" : "then we'll go, do training"
@@ -212,7 +212,7 @@
     {
       "end" : 132.48000000000002,
       "speaker" : "speaker_S1",
-      "start" : 129.36,
+      "start" : 129.44,
       "text" : "trendy, appealing to a wide market, but"
     },
     {
@@ -252,16 +252,10 @@
       "text" : "What needs need to be fulfilled by the product"
     },
     {
-      "end" : 155.92000000000002,
-      "speaker" : "speaker_S1",
-      "start" : 154.4,
-      "text" : "what effects the product has to have"
-    },
-    {
       "end" : 159.44000000000003,
       "speaker" : "speaker_S1",
-      "start" : 156.8,
-      "text" : "and how it's actually going to do that."
+      "start" : 154.4,
+      "text" : "what effects the product has to have and how it's actually going to do that."
     },
     {
       "end" : 160.88,
@@ -304,12 +298,6 @@
       "speaker" : "speaker_S1",
       "start" : 184.4,
       "text" : "So"
-    },
-    {
-      "end" : 189.04,
-      "speaker" : "speaker_S1",
-      "start" : 188.88,
-      "text" : "Okay"
     },
     {
       "end" : 191.2,
@@ -385,13 +373,13 @@
     },
     {
       "end" : 307.36,
-      "speaker" : "speaker_S2",
+      "speaker" : "speaker_S1",
       "start" : 306.40000000000003,
       "text" : "A kind of dog"
     },
     {
       "end" : 309.52,
-      "speaker" : "speaker_S2",
+      "speaker" : "speaker_S1",
       "start" : 309.44,
       "text" : "Yeah"
     },
@@ -404,8 +392,8 @@
     {
       "end" : 321.84000000000003,
       "speaker" : "speaker_S2",
-      "start" : 316.64,
-      "text" : "it's standing it's not standing okay I see it as one thing it's very supportive"
+      "start" : 316,
+      "text" : "yeah it's standing it's not standing okay I see it as one thing it's very supportive"
     },
     {
       "end" : 325.36,
@@ -434,7 +422,7 @@
     {
       "end" : 336.88,
       "speaker" : "speaker_S2",
-      "start" : 335.44,
+      "start" : 335.52,
       "text" : "and third thing is"
     },
     {
@@ -456,10 +444,10 @@
       "text" : "person."
     },
     {
-      "end" : 349.28,
+      "end" : 350,
       "speaker" : "speaker_S2",
       "start" : 345.6,
-      "text" : "So basically these are the three unique features I think belong to a lot"
+      "text" : "So basically these are the three unique features I think belong to a lot."
     },
     {
       "end" : 351.12,
@@ -480,7 +468,7 @@
       "text" : "top."
     },
     {
-      "end" : 361.76,
+      "end" : 361.84,
       "speaker" : "speaker_S4",
       "start" : 360.40000000000003,
       "text" : "He's done the other chair."
@@ -506,7 +494,7 @@
     {
       "end" : 375.52000000000004,
       "speaker" : "speaker_S3",
-      "start" : 374.08,
+      "start" : 374.16,
       "text" : "Well, as you can see, the quality"
     },
     {
@@ -535,7 +523,7 @@
     },
     {
       "end" : 391.92,
-      "speaker" : "speaker_S3",
+      "speaker" : "speaker_S1",
       "start" : 390.96000000000004,
       "text" : "a Crocodile"
     },
@@ -552,16 +540,10 @@
       "text" : "It can be a crocodile"
     },
     {
-      "end" : 398.8,
-      "speaker" : "speaker_S3",
-      "start" : 398.64,
-      "text" : "It was"
-    },
-    {
       "end" : 405.52,
       "speaker" : "speaker_S3",
-      "start" : 399.76,
-      "text" : "at first it was an attempt at T Rex and then it sort of changed into a pelican but it can be perfect"
+      "start" : 398.64,
+      "text" : "It was maybe at first it was an attempt at T Rex and then it sort of changed into a pelican but it can be perfect"
     },
     {
       "end" : 421.28,
@@ -585,13 +567,13 @@
       "end" : 425.36,
       "speaker" : "speaker_S3",
       "start" : 422.64,
-      "text" : "I have to think on the spot of things that is"
+      "text" : "I have to think on the spot of I things that is"
     },
     {
-      "end" : 429.59999999999997,
+      "end" : 430.24,
       "speaker" : "speaker_S3",
       "start" : 429.36,
-      "text" : "scary"
+      "text" : "scary Very"
     },
     {
       "end" : 433.52000000000004,
@@ -658,6 +640,12 @@
       "speaker" : "speaker_S4",
       "start" : 489.76,
       "text" : "I mean"
+    },
+    {
+      "end" : 494.15999999999997,
+      "speaker" : "speaker_S4",
+      "start" : 493.2,
+      "text" : "somewhere near the body"
     },
     {
       "end" : 498.96,
@@ -738,6 +726,12 @@
       "text" : "Yeah."
     },
     {
+      "end" : 526.88,
+      "speaker" : "speaker_S4",
+      "start" : 526.24,
+      "text" : "Here you go."
+    },
+    {
       "end" : 527.84,
       "speaker" : "speaker_S4",
       "start" : 527.12,
@@ -816,15 +810,27 @@
       "text" : "Any ideas?"
     },
     {
-      "end" : 580.72,
+      "end" : 577.12,
+      "speaker" : "speaker_S1",
+      "start" : 576.4,
+      "text" : "Same money might"
+    },
+    {
+      "end" : 577.6,
+      "speaker" : "speaker_S2",
+      "start" : 577.44,
+      "text" : "go"
+    },
+    {
+      "end" : 580.8000000000001,
       "speaker" : "speaker_S2",
       "start" : 578.88,
       "text" : "By four euro would make a bombs or"
     },
     {
-      "end" : 581.12,
+      "end" : 581.2,
       "speaker" : "speaker_S3",
-      "start" : 580.8000000000001,
+      "start" : 580.88,
       "text" : "something?"
     },
     {
@@ -864,16 +870,10 @@
       "text" : "Should we be making notes of this we can just refer to the later card?"
     },
     {
-      "end" : 591.36,
-      "speaker" : "speaker_S4",
-      "start" : 591.28,
-      "text" : "I"
-    },
-    {
       "end" : 591.7600000000001,
       "speaker" : "speaker_S1",
-      "start" : 591.44,
-      "text" : "think so."
+      "start" : 591.28,
+      "text" : "I think so."
     },
     {
       "end" : 595.2800000000001,
@@ -919,7 +919,7 @@
     },
     {
       "end" : 614.5600000000001,
-      "speaker" : "speaker_S4",
+      "speaker" : "speaker_S1",
       "start" : 613.92,
       "text" : "Yeah."
     },
@@ -930,21 +930,15 @@
       "text" : "Production costs at twelve fifty"
     },
     {
-      "end" : 617.36,
-      "speaker" : "speaker_S1",
-      "start" : 617.28,
-      "text" : "So"
-    },
-    {
       "end" : 619.2800000000001,
       "speaker" : "speaker_S1",
-      "start" : 618.24,
-      "text" : "pretty cute amount of it."
+      "start" : 617.28,
+      "text" : "So yeah pretty cute amount of it."
     },
     {
       "end" : 623.6,
       "speaker" : "speaker_S1",
-      "start" : 619.44,
+      "start" : 619.52,
       "text" : "Half of the selling prices taken up by building it"
     },
     {
@@ -960,16 +954,16 @@
       "text" : "in our first year."
     },
     {
-      "end" : 632.48,
+      "end" : 632.4000000000001,
       "speaker" : "speaker_S1",
-      "start" : 631.92,
+      "start" : 632.08,
       "text" : "yes."
     },
     {
       "end" : 633.52,
       "speaker" : "speaker_S1",
-      "start" : 633.36,
-      "text" : "Yeah"
+      "start" : 632.72,
+      "text" : "And Yeah"
     },
     {
       "end" : 635.36,
@@ -1002,16 +996,10 @@
       "text" : "target group Yes"
     },
     {
-      "end" : 658.5600000000001,
-      "speaker" : "speaker_S1",
-      "start" : 655.76,
-      "text" : "I don't think we have to I don't think it's a case of worrying about"
-    },
-    {
       "end" : 662.24,
       "speaker" : "speaker_S1",
-      "start" : 659.6800000000001,
-      "text" : "different languages and things like that."
+      "start" : 655.76,
+      "text" : "I don't think we have to I don't think it's a case of worrying about different languages and things like that."
     },
     {
       "end" : 663.6,
@@ -1044,16 +1032,10 @@
       "text" : "I mean, I've got we got"
     },
     {
-      "end" : 684.24,
-      "speaker" : "speaker_S1",
-      "start" : 682,
-      "text" : "we had three videos, a TV and"
-    },
-    {
       "end" : 688.4000000000001,
       "speaker" : "speaker_S1",
-      "start" : 684.96,
-      "text" : "a sort of amp thing all set up."
+      "start" : 682,
+      "text" : "we had three videos, a TV and a sort of amp thing all set up."
     },
     {
       "end" : 690.96,
@@ -1064,8 +1046,8 @@
     {
       "end" : 694,
       "speaker" : "speaker_S1",
-      "start" : 692.08,
-      "text" : "that you program each of your things into"
+      "start" : 691.6800000000001,
+      "text" : "and that you program each of your things into"
     },
     {
       "end" : 699.44,
@@ -1086,10 +1068,10 @@
       "text" : "But that was quite good the fact that you could use the one didn't have six remote controls"
     },
     {
-      "end" : 710.96,
+      "end" : 711.4399999999999,
       "speaker" : "speaker_S2",
       "start" : 708,
-      "text" : "in front of the wanna integrate everything into one like"
+      "text" : "in front of the wanna integrate everything into one like Yeah"
     },
     {
       "end" : 713.2,
@@ -1110,7 +1092,7 @@
       "text" : "than that so"
     },
     {
-      "end" : 734.96,
+      "end" : 735.12,
       "speaker" : "speaker_S4",
       "start" : 732.48,
       "text" : "it's got to be something usable by someone like me as well."
@@ -1118,20 +1100,14 @@
     {
       "end" : 737.52,
       "speaker" : "speaker_S1",
-      "start" : 734.96,
+      "start" : 735.2,
       "text" : "Yeah, the main that's the main stuff anyway."
-    },
-    {
-      "end" : 737.9200000000001,
-      "speaker" : "speaker_S1",
-      "start" : 737.52,
-      "text" : "I mean"
     },
     {
       "end" : 739.84,
       "speaker" : "speaker_S1",
-      "start" : 738.88,
-      "text" : "you don't want to."
+      "start" : 737.52,
+      "text" : "I mean and you don't want to."
     },
     {
       "end" : 752.72,
@@ -1194,10 +1170,16 @@
       "text" : "But you know on a mobile phone you can press the key and it gives you a menu."
     },
     {
+      "end" : 788.0000000000001,
+      "speaker" : "speaker_S4",
+      "start" : 787.6800000000001,
+      "text" : "display."
+    },
+    {
       "end" : 794.8000000000001,
       "speaker" : "speaker_S4",
-      "start" : 788.32,
-      "text" : "I wonder if incorporating that into the design of a remote control might be useful because you've got a little LCD display."
+      "start" : 788,
+      "text" : "I wonder I wonder if incorporating that into the design of a remote control might be useful because you've got a little LCD display."
     },
     {
       "end" : 800.56,
@@ -1220,7 +1202,7 @@
     {
       "end" : 813.6800000000001,
       "speaker" : "speaker_S1",
-      "start" : 812.24,
+      "start" : 812.32,
       "text" : "What about the older generation?"
     },
     {
@@ -1260,16 +1242,16 @@
       "text" : "My"
     },
     {
-      "end" : 833.12,
+      "end" : 833.6,
       "speaker" : "speaker_S3",
       "start" : 830.5600000000001,
-      "text" : "granddad's better than me using Teltech, so"
+      "text" : "granddad's better than me using Teltech, so Right"
     },
     {
-      "end" : 838.72,
+      "end" : 839.2,
       "speaker" : "speaker_S4",
-      "start" : 834.72,
-      "text" : "that's the problem regardless of any design modifications you come up with."
+      "start" : 834.48,
+      "text" : "So that's the problem regardless of any design modifications you come up with."
     },
     {
       "end" : 841.36,
@@ -1304,7 +1286,7 @@
     {
       "end" : 853.2800000000001,
       "speaker" : "speaker_S3",
-      "start" : 850.96,
+      "start" : 851.04,
       "text" : "why everything's doing because I mean menus"
     },
     {
@@ -1338,16 +1320,10 @@
       "text" : "I find it really confusing."
     },
     {
-      "end" : 876.48,
-      "speaker" : "speaker_S1",
-      "start" : 874.8000000000001,
-      "text" : "I kept getting lost in the phone"
-    },
-    {
       "end" : 883.36,
       "speaker" : "speaker_S1",
-      "start" : 877.2,
-      "text" : "I had not got a new one but my friend got a new one and I was trying to do things with it and I just kept getting lasked but"
+      "start" : 874.8000000000001,
+      "text" : "I kept getting lost in the phone I had not got a new one but my friend got a new one and I was trying to do things with it and I just kept getting lasked but"
     },
     {
       "end" : 885.12,
@@ -1356,10 +1332,16 @@
       "text" : "that's just me"
     },
     {
+      "end" : 885.5200000000001,
+      "speaker" : "speaker_S3",
+      "start" : 885.28,
+      "text" : "Yeah."
+    },
+    {
       "end" : 887.92,
       "speaker" : "speaker_S3",
-      "start" : 886.16,
-      "text" : "I don't know how for"
+      "start" : 885.6800000000001,
+      "text" : "don't I don't know how for"
     },
     {
       "end" : 891.4399999999999,
@@ -1405,12 +1387,12 @@
     },
     {
       "end" : 912.24,
-      "speaker" : "speaker_S4",
+      "speaker" : "speaker_S1",
       "start" : 912.08,
       "text" : "Yeah"
     },
     {
-      "end" : 915.84,
+      "end" : 916.1600000000001,
       "speaker" : "speaker_S1",
       "start" : 914.32,
       "text" : "What about kind of a dual"
@@ -1436,7 +1418,7 @@
     {
       "end" : 931.2,
       "speaker" : "speaker_S1",
-      "start" : 928.16,
+      "start" : 928.32,
       "text" : "with obvious pictures, obvious symbols and"
     },
     {
@@ -1482,16 +1464,16 @@
       "text" : "It might save a bit of space instead of looking bulky it might be small."
     },
     {
-      "end" : 958.0000000000001,
+      "end" : 957.9200000000001,
       "speaker" : "speaker_S2",
       "start" : 956.96,
-      "text" : "That's improving but it might"
+      "text" : "That's improving but it"
     },
     {
       "end" : 959.6800000000001,
       "speaker" : "speaker_S4",
-      "start" : 958.08,
-      "text" : "have this cost implications."
+      "start" : 957.9200000000001,
+      "text" : "might have this cost implications."
     },
     {
       "end" : 963.9200000000001,
@@ -1566,16 +1548,10 @@
       "text" : "the we put the fashion into electronics"
     },
     {
-      "end" : 1006.1600000000001,
-      "speaker" : "speaker_S3",
-      "start" : 1005.6,
-      "text" : "so I think I think"
-    },
-    {
       "end" : 1009.6800000000001,
       "speaker" : "speaker_S3",
-      "start" : 1006.96,
-      "text" : "the whole design thing might be fudge."
+      "start" : 1005.6800000000001,
+      "text" : "so I think I think the whole design thing might be fudge."
     },
     {
       "end" : 1014.64,
@@ -1778,6 +1754,11 @@
       "start" : 313.48046875
     },
     {
+      "end" : 318.4210510253906,
+      "speaker" : "speaker_S1",
+      "start" : 316.04412841796875
+    },
+    {
       "end" : 334.1256408691406,
       "speaker" : "speaker_S2",
       "start" : 324.1086730957031
@@ -1815,7 +1796,7 @@
     {
       "end" : 379.18505859375,
       "speaker" : "speaker_S1",
-      "start" : 375.5857238769531
+      "start" : 373.8200378417969
     },
     {
       "end" : 384.4991455078125,
@@ -1828,6 +1809,11 @@
       "start" : 394.3124084472656
     },
     {
+      "end" : 398.6247863769531,
+      "speaker" : "speaker_S1",
+      "start" : 396.51953125
+    },
+    {
       "end" : 422.0033874511719,
       "speaker" : "speaker_S1",
       "start" : 420.10186767578125
@@ -1835,7 +1821,7 @@
     {
       "end" : 430.2037353515625,
       "speaker" : "speaker_S3",
-      "start" : 422.0033874511719
+      "start" : 421.2054443359375
     },
     {
       "end" : 433.8709716796875,
@@ -1898,6 +1884,11 @@
       "start" : 520.1697998046875
     },
     {
+      "end" : 529.0152587890625,
+      "speaker" : "speaker_S1",
+      "start" : 524.9575805664062
+    },
+    {
       "end" : 533.4635009765625,
       "speaker" : "speaker_S4",
       "start" : 531.7996826171875
@@ -1925,12 +1916,17 @@
     {
       "end" : 580.8658447265625,
       "speaker" : "speaker_S2",
-      "start" : 577.3853759765625
+      "start" : 576.5704345703125
     },
     {
       "end" : 587.741943359375,
       "speaker" : "speaker_S3",
       "start" : 580.8658447265625
+    },
+    {
+      "end" : 585.4329223632812,
+      "speaker" : "speaker_S4",
+      "start" : 584.3972778320312
     },
     {
       "end" : 591.3582153320312,
@@ -1940,7 +1936,7 @@
     {
       "end" : 595.1613159179688,
       "speaker" : "speaker_S1",
-      "start" : 591.3582153320312
+      "start" : 590.9507446289062
     },
     {
       "end" : 606.4346313476562,
@@ -1955,7 +1951,7 @@
     {
       "end" : 629.4567260742188,
       "speaker" : "speaker_S1",
-      "start" : 614.3972778320312
+      "start" : 613.5314331054688
     },
     {
       "end" : 631.7147827148438,
@@ -2005,12 +2001,17 @@
     {
       "end" : 735.1782836914062,
       "speaker" : "speaker_S4",
-      "start" : 713.2767333984375
+      "start" : 712.852294921875
     },
     {
       "end" : 753.0220947265625,
       "speaker" : "speaker_S1",
-      "start" : 735.1782836914062
+      "start" : 734.9915161132812
+    },
+    {
+      "end" : 752.4278564453125,
+      "speaker" : "speaker_S4",
+      "start" : 750.81494140625
     },
     {
       "end" : 757.0288696289062,
@@ -2050,17 +2051,17 @@
     {
       "end" : 834.0237426757812,
       "speaker" : "speaker_S3",
-      "start" : 830.7300415039062
+      "start" : 829.3548583984375
     },
     {
       "end" : 844.6010131835938,
       "speaker" : "speaker_S4",
-      "start" : 834.0237426757812
+      "start" : 833.2427978515625
     },
     {
       "end" : 849.6774291992188,
       "speaker" : "speaker_S3",
-      "start" : 844.6010131835938
+      "start" : 843.701171875
     },
     {
       "end" : 862.0203857421875,
@@ -2085,7 +2086,12 @@
     {
       "end" : 911.6298828125,
       "speaker" : "speaker_S4",
-      "start" : 899.3887939453125
+      "start" : 898.6926879882812
+    },
+    {
+      "end" : 907.6061401367188,
+      "speaker" : "speaker_S1",
+      "start" : 905.6027221679688
     },
     {
       "end" : 934.9405517578125,
@@ -2105,6 +2111,11 @@
     {
       "end" : 952.00341796875,
       "speaker" : "speaker_S1",
+      "start" : 949.9320678710938
+    },
+    {
+      "end" : 951.4261474609375,
+      "speaker" : "speaker_S2",
       "start" : 950
     },
     {
@@ -2113,24 +2124,39 @@
       "start" : 952.00341796875
     },
     {
-      "end" : 972.00341796875,
+      "end" : 971.0526123046875,
       "speaker" : "speaker_S4",
+      "start" : 955.3650512695312
+    },
+    {
+      "end" : 959.55859375,
+      "speaker" : "speaker_S1",
       "start" : 957.99658203125
     },
     {
       "end" : 989.5416259765625,
       "speaker" : "speaker_S1",
-      "start" : 972.00341796875
+      "start" : 971.0526123046875
     },
     {
       "end" : 1014.6349487304688,
       "speaker" : "speaker_S3",
-      "start" : 989.5416259765625
+      "start" : 988.8115234375
+    },
+    {
+      "end" : 1006.7232666015625,
+      "speaker" : "speaker_S1",
+      "start" : 1005.0254516601562
     },
     {
       "end" : 1024.0068359375,
       "speaker" : "speaker_S4",
       "start" : 1014.7538452148438
+    },
+    {
+      "end" : 1023.1918334960938,
+      "speaker" : "speaker_S1",
+      "start" : 1021.9863891601562
     },
     {
       "end" : 1038.030517578125,
@@ -2148,7 +2174,7 @@
       "start" : 1046.400634765625
     }
   ],
-  "text" : "Are we? We're not allowed to din lightsabers goes around the back side No, unfortunately because of the camera. Am I supposed to be standing up there? You don't have to city's cooking on Can you just change the slide handle? Yeah Sorry for that. Yes I'm going to stay away. Yeah so Let's go to the slide. All right. Good. Okay Okay hello everybody I'm Sarah, the project manager and this is our first meeting. Surprisingly. Okay, this is our agenda. We will do some stuff, get to know each other a bit better, feel more comfortable with each other then we'll go, do training talk about the project plan, discuss our own ideas and everything And we've got twenty five minutes to do that as far as I can understand. Now we're developing a remote control, which you probably already know We want it to be original, something that people haven't thought of it's not in the shops trendy, appealing to a wide market, but you know, not a hunk of metal and user friendly, grannies to kids maybe even pitches should be able to use it Okay First is the functional design. This is where we all go of and do individual work What needs need to be fulfilled by the product what effects the product has to have and how it's actually going to do that. Conceptual design what we're thinking, how it's going to go, and then the detailed design, how we're actually going to put it into practice and make it work Okay, right. We're going to practice with the pens and draw our favorite animal on the whiteboard out there first and sum up the characteristics of that animal So Okay it's very nice Really Okay, and I'm going to ask these guys, I'm going to tell you that whisper tiger and I see them as majestic And independent and proud Now we'd like to go next thing Maybe you can guess what I'm going to make A kind of dog Yeah it's actually standing so it's standing it's not standing okay I see it as one thing it's very supportive It's your best friend in your you can talk to a dog and your best friend who doesn't discriminate between you based on what you are. Second it's loyal and third thing is intuition Stocks sometimes make out between a three fan of person. So basically these are the three unique features I think belong to a lot Okay, thank you Please leave me a space at the bottom on this top. He's done the other chair. Well, since you guys have chosen these ones I want to do. Okay. And also my drawing skill isn't that great? Well, as you can see, the quality of the work today is I think that's stoundingly good Okay, now I'm going to change what was originally because that looks like a beef. I'll say a Crocodile can be a crocodile. It can be a crocodile It was at first it was an attempt at T Rex and then it sort of changed into a pelican but it can be perfect Absolutely. Yeah. And I have to think on the spot of things that is scary strong Yeah, that's fine It's fair I'm very impressed with your artistic skill and it's my career in part icular Technical hell Come out there two hands of pressure Again, this is off the top of my head, I was going to do a big thing out too doesn't look like what I wanted to be not sound like that. I mean That's my dreadful word. It's the worst yet. It's meant to be any girl right not seagull Could have been a seagull? I had a dog of a seagull. An eagle. Again, I'm picking on my feet goodness. Was there also independent put that one down again? They could have gone. Depend dependent Did you say they're good at golf? Yeah. Oh right. I'll say they're quite frequented flying around everywhere Do you know anything And very surprising you dear intrepid There we go with my sleep okay Okay that was fun. Right Finance wise, we've got a selling price at twenty five euros, which I don't actually know what that is in pounds at all. Any ideas? By four euro would make a bombs or something? yeah, same So yeah, that's fifty. Something guns. Okay, that's expensive. Should we be making notes of this we can just refer to the later card? I think so. I think that I'd be able to pull it up or put it on the shared folders. Having said that, if you want to get one of those the ones on the market at the moment they're about twenty pounds anyway So yeah, we have so left So I suppose later it depends if we want to undercut the price or is it going to make our product look a cheek cheeky option? Yeah. Production costs at twelve fifty So pretty cute amount of it. Half of the selling prices taken up by building it and profit aim is fifty million euros, which is in our first year. yes. Yeah I presume so you've got Market Range International and you did say earlier it's got to be accessible and usable by sort of all age groups and just we're not focusing on business market at any particular place and everyone usually okay big target group Yes I don't think we have to I don't think it's a case of worrying about different languages and things like that. Making that a key point just that it's going to be in international market like Australia, America, things like that. Okay Okay what are your experiences with film controls I mean, I've got we got we had three videos, a TV and a sort of amp thing all set up. So we got one of the universal remote controls that you program each of your things into but that kept losing the signals so we'd have to reprogram it every now and again. I think it was quite cheapy as well so that might have had something to do with it. But that was quite good the fact that you could use the one didn't have six remote controls in front of the wanna integrate everything into one like my experience has only been being given the remote control with the object I buy, not doing any tampering with it and programming, using it to program TV videos and things, but basically on off volume up and down channel one two that basic function I don't think I could go any further with it than that so it's got to be something usable by someone like me as well. Yeah, the main that's the main stuff anyway. I mean you don't want to. I hate I hate looking at a control and seeing a million tiny little buttons with tiny little words saying what they all do and just sitting there searching for the teletext button or something like that you don't necessarily understand. Symbols are meant to understand When you've got the main things on the front of it and a section opens up or something to the other functions when you can do sound or options kind of recording things like that inside it because it doesn't make when you pick it up, it doesn't make it really complicated to look at. It's obvious what you're doing Actually, that just raises a point. I wonder what our design people think. But you know on a mobile phone you can press the key and it gives you a menu. I wonder if incorporating that into the design of a remote control might be useful because you've got a little LCD display. I was thinking of the same lines you instead of having too many buttons and make it complicated for the user. Maybe have an LCD display or something like that like a mobile phone with menus and with menus. And if it's somewhat similar to what you have on mobile phone, people might find it easier to browse in Navy appropriate. What about the older generation? What about granny and granddads? I was my granddad can answer his mobile phone but he couldn't even dream of texting or something like that. Can he program his remote control or is he basic with that too I don't think they taped anything. My granddad's better than me using Teltech, so that's the problem regardless of any design modifications you come up with. That's going to be a problem anyway with the older generation Tackle that. Why it just needs to be as long as it's sort of self intuitive and you can work out why everything's doing because I mean menus on sort of new phones now they've got all these pictures and stuff which makes it fairly obvious what you're trying to do I don't know how I don't know how I don't like, you know, the new phones that kind of got a windows based running system I find it really confusing. I kept getting lost in the phone I had not got a new one but my friend got a new one and I was trying to do things with it and I just kept getting lasked but that's just me I don't know how for twenty five or twelve Euros fifty, how much excellent screen you'd get? You'd have to sort of keep it down to a black and white LCD aim. Is it possible that for the older generation you could have like an extra button that you press for large print like you do in large print books. Alternatively it's the option on the screen. It displays less on the screen, but as long as they can read it, that's the main thing. Yeah What about kind of a dual function in that you've got the basic buttons just for your play volume program things and also and then a menu to go into with obvious pictures, obvious symbols and that's where you control recording and things like that. The other thing is just tacking into mobile phone design features again could have a flip top remote control so that when you flip over the top, your screen is you can have a bigger screen in the flip over I think that's a cost thing. I don't know how much we're going to know about it. It might save a bit of space instead of looking bulky it might be small. That's improving but it might have this cost implications. And there's no reason we need to make it look as fashionable in style as a mobile phone. It can still be lightweight plastic, you know? Something that's easily molded and reduced yeah sorry I'm treading in your territory garden Right OK, we've got half an hour before the next meeting so we're going to go off and do our individual things I think that's probably about it and then we'll come back and Aze again and I get to do another fantastic part icular just a quick thing about the about what you were saying about the doesn't need to be fashionable so I had a quick look at the company website and it's like the we put the fashion into electronics so I think I think the whole design thing might be fudge. I mean, you don't yeah, you can still have plastic and it look quite good, but yeah, I mean it doesn't have to be you know that was my main point you have to use metal. I don't know if using plastic does make it cheaper. I've seen it woodwork I mean, the sky remote controls and everything, they're kind of molded and look a bit different and the Telly West remote controls are silver plastic which looks a bit smarter. So yeah, I guess that's tough and think about Okay so let's break out there. Okay So seeing hell Do we go back to her? I think so",
+  "text" : "Are we? We're not allowed to din lightsabers this goes around the back side No, unfortunately because of the camera. Am I supposed to be standing up there? You don't have to Back city's cooking on Can you just change the slide handle? Yeah Sorry for that. Yes definitely something Would you straight away? Yeah Let's go to the slide. All right. Good. Okay Okay hello everybody I'm Sarah, the project manager and this is our first meeting. Surprisingly. Okay, this is our agenda. We will do some stuff, get to know each other a bit better, feel more comfortable with each other then we'll go, do training talk about the project plan, discuss our own ideas and everything And we've got twenty five minutes to do that as far as I can understand. Now we're developing a remote control, which you probably already know We want it to be original, something that people haven't thought of it's not in the shops trendy, appealing to a wide market, but you know, not a hunk of metal and user friendly, grannies to kids maybe even pitches should be able to use it Okay First is the functional design. This is where we all go of and do individual work What needs need to be fulfilled by the product what effects the product has to have and how it's actually going to do that. Conceptual design what we're thinking, how it's going to go, and then the detailed design, how we're actually going to put it into practice and make it work Okay, right. We're going to practice with the pens and draw our favorite animal on the whiteboard out there first and sum up the characteristics of that animal So it's very nice Really Okay, and I'm going to ask these guys, I'm going to tell you that whisper tiger and I see them as majestic And independent and proud Now we'd like to go next thing Maybe you can guess what I'm going to make A kind of dog Yeah it's actually standing so yeah it's standing it's not standing okay I see it as one thing it's very supportive It's your best friend in your you can talk to a dog and your best friend who doesn't discriminate between you based on what you are. Second it's loyal and third thing is intuition Stocks sometimes make out between a three fan of person. So basically these are the three unique features I think belong to a lot. Okay, thank you Please leave me a space at the bottom on this top. He's done the other chair. Well, since you guys have chosen these ones I want to do. Okay. And also my drawing skill isn't that great? Well, as you can see, the quality of the work today is I think that's stoundingly good Okay, now I'm going to change what was originally because that looks like a beef. I'll say a Crocodile can be a crocodile. It can be a crocodile It was maybe at first it was an attempt at T Rex and then it sort of changed into a pelican but it can be perfect Absolutely. Yeah. And I have to think on the spot of I things that is scary Very strong Yeah, that's fine It's fair I'm very impressed with your artistic skill and it's my career in part icular Technical hell Come out there two hands of pressure Again, this is off the top of my head, I was going to do a big thing out too doesn't look like what I wanted to be not sound like that. I mean somewhere near the body That's my dreadful word. It's the worst yet. It's meant to be any girl right not seagull Could have been a seagull? I had a dog of a seagull. An eagle. Again, I'm picking on my feet goodness. Was there also independent put that one down again? They could have gone. Depend dependent Did you say they're good at golf? Yeah. Here you go. Oh right. I'll say they're quite frequented flying around everywhere Do you know anything And very surprising you dear intrepid There we go with my sleep okay Okay that was fun. Right Finance wise, we've got a selling price at twenty five euros, which I don't actually know what that is in pounds at all. Any ideas? Same money might go By four euro would make a bombs or something? yeah, same So yeah, that's fifty. Something guns. Okay, that's expensive. Should we be making notes of this we can just refer to the later card? I think so. I think that I'd be able to pull it up or put it on the shared folders. Having said that, if you want to get one of those the ones on the market at the moment they're about twenty pounds anyway So yeah, we have so left So I suppose later it depends if we want to undercut the price or is it going to make our product look a cheek cheeky option? Yeah. Production costs at twelve fifty So yeah pretty cute amount of it. Half of the selling prices taken up by building it and profit aim is fifty million euros, which is in our first year. yes. And Yeah I presume so you've got Market Range International and you did say earlier it's got to be accessible and usable by sort of all age groups and just we're not focusing on business market at any particular place and everyone usually okay big target group Yes I don't think we have to I don't think it's a case of worrying about different languages and things like that. Making that a key point just that it's going to be in international market like Australia, America, things like that. Okay Okay what are your experiences with film controls I mean, I've got we got we had three videos, a TV and a sort of amp thing all set up. So we got one of the universal remote controls and that you program each of your things into but that kept losing the signals so we'd have to reprogram it every now and again. I think it was quite cheapy as well so that might have had something to do with it. But that was quite good the fact that you could use the one didn't have six remote controls in front of the wanna integrate everything into one like Yeah my experience has only been being given the remote control with the object I buy, not doing any tampering with it and programming, using it to program TV videos and things, but basically on off volume up and down channel one two that basic function I don't think I could go any further with it than that so it's got to be something usable by someone like me as well. Yeah, the main that's the main stuff anyway. I mean and you don't want to. I hate I hate looking at a control and seeing a million tiny little buttons with tiny little words saying what they all do and just sitting there searching for the teletext button or something like that you don't necessarily understand. Symbols are meant to understand When you've got the main things on the front of it and a section opens up or something to the other functions when you can do sound or options kind of recording things like that inside it because it doesn't make when you pick it up, it doesn't make it really complicated to look at. It's obvious what you're doing Actually, that just raises a point. I wonder what our design people think. But you know on a mobile phone you can press the key and it gives you a menu. display. I wonder I wonder if incorporating that into the design of a remote control might be useful because you've got a little LCD display. I was thinking of the same lines you instead of having too many buttons and make it complicated for the user. Maybe have an LCD display or something like that like a mobile phone with menus and with menus. And if it's somewhat similar to what you have on mobile phone, people might find it easier to browse in Navy appropriate. What about the older generation? What about granny and granddads? I was my granddad can answer his mobile phone but he couldn't even dream of texting or something like that. Can he program his remote control or is he basic with that too I don't think they taped anything. My granddad's better than me using Teltech, so Right So that's the problem regardless of any design modifications you come up with. That's going to be a problem anyway with the older generation Tackle that. Why it just needs to be as long as it's sort of self intuitive and you can work out why everything's doing because I mean menus on sort of new phones now they've got all these pictures and stuff which makes it fairly obvious what you're trying to do I don't know how I don't know how I don't like, you know, the new phones that kind of got a windows based running system I find it really confusing. I kept getting lost in the phone I had not got a new one but my friend got a new one and I was trying to do things with it and I just kept getting lasked but that's just me Yeah. don't I don't know how for twenty five or twelve Euros fifty, how much excellent screen you'd get? You'd have to sort of keep it down to a black and white LCD aim. Is it possible that for the older generation you could have like an extra button that you press for large print like you do in large print books. Alternatively it's the option on the screen. It displays less on the screen, but as long as they can read it, that's the main thing. Yeah What about kind of a dual function in that you've got the basic buttons just for your play volume program things and also and then a menu to go into with obvious pictures, obvious symbols and that's where you control recording and things like that. The other thing is just tacking into mobile phone design features again could have a flip top remote control so that when you flip over the top, your screen is you can have a bigger screen in the flip over I think that's a cost thing. I don't know how much we're going to know about it. It might save a bit of space instead of looking bulky it might be small. That's improving but it might have this cost implications. And there's no reason we need to make it look as fashionable in style as a mobile phone. It can still be lightweight plastic, you know? Something that's easily molded and reduced yeah sorry I'm treading in your territory garden Right OK, we've got half an hour before the next meeting so we're going to go off and do our individual things I think that's probably about it and then we'll come back and Aze again and I get to do another fantastic part icular just a quick thing about the about what you were saying about the doesn't need to be fashionable so I had a quick look at the company website and it's like the we put the fashion into electronics so I think I think the whole design thing might be fudge. I mean, you don't yeah, you can still have plastic and it look quite good, but yeah, I mean it doesn't have to be you know that was my main point you have to use metal. I don't know if using plastic does make it cheaper. I've seen it woodwork I mean, the sky remote controls and everything, they're kind of molded and look a bit different and the Telly West remote controls are silver plastic which looks a bit smarter. So yeah, I guess that's tough and think about Okay so let's break out there. Okay So seeing hell Do we go back to her? I think so",
   "track" : "meeting",
-  "wallSeconds" : 13.122341083
+  "wallSeconds" : 10.727757208
 }

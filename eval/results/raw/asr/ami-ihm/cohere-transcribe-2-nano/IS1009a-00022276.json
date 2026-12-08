@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.69,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00022276",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 13.444473929175707,
+  "text" : "Different types of design that we're going to be concerned with.",
+  "track" : "asr",
+  "wallSeconds" : 0.274462208
+}

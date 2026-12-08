@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482249-69",
   "model" : "parakeet-v3",
-  "rtfx" : 29.463881351192196,
+  "rtfx" : 46.02302108938416,
   "text" : "The strong E D A of course contribute also to a strong operating cash flow.",
   "track" : "asr",
-  "wallSeconds" : 0.128294791
+  "wallSeconds" : 0.082134167
 }

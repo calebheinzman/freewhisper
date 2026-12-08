@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.88,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00075518",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 12.100039598219865,
+  "text" : "Simplification of symbols, you could think.",
+  "track" : "asr",
+  "wallSeconds" : 0.23801575
+}

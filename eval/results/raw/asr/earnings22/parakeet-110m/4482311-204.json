@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 11.2400625,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-204",
   "model" : "parakeet-110m",
+  "rtfx" : 231.04643514188518,
+  "text" : "Tourism was down in Europe and that was kind of a significant part of the business, and that was transferred to Asia and North America.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.0486485
 }

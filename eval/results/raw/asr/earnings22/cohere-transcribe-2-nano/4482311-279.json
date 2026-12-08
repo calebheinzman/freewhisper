@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.3799375,
+  "dataset" : "earnings22",
+  "id" : "4482311-279",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.77060638689518,
+  "text" : "So we're still, uh, in, in the, in the red, but all in all, uh, this is quite a, a performance, considering the circumstances.",
+  "track" : "asr",
+  "wallSeconds" : 0.471561708
+}

@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 7.03,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "8555-284449-0018",
   "model" : "parakeet-110m",
+  "rtfx" : 152.84740917010097,
+  "text" : "So Gip Giszle ordered the captain to take a file of soldiers and escort the raving beauties to their new home.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.045993583
 }

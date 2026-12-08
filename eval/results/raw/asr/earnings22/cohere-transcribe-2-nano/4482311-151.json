@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.9800625,
+  "dataset" : "earnings22",
+  "id" : "4482311-151",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 24.53264889801961,
+  "text" : "There are others who are equally legitimate and, uh, reputed. Some also Nobel, uh, Prize, uh, winners.",
+  "track" : "asr",
+  "wallSeconds" : 0.406807375
+}

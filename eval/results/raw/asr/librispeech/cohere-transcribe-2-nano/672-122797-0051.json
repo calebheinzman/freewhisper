@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.665,
+  "dataset" : "librispeech",
+  "id" : "672-122797-0051",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.380935286795342,
+  "text" : "I am by no means old,\" said the fir tree.",
+  "track" : "asr",
+  "wallSeconds" : 0.240700458
+}

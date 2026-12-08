@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.3800625,
+  "dataset" : "earnings22",
+  "id" : "4482249-325",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.852414960552085,
+  "text" : "So let's say for the simplicity, 10%.",
+  "track" : "asr",
+  "wallSeconds" : 0.245348459
+}

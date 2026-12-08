@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "61-70968-0024",
   "model" : "parakeet-v3",
-  "rtfx" : 41.26586326562714,
+  "rtfx" : 68.71846271654998,
   "text" : "spoke the squire, losing all patience. And it was to you that I gave another person consolation.",
   "track" : "asr",
-  "wallSeconds" : 0.146004458
+  "wallSeconds" : 0.087676583
 }

@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-231",
   "model" : "parakeet-v3",
-  "rtfx" : 54.67178780208839,
+  "rtfx" : 75.69891110180933,
   "text" : "But uh of course uh challenges remain at DFS and you know all about that.",
   "track" : "asr",
-  "wallSeconds" : 0.117429167
+  "wallSeconds" : 0.0848105
 }

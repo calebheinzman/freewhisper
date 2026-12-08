@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "121-127105-0004",
   "model" : "parakeet-v3",
-  "rtfx" : 20.799046532277487,
+  "rtfx" : 32.32607975426051,
   "text" : "The story's written.",
   "track" : "asr",
-  "wallSeconds" : 0.101446958
+  "wallSeconds" : 0.065272375
 }

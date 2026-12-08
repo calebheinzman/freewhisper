@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "5142-36377-0001",
   "model" : "parakeet-v3",
-  "rtfx" : 21.78527420065686,
+  "rtfx" : 59.0380573337743,
   "text" : "In five minutes I was in a new world, and my melancholy room was full of the liveliest French company.",
   "track" : "asr",
-  "wallSeconds" : 0.247414834
+  "wallSeconds" : 0.091297042
 }

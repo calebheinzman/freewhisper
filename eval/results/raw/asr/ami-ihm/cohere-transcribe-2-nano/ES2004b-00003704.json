@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.67,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004b-00003704",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 12.752030753733468,
+  "text" : "Oh, right, okay, okay, that's right,",
+  "track" : "asr",
+  "wallSeconds" : 0.209378416
+}

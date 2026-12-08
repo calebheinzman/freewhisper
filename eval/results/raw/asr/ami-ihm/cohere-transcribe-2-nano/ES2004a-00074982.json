@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.47,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00074982",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.804629355076496,
+  "text" : "And symbols that you don't necessarily understand, symbols you're meant to understand that you don't.",
+  "track" : "asr",
+  "wallSeconds" : 0.346101125
+}

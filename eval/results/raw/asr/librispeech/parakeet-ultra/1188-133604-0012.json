@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 14.65,
+  "dataset" : "librispeech",
+  "id" : "1188-133604-0012",
+  "model" : "parakeet-ultra",
+  "rtfx" : 103.85924580988734,
+  "text" : "It may be that a great colourlist will use his utmost force of colour, as a singer his full power of voice, but, loud or low, the virtue is in both cases always in refinement, never in loudness.",
+  "track" : "asr",
+  "wallSeconds" : 0.141056291
+}

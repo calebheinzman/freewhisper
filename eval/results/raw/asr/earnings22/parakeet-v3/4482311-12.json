@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-12",
   "model" : "parakeet-v3",
-  "rtfx" : 30.468440236513498,
+  "rtfx" : 48.5278092242618,
   "text" : "Online sales continued to uh grow.",
   "track" : "asr",
-  "wallSeconds" : 0.103057458
+  "wallSeconds" : 0.064705167
 }

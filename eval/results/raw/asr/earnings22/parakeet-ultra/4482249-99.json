@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.6400625,
+  "dataset" : "earnings22",
+  "id" : "4482249-99",
+  "model" : "parakeet-ultra",
+  "rtfx" : 88.12697071087881,
+  "text" : "We have set the target to reduce these emissions by ten percent every year.",
+  "track" : "asr",
+  "wallSeconds" : 0.075346542
+}

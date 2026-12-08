@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 11.9800625,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-92",
   "model" : "parakeet-110m",
+  "rtfx" : 214.65574907182034,
+  "text" : "Extraordinary success in twenty twenty one, the Sauvage Line became the world's leading fragrance not just for men, but also beating all the existing women's.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.055810583
 }

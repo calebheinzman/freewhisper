@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 2.655,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "2094-142345-0055",
   "model" : "parakeet-110m",
+  "rtfx" : 77.24038800101555,
+  "text" : "But you know more about that than I do, sir",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.034373209
 }

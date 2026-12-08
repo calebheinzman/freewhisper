@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00065341",
   "model" : "parakeet-v3",
-  "rtfx" : 19.399193712968923,
+  "rtfx" : 30.627105373017752,
   "text" : "Big target group. Yes. Yeah.",
   "track" : "asr",
-  "wallSeconds" : 0.102581583
+  "wallSeconds" : 0.064975125
 }

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.18,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00170649",
+  "model" : "parakeet-ultra",
+  "rtfx" : 34.17983778092201,
+  "text" : "Do we look at one target group?",
+  "track" : "asr",
+  "wallSeconds" : 0.063780291
+}

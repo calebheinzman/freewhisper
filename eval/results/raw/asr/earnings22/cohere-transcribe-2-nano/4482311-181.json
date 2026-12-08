@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.4400625,
+  "dataset" : "earnings22",
+  "id" : "4482311-181",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 20.718465811100213,
+  "text" : "Uh, and of course, there, there's a, a plus a structural impact, plus 10% vis a vis twenty twenty, and the currency effect only 2%.",
+  "track" : "asr",
+  "wallSeconds" : 0.455635209
+}

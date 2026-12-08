@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00141085",
   "model" : "parakeet-v3",
-  "rtfx" : 12.322245946503335,
+  "rtfx" : 19.353655932065646,
   "text" : "How much is left in the battery?",
   "track" : "asr",
-  "wallSeconds" : 0.103877167
+  "wallSeconds" : 0.066137375
 }

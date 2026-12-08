@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00074356",
   "model" : "parakeet-v3",
-  "rtfx" : 57.41507276148791,
+  "rtfx" : 79.5611045763661,
   "text" : "Maybe it's easier to draw with a smaller line width, I think. Because this is going a lot better than uh I did.",
   "track" : "asr",
-  "wallSeconds" : 0.134111125
+  "wallSeconds" : 0.096780959
 }

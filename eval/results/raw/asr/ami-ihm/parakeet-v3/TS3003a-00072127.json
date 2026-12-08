@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00072127",
   "model" : "parakeet-v3",
-  "rtfx" : 12.165535431770826,
+  "rtfx" : 19.378941477786718,
   "text" : "And use a different line width.",
   "track" : "asr",
-  "wallSeconds" : 0.101105291
+  "wallSeconds" : 0.063470959
 }

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.22,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00052783",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 22.09876922132531,
+  "text" : "Maybe you should different colors or materials or, you know,",
+  "track" : "asr",
+  "wallSeconds" : 0.23621225
+}

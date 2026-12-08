@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.44,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00201778",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 6.8274272926406026,
+  "text" : "So that's what we went through.",
+  "track" : "asr",
+  "wallSeconds" : 0.210914
+}

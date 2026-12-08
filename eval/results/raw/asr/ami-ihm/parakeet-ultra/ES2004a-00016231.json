@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.49,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00016231",
+  "model" : "parakeet-ultra",
+  "rtfx" : 55.205701572457485,
+  "text" : "what we're thinking, how it's gonna go, and then the detailed design, how we're actually gonna put it into practice and make it work.",
+  "track" : "asr",
+  "wallSeconds" : 0.09944625
+}

@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 12.25,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "5639-40744-0028",
   "model" : "parakeet-110m",
+  "rtfx" : 204.95460439553509,
+  "text" : "I have great things to tell you, Senor, said Don Estafania to her husband. The cream and substance of which is this the fainting girl before you is your daughter, and the boy is your grandson",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.059769333
 }

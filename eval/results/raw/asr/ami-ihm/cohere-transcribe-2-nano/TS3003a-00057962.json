@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.69,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00057962",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.046765788856598,
+  "text" : "So yeah, it's, it's a bit of a swordfish. Yeah, it's got an eye.",
+  "track" : "asr",
+  "wallSeconds" : 0.367282375
+}

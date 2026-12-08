@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.315,
+  "dataset" : "librispeech",
+  "id" : "6930-76324-0020",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.25643920537839,
+  "text" : "Yet, little as it was, it had already made a vast difference in the aspect of the room.",
+  "track" : "asr",
+  "wallSeconds" : 0.32794225
+}

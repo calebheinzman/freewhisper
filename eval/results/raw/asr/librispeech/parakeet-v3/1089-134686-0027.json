@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "1089-134686-0027",
   "model" : "parakeet-v3",
-  "rtfx" : 25.534050075061156,
+  "rtfx" : 36.85800295233964,
   "text" : "He clasped his hands on the desk and said,",
   "track" : "asr",
-  "wallSeconds" : 0.106132791
+  "wallSeconds" : 0.073525416
 }

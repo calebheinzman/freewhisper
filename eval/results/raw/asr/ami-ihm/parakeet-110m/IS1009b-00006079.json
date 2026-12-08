@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 6.54,
   "dataset" : "ami-ihm",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "IS1009b-00006079",
   "model" : "parakeet-110m",
+  "rtfx" : 176.9933490283674,
+  "text" : "I think the marketing manager probably should go first addressing the needs and desires.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.036950541
 }

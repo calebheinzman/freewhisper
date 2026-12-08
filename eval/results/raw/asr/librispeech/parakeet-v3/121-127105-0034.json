@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "121-127105-0034",
   "model" : "parakeet-v3",
-  "rtfx" : 54.0559270938009,
+  "rtfx" : 86.57987515182003,
   "text" : "It sounded dull, that sounded strange, and all the more so because of his main condition, which was",
   "track" : "asr",
-  "wallSeconds" : 0.13708025
+  "wallSeconds" : 0.085585709
 }

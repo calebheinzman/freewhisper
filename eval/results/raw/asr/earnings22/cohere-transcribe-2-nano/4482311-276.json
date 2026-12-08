@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.7000625,
+  "dataset" : "earnings22",
+  "id" : "4482311-276",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.626013709390374,
+  "text" : "We don't often mention, but Zenith, uh, also had a remarkable performance in, uh, 2021.",
+  "track" : "asr",
+  "wallSeconds" : 0.364780334
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.555,
+  "dataset" : "librispeech",
+  "id" : "237-134500-0035",
+  "model" : "parakeet-ultra",
+  "rtfx" : 38.62073810896572,
+  "text" : "and you never used to be cross to me.",
+  "track" : "asr",
+  "wallSeconds" : 0.066156167
+}

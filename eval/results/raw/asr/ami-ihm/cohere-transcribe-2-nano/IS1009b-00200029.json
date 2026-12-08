@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.24,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00200029",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.65608195933736,
+  "text" : "Mm-hmm, yeah, do we agree? Do we, do we agree on, on that in principle, like, money?",
+  "track" : "asr",
+  "wallSeconds" : 0.410057
+}

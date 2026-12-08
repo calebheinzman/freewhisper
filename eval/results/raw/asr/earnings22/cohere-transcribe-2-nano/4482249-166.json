@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.78,
+  "dataset" : "earnings22",
+  "id" : "4482249-166",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 22.37585128836001,
+  "text" : "Um, yeah, the very significant increase of the EBTA margin is is obvious and has been seen, has to do with the combinations of scale and deferred cost developments, as talked about.",
+  "track" : "asr",
+  "wallSeconds" : 0.526460417
+}

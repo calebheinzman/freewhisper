@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.87,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00067808",
+  "model" : "parakeet-ultra",
+  "rtfx" : 60.66963985798963,
+  "text" : "Okay, we have to move along. Yeah, we have to move along, but I think we have some good good points to start with here.",
+  "track" : "asr",
+  "wallSeconds" : 0.0967535
+}

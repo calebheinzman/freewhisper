@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-146",
   "model" : "parakeet-v3",
-  "rtfx" : 55.06837985978226,
+  "rtfx" : 81.01505133476587,
   "text" : "Got off to a good start. Nevertheless we need to remain vigilant.",
   "track" : "asr",
-  "wallSeconds" : 0.117309834
+  "wallSeconds" : 0.079739041
 }

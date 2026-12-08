@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.5801875,
+  "dataset" : "earnings22",
+  "id" : "4482311-217",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 22.68200785243214,
+  "text" : "Uh, so, uh, we were anywhere between 25 and forty percent quarter on quarter.",
+  "track" : "asr",
+  "wallSeconds" : 0.290106041
+}

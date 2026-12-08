@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.52,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00088531",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.896709010622818,
+  "text" : "I think we will have to look at the budget on that, but I think in principle that that would be that would be kind of fun.",
+  "track" : "asr",
+  "wallSeconds" : 0.385873959
+}

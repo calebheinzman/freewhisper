@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.02,
+  "dataset" : "librispeech",
+  "id" : "121-121726-0004",
+  "model" : "parakeet-ultra",
+  "rtfx" : 56.359485924660014,
+  "text" : "Heaven a good place to be raised to.",
+  "track" : "asr",
+  "wallSeconds" : 0.071327833
+}

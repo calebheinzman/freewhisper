@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.1,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00097550",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.634710731614216,
+  "text" : "Garfield Garfield, yeah,",
+  "track" : "asr",
+  "wallSeconds" : 0.197466584
+}

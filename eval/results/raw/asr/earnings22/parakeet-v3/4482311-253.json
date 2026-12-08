@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-253",
   "model" : "parakeet-v3",
-  "rtfx" : 43.2494600652812,
+  "rtfx" : 61.22910105259448,
   "text" : "And here they were up well, expenses were up twenty percent, which stands to reason because of course business uh grew.",
   "track" : "asr",
-  "wallSeconds" : 0.140584125
+  "wallSeconds" : 0.09930225
 }

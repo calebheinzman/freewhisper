@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.73,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00030892",
+  "model" : "parakeet-ultra",
+  "rtfx" : 31.01942748536439,
+  "text" : "That bad",
+  "track" : "asr",
+  "wallSeconds" : 0.0557715
+}

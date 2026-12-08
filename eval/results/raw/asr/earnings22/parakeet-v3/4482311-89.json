@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-89",
   "model" : "parakeet-v3",
-  "rtfx" : 26.09701486272398,
+  "rtfx" : 39.22952530841162,
   "text" : "Moving to perfumes and cosmetics or",
   "track" : "asr",
-  "wallSeconds" : 0.104228875
+  "wallSeconds" : 0.069337125
 }

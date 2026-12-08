@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00121071",
   "model" : "parakeet-v3",
-  "rtfx" : 26.418655768189765,
+  "rtfx" : 40.51550270786932,
   "text" : "Would you want it full full screen? Yes. Okay.",
   "track" : "asr",
-  "wallSeconds" : 0.107499792
+  "wallSeconds" : 0.070096625
 }

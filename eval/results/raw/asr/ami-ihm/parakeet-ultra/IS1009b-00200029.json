@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.24,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00200029",
+  "model" : "parakeet-ultra",
+  "rtfx" : 78.55458777291983,
+  "text" : "Mm-hmm. Yeah. Do we agree? Do we do we agree on on that in principle like money?",
+  "track" : "asr",
+  "wallSeconds" : 0.092165209
+}

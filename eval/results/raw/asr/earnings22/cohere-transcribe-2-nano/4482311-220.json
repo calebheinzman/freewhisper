@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.059875,
+  "dataset" : "earnings22",
+  "id" : "4482311-220",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.47268118277218,
+  "text" : "We were at minus 18, then minus 15, then -6% in, uh, Q three, and then plus one percent in Q four. So.",
+  "track" : "asr",
+  "wallSeconds" : 0.413906792
+}

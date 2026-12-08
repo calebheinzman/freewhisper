@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00079796",
   "model" : "parakeet-v3",
-  "rtfx" : 49.23153795325049,
+  "rtfx" : 72.74939603515793,
   "text" : "Then uh we see you in about thirty minutes and see what we can come up with.",
   "track" : "asr",
-  "wallSeconds" : 0.114763833
+  "wallSeconds" : 0.077663875
 }

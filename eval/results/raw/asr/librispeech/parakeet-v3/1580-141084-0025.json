@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "1580-141084-0025",
   "model" : "parakeet-v3",
-  "rtfx" : 24.091018484881257,
+  "rtfx" : 41.82454846701759,
   "text" : "You know him? I think so",
   "track" : "asr",
-  "wallSeconds" : 0.098584458
+  "wallSeconds" : 0.056784833
 }

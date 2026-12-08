@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.49,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004b-00009263",
+  "model" : "parakeet-ultra",
+  "rtfx" : 79.48301309006845,
+  "text" : "We decided upon a universal control, one handset for all TV video.",
+  "track" : "asr",
+  "wallSeconds" : 0.081652667
+}

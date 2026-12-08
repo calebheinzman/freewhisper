@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "2300-131720-0014",
   "model" : "parakeet-v3",
-  "rtfx" : 33.84591084987082,
+  "rtfx" : 45.408953214283656,
   "text" : "mister Edison was a leader far ahead of the time.",
   "track" : "asr",
-  "wallSeconds" : 0.11079625
+  "wallSeconds" : 0.082582833
 }

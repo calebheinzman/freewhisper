@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.34,
+  "dataset" : "earnings22",
+  "id" : "4482311-207",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.520471119039232,
+  "text" : "In the US, you look at the last, uh, bar on the right, we were up.",
+  "track" : "asr",
+  "wallSeconds" : 0.323235334
+}

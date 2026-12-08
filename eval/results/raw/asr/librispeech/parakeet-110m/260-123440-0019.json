@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 6.63,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "260-123440-0019",
   "model" : "parakeet-110m",
+  "rtfx" : 167.75042380386103,
+  "text" : "cried Alice again, for this time the mouse was bristling all over, and she felt certain it must be really offended.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.039523
 }

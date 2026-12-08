@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.09,
+  "dataset" : "librispeech",
+  "id" : "1089-134691-0018",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.336554795018472,
+  "text" : "Again, again.",
+  "track" : "asr",
+  "wallSeconds" : 0.159800959
+}

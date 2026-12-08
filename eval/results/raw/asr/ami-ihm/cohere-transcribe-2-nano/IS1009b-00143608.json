@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.05,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00143608",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.951764939546468,
+  "text" : "So the you have different, uh, types of remotes with different light source, which are used, which can be used for controlling the different functionalities of a television.",
+  "track" : "asr",
+  "wallSeconds" : 0.477528084
+}

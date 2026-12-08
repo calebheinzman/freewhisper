@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.7600625,
+  "dataset" : "earnings22",
+  "id" : "4482249-360",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.419554175237607,
+  "text" : "So, uh, uh, I was wondering, can you be more, uh, precise in, uh, uh, giving us the reason for that?",
+  "track" : "asr",
+  "wallSeconds" : 0.411708042
+}

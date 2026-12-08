@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.26,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00100934",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 30.506772076685518,
+  "text" : "Well, I was gonna draw a cat too, so I'll just try something else. Yeah, something different than Garfield.",
+  "track" : "asr",
+  "wallSeconds" : 0.369098375
+}

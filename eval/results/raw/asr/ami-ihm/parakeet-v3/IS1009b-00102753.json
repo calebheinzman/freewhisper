@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00102753",
   "model" : "parakeet-v3",
-  "rtfx" : 30.39354694252842,
+  "rtfx" : 43.19512202456327,
   "text" : "Yeah you're sitting there already you have no other uh",
   "track" : "asr",
-  "wallSeconds" : 0.111536834
+  "wallSeconds" : 0.078481084
 }

@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 7.980125,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-195",
   "model" : "parakeet-110m",
+  "rtfx" : 161.01216147370226,
+  "text" : "And still compared with twenty nineteen, I can't resist the pleasure of showing the figures of fashion and leather goods quite dramatic, quite remarkable.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.04956225
 }

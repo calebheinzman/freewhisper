@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.63,
+  "dataset" : "librispeech",
+  "id" : "260-123440-0019",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.365725009837824,
+  "text" : "Cried Alice again. For this time, the mouse was bristling all over, and she felt certain it must be really offended.",
+  "track" : "asr",
+  "wallSeconds" : 0.405114958
+}

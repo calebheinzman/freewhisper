@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482249-406",
   "model" : "parakeet-v3",
-  "rtfx" : 55.9863501571119,
+  "rtfx" : 80.99545003879,
   "text" : "So roughly two thirds of our sales revenue of the group are single use products. Um",
   "track" : "asr",
-  "wallSeconds" : 0.120744833
+  "wallSeconds" : 0.08346225
 }

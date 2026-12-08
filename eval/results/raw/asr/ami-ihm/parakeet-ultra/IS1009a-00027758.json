@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.27,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00027758",
+  "model" : "parakeet-ultra",
+  "rtfx" : 33.17803964556499,
+  "text" : "Whether you without hanging yourself.",
+  "track" : "asr",
+  "wallSeconds" : 0.06841875
+}

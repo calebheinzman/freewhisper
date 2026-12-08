@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "2830-3980-0065",
   "model" : "parakeet-v3",
-  "rtfx" : 48.74456848775351,
+  "rtfx" : 59.36054145998067,
   "text" : "Paul answers The man who is named Jesus Christ, and the Son of God gave himself for our sins.",
   "track" : "asr",
-  "wallSeconds" : 0.133655917
+  "wallSeconds" : 0.109753042
 }

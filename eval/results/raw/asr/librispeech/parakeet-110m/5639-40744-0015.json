@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 11.02,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "5639-40744-0015",
   "model" : "parakeet-110m",
+  "rtfx" : 177.61397893575574,
+  "text" : "This person was Rodolfo, who, though he had gone to look for his friends, had changed his mind in that respect, not thinking it advisable to acquaint them with what had passed between him and the girl",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.062044666
 }

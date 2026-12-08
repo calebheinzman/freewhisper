@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004b-00016866",
   "model" : "parakeet-v3",
-  "rtfx" : 18.642734544457312,
+  "rtfx" : 31.35197389468296,
   "text" : "Shall we hear for marketing first?",
   "track" : "asr",
-  "wallSeconds" : 0.105134791
+  "wallSeconds" : 0.062516
 }

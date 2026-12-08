@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482249-55",
   "model" : "parakeet-v3",
-  "rtfx" : 52.75525784974751,
+  "rtfx" : 74.54406891433959,
   "text" : "COVID attributed here twenty percentage points and the new acquisition contributed around five percentage points. Um",
   "track" : "asr",
-  "wallSeconds" : 0.141788
+  "wallSeconds" : 0.100344167
 }

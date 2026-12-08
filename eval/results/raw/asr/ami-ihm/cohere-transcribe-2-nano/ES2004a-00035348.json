@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.07,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00035348",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 12.352352317826716,
+  "text" : "Yeah, okay,",
+  "track" : "asr",
+  "wallSeconds" : 0.167579417
+}

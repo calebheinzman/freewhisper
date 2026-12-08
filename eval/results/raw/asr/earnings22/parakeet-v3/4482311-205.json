@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-205",
   "model" : "parakeet-v3",
-  "rtfx" : 57.33393612697796,
+  "rtfx" : 84.88562678820469,
   "text" : "Now back to the uh geographical areas and looking at uh the uh development quarter on quarter.",
   "track" : "asr",
-  "wallSeconds" : 0.128720667
+  "wallSeconds" : 0.08694125
 }

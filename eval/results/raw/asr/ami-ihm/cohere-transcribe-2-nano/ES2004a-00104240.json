@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.76,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00104240",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 7.847304509309966,
+  "text" : "Okay, so see you in half an hour,",
+  "track" : "asr",
+  "wallSeconds" : 0.224280834
+}

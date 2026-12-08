@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482249-277",
   "model" : "parakeet-v3",
-  "rtfx" : 48.965642099432145,
+  "rtfx" : 73.00155540605726,
   "text" : "Um yeah, lead times of course are a function of the book to bill ratio, you could say.",
   "track" : "asr",
-  "wallSeconds" : 0.130294166
+  "wallSeconds" : 0.087394542
 }

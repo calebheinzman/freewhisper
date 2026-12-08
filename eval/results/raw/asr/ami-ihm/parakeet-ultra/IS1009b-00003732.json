@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.33,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00003732",
+  "model" : "parakeet-ultra",
+  "rtfx" : 21.57971321339956,
+  "text" : "Okay, is everybody ready?",
+  "track" : "asr",
+  "wallSeconds" : 0.061631959
+}

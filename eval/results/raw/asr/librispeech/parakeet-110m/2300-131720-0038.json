@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 5.61,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "2300-131720-0038",
   "model" : "parakeet-110m",
+  "rtfx" : 145.03135003866987,
+  "text" : "He felt he was up against it, and that perhaps another kind of a job would suit him better.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.038681292
 }

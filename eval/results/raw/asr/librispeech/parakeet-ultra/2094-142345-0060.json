@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.71,
+  "dataset" : "librispeech",
+  "id" : "2094-142345-0060",
+  "model" : "parakeet-ultra",
+  "rtfx" : 35.01721787557904,
+  "text" : "Oh, I've no doubt. It's in capital order.",
+  "track" : "asr",
+  "wallSeconds" : 0.0773905
+}

@@ -1,0 +1,1207 @@
+{
+  "audioSeconds" : 376.892625,
+  "dataset" : "notsofar",
+  "id" : "MTG_32003",
+  "model" : "parakeet-ultra",
+  "rtfx" : 64.80474144397873,
+  "segments" : [
+    {
+      "end" : 21.28,
+      "speaker" : "speaker_S1",
+      "start" : 5.44,
+      "text" : "Okay, so we're here today to discuss last week's electric bike accident um and talk about what to do about this whole bike electric bike situation, if it's beneficial, if it's something we should get rid of with all the accidents we've been having."
+    },
+    {
+      "end" : 23.76,
+      "speaker" : "speaker_S1",
+      "start" : 21.6,
+      "text" : "What do you think about it, Ron?"
+    },
+    {
+      "end" : 29.68,
+      "speaker" : "speaker_S2",
+      "start" : 24.240000000000002,
+      "text" : "Well, electric bikes have been helping a lot of people get to to work and"
+    },
+    {
+      "end" : 41.04,
+      "speaker" : "speaker_S2",
+      "start" : 30.560000000000002,
+      "text" : "lessening the amount of uh of traffic on the roads and uh eliminating the many people from uh p public transportation."
+    },
+    {
+      "end" : 52.48,
+      "speaker" : "speaker_S2",
+      "start" : 41.04,
+      "text" : "So I'm all for uh electric bikes and um I think maybe if there was a a speed limit that was enforced uh uh to keep it safe."
+    },
+    {
+      "end" : 54,
+      "speaker" : "speaker_S2",
+      "start" : 53.28,
+      "text" : "Yeah, that's not"
+    },
+    {
+      "end" : 54.32,
+      "speaker" : "speaker_S1",
+      "start" : 54,
+      "text" : "enough"
+    },
+    {
+      "end" : 67.44,
+      "speaker" : "speaker_S2",
+      "start" : 56.32,
+      "text" : "I think we should have like la give a lot of people, you know, a a laser, some kind of a laser direction uh meter so they can actually point at somebody and and and find out how fast you go."
+    },
+    {
+      "end" : 69.84,
+      "speaker" : "speaker_S2",
+      "start" : 67.76,
+      "text" : "Some billions should yeah just some billions."
+    },
+    {
+      "end" : 70.16,
+      "speaker" : "speaker_S2",
+      "start" : 69.84,
+      "text" : "That's right."
+    },
+    {
+      "end" : 78.64,
+      "speaker" : "speaker_S2",
+      "start" : 70.16,
+      "text" : "There should be like that's gonna wash there should be a council of people that uh you know that are that get the distributed these uh you know laser readers."
+    },
+    {
+      "end" : 80,
+      "speaker" : "speaker_S2",
+      "start" : 78.88,
+      "text" : "You're talking like city"
+    },
+    {
+      "end" : 81.75999999999999,
+      "speaker" : "speaker_S1",
+      "start" : 80.16,
+      "text" : "city employees?"
+    },
+    {
+      "end" : 88.08,
+      "speaker" : "speaker_S2",
+      "start" : 82.16,
+      "text" : "no, I'm talking about normal citizens that can uh can point at people and say, hey, they're going too fast."
+    },
+    {
+      "end" : 89.92,
+      "speaker" : "speaker_S4",
+      "start" : 88.08,
+      "text" : "Oh, I I can't see that working."
+    },
+    {
+      "end" : 92.88,
+      "speaker" : "speaker_S4",
+      "start" : 89.92,
+      "text" : "I don't I can I can see a real fair class against that."
+    },
+    {
+      "end" : 93.2,
+      "speaker" : "speaker_S4",
+      "start" : 92.88,
+      "text" : "Are you"
+    },
+    {
+      "end" : 93.92,
+      "speaker" : "speaker_S3",
+      "start" : 93.2,
+      "text" : "against it?"
+    },
+    {
+      "end" : 96,
+      "speaker" : "speaker_S3",
+      "start" : 93.92,
+      "text" : "I think the first thing Against electric rights?"
+    },
+    {
+      "end" : 96.48,
+      "speaker" : "speaker_S3",
+      "start" : 96.32000000000001,
+      "text" : "no,"
+    },
+    {
+      "end" : 98.4,
+      "speaker" : "speaker_S4",
+      "start" : 96.48,
+      "text" : "I'm I'm against the laser pointer."
+    },
+    {
+      "end" : 100.32000000000001,
+      "speaker" : "speaker_S4",
+      "start" : 98.8,
+      "text" : "So how how do you be between things?"
+    },
+    {
+      "end" : 100.48,
+      "speaker" : "speaker_S4",
+      "start" : 100.32000000000001,
+      "text" : "First"
+    },
+    {
+      "end" : 101.2,
+      "speaker" : "speaker_S3",
+      "start" : 100.48,
+      "text" : "thing to do?"
+    },
+    {
+      "end" : 105.67999999999999,
+      "speaker" : "speaker_S3",
+      "start" : 101.2,
+      "text" : "First thing to do is to ask anybody"
+    },
+    {
+      "end" : 110.4,
+      "speaker" : "speaker_S3",
+      "start" : 106.8,
+      "text" : "to take a driver's license, driver's license."
+    },
+    {
+      "end" : 111.28,
+      "speaker" : "speaker_S3",
+      "start" : 110.48,
+      "text" : "They already do that."
+    },
+    {
+      "end" : 112.16,
+      "speaker" : "speaker_S3",
+      "start" : 111.28,
+      "text" : "No, they don't."
+    },
+    {
+      "end" : 116.64,
+      "speaker" : "speaker_S1",
+      "start" : 112.16,
+      "text" : "They do it on the app when you go to rent a bike, you have to have a driver's license."
+    },
+    {
+      "end" : 118.08,
+      "speaker" : "speaker_S1",
+      "start" : 116.64,
+      "text" : "But how do we enforce these things?"
+    },
+    {
+      "end" : 119.28,
+      "speaker" : "speaker_S1",
+      "start" : 118.08,
+      "text" : "How do we enforce a driver's"
+    },
+    {
+      "end" : 119.6,
+      "speaker" : "speaker_S3",
+      "start" : 119.28,
+      "text" : "license?"
+    },
+    {
+      "end" : 126.08,
+      "speaker" : "speaker_S3",
+      "start" : 119.92,
+      "text" : "I know uh at least three, four people around me that do not have driver's license and that use their parents."
+    },
+    {
+      "end" : 126.72,
+      "speaker" : "speaker_S3",
+      "start" : 126.08,
+      "text" : "Okay, so so"
+    },
+    {
+      "end" : 131.20000000000002,
+      "speaker" : "speaker_S1",
+      "start" : 126.72,
+      "text" : "how do we enforce the driving license, the speeds, the the all of that how we do it do we do it"
+    },
+    {
+      "end" : 135.84,
+      "speaker" : "speaker_S1",
+      "start" : 132.24,
+      "text" : "because it's good for public transportation it's good for less traffic same"
+    },
+    {
+      "end" : 138.00000000000003,
+      "speaker" : "speaker_S3",
+      "start" : 135.84,
+      "text" : "vault more people on the street who uh it's"
+    },
+    {
+      "end" : 145.04,
+      "speaker" : "speaker_S4",
+      "start" : 138,
+      "text" : "good for it's good for the environment but uh yeah but the um you know over overseeing is a bit of a nightmare, you know."
+    },
+    {
+      "end" : 150.88000000000002,
+      "speaker" : "speaker_S2",
+      "start" : 145.04,
+      "text" : "Yeah, we could use biometrics, you know, where everybody has to do some kind of a retina scan."
+    },
+    {
+      "end" : 151.2,
+      "speaker" : "speaker_S2",
+      "start" : 150.88,
+      "text" : "Right."
+    },
+    {
+      "end" : 153.92,
+      "speaker" : "speaker_S2",
+      "start" : 151.28,
+      "text" : "Uh that way we know if they are aI, good"
+    },
+    {
+      "end" : 154.48000000000002,
+      "speaker" : "speaker_S4",
+      "start" : 154.08,
+      "text" : "idea."
+    },
+    {
+      "end" : 154.72,
+      "speaker" : "speaker_S4",
+      "start" : 154.4,
+      "text" : "That's right."
+    },
+    {
+      "end" : 157.28,
+      "speaker" : "speaker_S4",
+      "start" : 155.6,
+      "text" : "We're getting more and more frequent."
+    },
+    {
+      "end" : 157.92000000000002,
+      "speaker" : "speaker_S4",
+      "start" : 157.28,
+      "text" : "Yeah."
+    },
+    {
+      "end" : 158.88,
+      "speaker" : "speaker_S4",
+      "start" : 157.92000000000002,
+      "text" : "Yeah."
+    },
+    {
+      "end" : 160.8,
+      "speaker" : "speaker_S4",
+      "start" : 158.88,
+      "text" : "More and more surv surveillance."
+    },
+    {
+      "end" : 161.60000000000002,
+      "speaker" : "speaker_S4",
+      "start" : 160.8,
+      "text" : "But do you think maybe"
+    },
+    {
+      "end" : 163.28,
+      "speaker" : "speaker_S1",
+      "start" : 161.76,
+      "text" : "in general the majority"
+    },
+    {
+      "end" : 164.48000000000002,
+      "speaker" : "speaker_S4",
+      "start" : 163.28,
+      "text" : "bikes are good?"
+    },
+    {
+      "end" : 165.44000000000003,
+      "speaker" : "speaker_S4",
+      "start" : 164.48,
+      "text" : "Maybe."
+    },
+    {
+      "end" : 168.00000000000003,
+      "speaker" : "speaker_S4",
+      "start" : 166.48,
+      "text" : "As a mode of transportation, yes."
+    },
+    {
+      "end" : 181.44000000000003,
+      "speaker" : "speaker_S3",
+      "start" : 168.48,
+      "text" : "Maybe we should educate the parents not to let their kids under a certain age or without a driver's license do not give them the credit card because they don't have the home or do not give them their driver's license number to allow them."
+    },
+    {
+      "end" : 183.76000000000002,
+      "speaker" : "speaker_S3",
+      "start" : 181.6,
+      "text" : "But you think they're educated enough on it though?"
+    },
+    {
+      "end" : 184.4,
+      "speaker" : "speaker_S3",
+      "start" : 183.76,
+      "text" : "The parents?"
+    },
+    {
+      "end" : 184.88000000000002,
+      "speaker" : "speaker_S3",
+      "start" : 184.4,
+      "text" : "Yeah."
+    },
+    {
+      "end" : 186.8,
+      "speaker" : "speaker_S3",
+      "start" : 184.88,
+      "text" : "Parents want to be left alone."
+    },
+    {
+      "end" : 187.52,
+      "speaker" : "speaker_S3",
+      "start" : 186.8,
+      "text" : "Because there are so many"
+    },
+    {
+      "end" : 189.04000000000002,
+      "speaker" : "speaker_S1",
+      "start" : 187.52,
+      "text" : "accidents of electricity."
+    },
+    {
+      "end" : 191.36,
+      "speaker" : "speaker_S3",
+      "start" : 189.04,
+      "text" : "Parents do they want to be left alone?"
+    },
+    {
+      "end" : 194.56,
+      "speaker" : "speaker_S3",
+      "start" : 191.36,
+      "text" : "They want to go and make money so that they can travel."
+    },
+    {
+      "end" : 194.64000000000001,
+      "speaker" : "speaker_S3",
+      "start" : 194.56,
+      "text" : "But"
+    },
+    {
+      "end" : 198.24,
+      "speaker" : "speaker_S1",
+      "start" : 194.72,
+      "text" : "don't you think they already know how that there are so many accidents?"
+    },
+    {
+      "end" : 200.72000000000003,
+      "speaker" : "speaker_S3",
+      "start" : 198.24,
+      "text" : "Yes, they know and do they care?"
+    },
+    {
+      "end" : 203.20000000000002,
+      "speaker" : "speaker_S3",
+      "start" : 200.96,
+      "text" : "Do they do something about it?"
+    },
+    {
+      "end" : 205.68,
+      "speaker" : "speaker_S3",
+      "start" : 203.20000000000002,
+      "text" : "It's parents are not there."
+    },
+    {
+      "end" : 207.12,
+      "speaker" : "speaker_S3",
+      "start" : 205.68,
+      "text" : "Parents are not there"
+    },
+    {
+      "end" : 207.76000000000002,
+      "speaker" : "speaker_S1",
+      "start" : 207.12,
+      "text" : "enough."
+    },
+    {
+      "end" : 209.84,
+      "speaker" : "speaker_S1",
+      "start" : 207.76,
+      "text" : "So what so what what can we do about it?"
+    },
+    {
+      "end" : 211.52,
+      "speaker" : "speaker_S1",
+      "start" : 209.84,
+      "text" : "What could we do about it?"
+    },
+    {
+      "end" : 212.16000000000003,
+      "speaker" : "speaker_S1",
+      "start" : 211.52,
+      "text" : "It's a problem,"
+    },
+    {
+      "end" : 218.72,
+      "speaker" : "speaker_S3",
+      "start" : 212.16,
+      "text" : "it's a oh if there is an accident, you do not say he is underage, you go after the parents."
+    },
+    {
+      "end" : 224.4,
+      "speaker" : "speaker_S3",
+      "start" : 218.72,
+      "text" : "So because of course the other wage doesn't have an insurance, but the parents do have insurance."
+    },
+    {
+      "end" : 226.64000000000001,
+      "speaker" : "speaker_S2",
+      "start" : 224.8,
+      "text" : "are responsible at Absolutely."
+    },
+    {
+      "end" : 228.72000000000003,
+      "speaker" : "speaker_S3",
+      "start" : 227.52,
+      "text" : "Absolutely."
+    },
+    {
+      "end" : 231.68,
+      "speaker" : "speaker_S3",
+      "start" : 228.88,
+      "text" : "How do we make how would we make the kids not do it?"
+    },
+    {
+      "end" : 234.08,
+      "speaker" : "speaker_S3",
+      "start" : 231.76,
+      "text" : "The parents don't let them do it."
+    },
+    {
+      "end" : 242.64000000000001,
+      "speaker" : "speaker_S3",
+      "start" : 234.08,
+      "text" : "Because if they pay once, twice or three times they have some, you know, they cases like that, they might think But are kids the only ones that get in accidents?"
+    },
+    {
+      "end" : 243.04000000000002,
+      "speaker" : "speaker_S3",
+      "start" : 242.64000000000001,
+      "text" : "A lot of"
+    },
+    {
+      "end" : 243.36,
+      "speaker" : "speaker_S4",
+      "start" : 243.12,
+      "text" : "course."
+    },
+    {
+      "end" : 244.48,
+      "speaker" : "speaker_S4",
+      "start" : 243.44,
+      "text" : "No, of course, of course not."
+    },
+    {
+      "end" : 246.88,
+      "speaker" : "speaker_S4",
+      "start" : 244.48000000000002,
+      "text" : "No, but And there's also poor driving."
+    },
+    {
+      "end" : 249.44000000000003,
+      "speaker" : "speaker_S4",
+      "start" : 246.88,
+      "text" : "And there's there's two sides to the liability."
+    },
+    {
+      "end" : 250.24,
+      "speaker" : "speaker_S3",
+      "start" : 249.44,
+      "text" : "Yes."
+    },
+    {
+      "end" : 252.48000000000002,
+      "speaker" : "speaker_S3",
+      "start" : 250.24,
+      "text" : "So what do we do for enforcing?"
+    },
+    {
+      "end" : 252.96,
+      "speaker" : "speaker_S3",
+      "start" : 252.48000000000002,
+      "text" : "I don't know."
+    },
+    {
+      "end" : 256.15999999999997,
+      "speaker" : "speaker_S3",
+      "start" : 252.96,
+      "text" : "I know I'm That's what we're here to discuss and it's a very difficult issue."
+    },
+    {
+      "end" : 259.84,
+      "speaker" : "speaker_S3",
+      "start" : 256.4,
+      "text" : "my car for to go the for the front and the back."
+    },
+    {
+      "end" : 262.64,
+      "speaker" : "speaker_S3",
+      "start" : 260.08,
+      "text" : "Uh yeah, I installed a camera just"
+    },
+    {
+      "end" : 268.24,
+      "speaker" : "speaker_S3",
+      "start" : 263.6,
+      "text" : "because my uh my uh side uh my side mirror was taken twice."
+    },
+    {
+      "end" : 273.2,
+      "speaker" : "speaker_S2",
+      "start" : 268.24,
+      "text" : "We can also increase the use of uh UAVs of uh of of drones in the city."
+    },
+    {
+      "end" : 274.64000000000004,
+      "speaker" : "speaker_S2",
+      "start" : 273.28000000000003,
+      "text" : "Love the way we think."
+    },
+    {
+      "end" : 275.52,
+      "speaker" : "speaker_S2",
+      "start" : 274.64,
+      "text" : "And that way we know"
+    },
+    {
+      "end" : 277.12,
+      "speaker" : "speaker_S2",
+      "start" : 276.32,
+      "text" : "the way we think"
+    },
+    {
+      "end" : 279.04,
+      "speaker" : "speaker_S2",
+      "start" : 278.48,
+      "text" : "There we go."
+    },
+    {
+      "end" : 279.76,
+      "speaker" : "speaker_S2",
+      "start" : 279.04,
+      "text" : "What about more"
+    },
+    {
+      "end" : 281.04,
+      "speaker" : "speaker_S1",
+      "start" : 279.76,
+      "text" : "surveillance."
+    },
+    {
+      "end" : 282.32,
+      "speaker" : "speaker_S2",
+      "start" : 281.6,
+      "text" : "Even more surveillance."
+    },
+    {
+      "end" : 284.8,
+      "speaker" : "speaker_S2",
+      "start" : 283.52,
+      "text" : "But that way this is what"
+    },
+    {
+      "end" : 285.36,
+      "speaker" : "speaker_S1",
+      "start" : 284.88,
+      "text" : "will keep"
+    },
+    {
+      "end" : 292.8,
+      "speaker" : "speaker_S2",
+      "start" : 285.44,
+      "text" : "you can actu you can track the speed of people so that way you know how fast they're going and you also uh can identify people as they're uh"
+    },
+    {
+      "end" : 294.8,
+      "speaker" : "speaker_S1",
+      "start" : 293.6,
+      "text" : "is it reasonable though?"
+    },
+    {
+      "end" : 297.52000000000004,
+      "speaker" : "speaker_S1",
+      "start" : 294.8,
+      "text" : "Yes, it is something that there's enough money for it."
+    },
+    {
+      "end" : 302.56,
+      "speaker" : "speaker_S2",
+      "start" : 297.84000000000003,
+      "text" : "it's something that's happening in every city all over the world that there are cameras all over the place."
+    },
+    {
+      "end" : 303.20000000000005,
+      "speaker" : "speaker_S1",
+      "start" : 302.56,
+      "text" : "Absolutely."
+    },
+    {
+      "end" : 306.88,
+      "speaker" : "speaker_S2",
+      "start" : 303.36,
+      "text" : "So what's just another few cameras if it's helping us be safe?"
+    },
+    {
+      "end" : 307.76,
+      "speaker" : "speaker_S2",
+      "start" : 307.12,
+      "text" : "Being safe."
+    },
+    {
+      "end" : 308.88000000000005,
+      "speaker" : "speaker_S4",
+      "start" : 307.76,
+      "text" : "It's a bit of a paradox."
+    },
+    {
+      "end" : 322.24,
+      "speaker" : "speaker_S4",
+      "start" : 308.88,
+      "text" : "We have a a a relatively low tech uh means of transportation that's relatively good for the environment and yet um what you're what you're proposing is more and more and more surveillance personal surveillance in order to use this thing."
+    },
+    {
+      "end" : 328.32,
+      "speaker" : "speaker_S3",
+      "start" : 322.24,
+      "text" : "Because people are not the people don't have any uh uh discipline."
+    },
+    {
+      "end" : 333.68,
+      "speaker" : "speaker_S1",
+      "start" : 328.32,
+      "text" : "So you see in New York, for example, now they're gonna come in and use these surveillances."
+    },
+    {
+      "end" : 336.40000000000003,
+      "speaker" : "speaker_S1",
+      "start" : 333.68,
+      "text" : "I think there's enough there's enough cameras on the streets already."
+    },
+    {
+      "end" : 338,
+      "speaker" : "speaker_S1",
+      "start" : 336.40000000000003,
+      "text" : "You think they're gonna I know that you something"
+    },
+    {
+      "end" : 348.48,
+      "speaker" : "speaker_S3",
+      "start" : 338.08,
+      "text" : "else in Paris it's uh the a law just passed in Paris that the uh the uh uh the public uh things are not there"
+    },
+    {
+      "end" : 350.08,
+      "speaker" : "speaker_S2",
+      "start" : 348.8,
+      "text" : "You always need a backup."
+    },
+    {
+      "end" : 359.76,
+      "speaker" : "speaker_S2",
+      "start" : 350.08,
+      "text" : "You know, if the camera goes out, if uh, you know, you you want to have uh a couple of views of some kind of accident that might have occurred, so this way Do you think"
+    },
+    {
+      "end" : 363.68,
+      "speaker" : "speaker_S1",
+      "start" : 359.76,
+      "text" : "cops could give them tickets for people on bikes that don't follow the law?"
+    },
+    {
+      "end" : 365.28,
+      "speaker" : "speaker_S1",
+      "start" : 363.68,
+      "text" : "Because right now I don't think that's a thing."
+    },
+    {
+      "end" : 366.16,
+      "speaker" : "speaker_S1",
+      "start" : 365.28000000000003,
+      "text" : "If they had access"
+    },
+    {
+      "end" : 367.2,
+      "speaker" : "speaker_S2",
+      "start" : 366.16,
+      "text" : "to UAV"
+    },
+    {
+      "end" : 369.76,
+      "speaker" : "speaker_S1",
+      "start" : 367.2,
+      "text" : "video shorts, I would think so."
+    },
+    {
+      "end" : 370.64000000000004,
+      "speaker" : "speaker_S1",
+      "start" : 369.76,
+      "text" : "Okay, I don't know."
+    },
+    {
+      "end" : 371.92,
+      "speaker" : "speaker_S1",
+      "start" : 370.8,
+      "text" : "Could be."
+    }
+  ],
+  "speakerTurns" : [
+    {
+      "end" : 20.848896026611328,
+      "speaker" : "speaker_S1",
+      "start" : 5.874363422393799
+    },
+    {
+      "end" : 23.157894134521484,
+      "speaker" : "speaker_S1",
+      "start" : 21.273344039916992
+    },
+    {
+      "end" : 30.288625717163086,
+      "speaker" : "speaker_S2",
+      "start" : 24.39728355407715
+    },
+    {
+      "end" : 40.458404541015625,
+      "speaker" : "speaker_S2",
+      "start" : 30.764007568359375
+    },
+    {
+      "end" : 47.60611343383789,
+      "speaker" : "speaker_S2",
+      "start" : 40.95076370239258
+    },
+    {
+      "end" : 54.02376937866211,
+      "speaker" : "speaker_S2",
+      "start" : 48.064517974853516
+    },
+    {
+      "end" : 55.80644989013672,
+      "speaker" : "speaker_S1",
+      "start" : 52.716468811035156
+    },
+    {
+      "end" : 65.92530059814453,
+      "speaker" : "speaker_S2",
+      "start" : 55.99320983886719
+    },
+    {
+      "end" : 68.47198486328125,
+      "speaker" : "speaker_S2",
+      "start" : 66.01018524169922
+    },
+    {
+      "end" : 67.72496032714844,
+      "speaker" : "speaker_S1",
+      "start" : 66.60441589355469
+    },
+    {
+      "end" : 80,
+      "speaker" : "speaker_S2",
+      "start" : 68.74363708496094
+    },
+    {
+      "end" : 72.49575805664062,
+      "speaker" : "speaker_S1",
+      "start" : 70.73004913330078
+    },
+    {
+      "end" : 79.89813232421875,
+      "speaker" : "speaker_S1",
+      "start" : 78.84549713134766
+    },
+    {
+      "end" : 88.2003402709961,
+      "speaker" : "speaker_S2",
+      "start" : 81.85059356689453
+    },
+    {
+      "end" : 86.80815124511719,
+      "speaker" : "speaker_S4",
+      "start" : 85.6706314086914
+    },
+    {
+      "end" : 93.259765625,
+      "speaker" : "speaker_S4",
+      "start" : 88.01358032226562
+    },
+    {
+      "end" : 93.12393951416016,
+      "speaker" : "speaker_S3",
+      "start" : 91.46009826660156
+    },
+    {
+      "end" : 96.48556518554688,
+      "speaker" : "speaker_S3",
+      "start" : 93.259765625
+    },
+    {
+      "end" : 100.56027221679688,
+      "speaker" : "speaker_S4",
+      "start" : 96.02716827392578
+    },
+    {
+      "end" : 101.15450286865234,
+      "speaker" : "speaker_S3",
+      "start" : 98.35314178466797
+    },
+    {
+      "end" : 103.95585632324219,
+      "speaker" : "speaker_S3",
+      "start" : 101.27334594726562
+    },
+    {
+      "end" : 105.6706314086914,
+      "speaker" : "speaker_S3",
+      "start" : 104.1256332397461
+    },
+    {
+      "end" : 112.0033950805664,
+      "speaker" : "speaker_S3",
+      "start" : 107.48726654052734
+    },
+    {
+      "end" : 119.57555389404297,
+      "speaker" : "speaker_S1",
+      "start" : 112.0033950805664
+    },
+    {
+      "end" : 126.75721740722656,
+      "speaker" : "speaker_S3",
+      "start" : 117.52122497558594
+    },
+    {
+      "end" : 136.02716064453125,
+      "speaker" : "speaker_S1",
+      "start" : 125.97623443603516
+    },
+    {
+      "end" : 133.10696411132812,
+      "speaker" : "speaker_S3",
+      "start" : 131.59593200683594
+    },
+    {
+      "end" : 137.99659729003906,
+      "speaker" : "speaker_S3",
+      "start" : 135.60272216796875
+    },
+    {
+      "end" : 141.66383361816406,
+      "speaker" : "speaker_S4",
+      "start" : 137.86077880859375
+    },
+    {
+      "end" : 144.80474853515625,
+      "speaker" : "speaker_S4",
+      "start" : 141.79966735839844
+    },
+    {
+      "end" : 150.50933837890625,
+      "speaker" : "speaker_S2",
+      "start" : 145.1103515625
+    },
+    {
+      "end" : 154.0067901611328,
+      "speaker" : "speaker_S2",
+      "start" : 151.03565979003906
+    },
+    {
+      "end" : 157.6909942626953,
+      "speaker" : "speaker_S4",
+      "start" : 153.02206420898438
+    },
+    {
+      "end" : 161.85060119628906,
+      "speaker" : "speaker_S4",
+      "start" : 159.16807556152344
+    },
+    {
+      "end" : 163.51443481445312,
+      "speaker" : "speaker_S1",
+      "start" : 161.2903289794922
+    },
+    {
+      "end" : 164.0067901611328,
+      "speaker" : "speaker_S4",
+      "start" : 162.71646118164062
+    },
+    {
+      "end" : 168.3701171875,
+      "speaker" : "speaker_S4",
+      "start" : 165.7215576171875
+    },
+    {
+      "end" : 174.6179962158203,
+      "speaker" : "speaker_S3",
+      "start" : 168.3701171875
+    },
+    {
+      "end" : 180.64515686035156,
+      "speaker" : "speaker_S3",
+      "start" : 174.75381469726562
+    },
+    {
+      "end" : 185.9932098388672,
+      "speaker" : "speaker_S3",
+      "start" : 180.84889221191406
+    },
+    {
+      "end" : 187.92869567871094,
+      "speaker" : "speaker_S3",
+      "start" : 186.87606811523438
+    },
+    {
+      "end" : 189.0662078857422,
+      "speaker" : "speaker_S1",
+      "start" : 186.89303588867188
+    },
+    {
+      "end" : 194.94058227539062,
+      "speaker" : "speaker_S3",
+      "start" : 188.74363708496094
+    },
+    {
+      "end" : 198.13243103027344,
+      "speaker" : "speaker_S1",
+      "start" : 194.5670623779297
+    },
+    {
+      "end" : 200.64515686035156,
+      "speaker" : "speaker_S3",
+      "start" : 198.3701171875
+    },
+    {
+      "end" : 202.6485595703125,
+      "speaker" : "speaker_S3",
+      "start" : 201.27334594726562
+    },
+    {
+      "end" : 205.05941772460938,
+      "speaker" : "speaker_S3",
+      "start" : 203.32766723632812
+    },
+    {
+      "end" : 207.147705078125,
+      "speaker" : "speaker_S3",
+      "start" : 205.82342529296875
+    },
+    {
+      "end" : 209.57554626464844,
+      "speaker" : "speaker_S1",
+      "start" : 207.31748962402344
+    },
+    {
+      "end" : 211.222412109375,
+      "speaker" : "speaker_S1",
+      "start" : 209.9151153564453
+    },
+    {
+      "end" : 216.87606811523438,
+      "speaker" : "speaker_S3",
+      "start" : 212.25807189941406
+    },
+    {
+      "end" : 224.26145935058594,
+      "speaker" : "speaker_S3",
+      "start" : 217.1307373046875
+    },
+    {
+      "end" : 227.3514404296875,
+      "speaker" : "speaker_S2",
+      "start" : 224.26145935058594
+    },
+    {
+      "end" : 231.12054443359375,
+      "speaker" : "speaker_S3",
+      "start" : 228.8455047607422
+    },
+    {
+      "end" : 233.61630249023438,
+      "speaker" : "speaker_S3",
+      "start" : 232.19015502929688
+    },
+    {
+      "end" : 237.28353881835938,
+      "speaker" : "speaker_S3",
+      "start" : 234.32937622070312
+    },
+    {
+      "end" : 243.1409149169922,
+      "speaker" : "speaker_S3",
+      "start" : 238.26824951171875
+    },
+    {
+      "end" : 249.1001739501953,
+      "speaker" : "speaker_S4",
+      "start" : 243.1409149169922
+    },
+    {
+      "end" : 252.1222381591797,
+      "speaker" : "speaker_S3",
+      "start" : 250.50933837890625
+    },
+    {
+      "end" : 259.2529602050781,
+      "speaker" : "speaker_S3",
+      "start" : 252.8692626953125
+    },
+    {
+      "end" : 255.9932098388672,
+      "speaker" : "speaker_S4",
+      "start" : 253.44651794433594
+    },
+    {
+      "end" : 262.6485595703125,
+      "speaker" : "speaker_S3",
+      "start" : 260.28863525390625
+    },
+    {
+      "end" : 268.1663818359375,
+      "speaker" : "speaker_S3",
+      "start" : 263.7181701660156
+    },
+    {
+      "end" : 280.28863525390625,
+      "speaker" : "speaker_S2",
+      "start" : 268.0135803222656
+    },
+    {
+      "end" : 280.59423828125,
+      "speaker" : "speaker_S1",
+      "start" : 275.9931945800781
+    },
+    {
+      "end" : 284.9066162109375,
+      "speaker" : "speaker_S2",
+      "start" : 281.1884460449219
+    },
+    {
+      "end" : 285.2801208496094,
+      "speaker" : "speaker_S1",
+      "start" : 281.54498291015625
+    },
+    {
+      "end" : 293.2257995605469,
+      "speaker" : "speaker_S2",
+      "start" : 285.2801208496094
+    },
+    {
+      "end" : 286.553466796875,
+      "speaker" : "speaker_S1",
+      "start" : 285.3140869140625
+    },
+    {
+      "end" : 291.4940490722656,
+      "speaker" : "speaker_S1",
+      "start" : 290.2716369628906
+    },
+    {
+      "end" : 297.3514404296875,
+      "speaker" : "speaker_S1",
+      "start" : 292.9032287597656
+    },
+    {
+      "end" : 296.553466796875,
+      "speaker" : "speaker_S2",
+      "start" : 294.97454833984375
+    },
+    {
+      "end" : 302.8692626953125,
+      "speaker" : "speaker_S2",
+      "start" : 297.3514404296875
+    },
+    {
+      "end" : 303.4635009765625,
+      "speaker" : "speaker_S1",
+      "start" : 302.3769226074219
+    },
+    {
+      "end" : 307.0118713378906,
+      "speaker" : "speaker_S2",
+      "start" : 303.1918640136719
+    },
+    {
+      "end" : 322.12225341796875,
+      "speaker" : "speaker_S4",
+      "start" : 307.7928771972656
+    },
+    {
+      "end" : 324.0068054199219,
+      "speaker" : "speaker_S3",
+      "start" : 322.2410888671875
+    },
+    {
+      "end" : 326.01019287109375,
+      "speaker" : "speaker_S3",
+      "start" : 324.3463439941406
+    },
+    {
+      "end" : 331.3582458496094,
+      "speaker" : "speaker_S1",
+      "start" : 328.65875244140625
+    },
+    {
+      "end" : 338.4380187988281,
+      "speaker" : "speaker_S1",
+      "start" : 331.816650390625
+    },
+    {
+      "end" : 342.0033874511719,
+      "speaker" : "speaker_S3",
+      "start" : 337.9286804199219
+    },
+    {
+      "end" : 343.75213623046875,
+      "speaker" : "speaker_S3",
+      "start" : 342.73345947265625
+    },
+    {
+      "end" : 345.297119140625,
+      "speaker" : "speaker_S3",
+      "start" : 344.2784423828125
+    },
+    {
+      "end" : 347.6910095214844,
+      "speaker" : "speaker_S3",
+      "start" : 345.6536560058594
+    },
+    {
+      "end" : 353.0220642089844,
+      "speaker" : "speaker_S2",
+      "start" : 348.86248779296875
+    },
+    {
+      "end" : 360,
+      "speaker" : "speaker_S2",
+      "start" : 353.1918640136719
+    },
+    {
+      "end" : 366.3497314453125,
+      "speaker" : "speaker_S1",
+      "start" : 359.4227600097656
+    },
+    {
+      "end" : 366.8930358886719,
+      "speaker" : "speaker_S2",
+      "start" : 365.2631530761719
+    },
+    {
+      "end" : 368.183349609375,
+      "speaker" : "speaker_S1",
+      "start" : 366.8930358886719
+    },
+    {
+      "end" : 367.9966125488281,
+      "speaker" : "speaker_S2",
+      "start" : 366.927001953125
+    },
+    {
+      "end" : 371.30731201171875,
+      "speaker" : "speaker_S1",
+      "start" : 368.998291015625
+    }
+  ],
+  "text" : "Okay, so we're here today to discuss last week's electric bike accident um and talk about what to do about this whole bike electric bike situation, if it's beneficial, if it's something we should get rid of with all the accidents we've been having. What do you think about it, Ron? Well, electric bikes have been helping a lot of people get to to work and lessening the amount of uh of traffic on the roads and uh eliminating the many people from uh p public transportation. So I'm all for uh electric bikes and um I think maybe if there was a a speed limit that was enforced uh uh to keep it safe. Yeah, that's not enough I think we should have like la give a lot of people, you know, a a laser, some kind of a laser direction uh meter so they can actually point at somebody and and and find out how fast you go. Some billions should yeah just some billions. That's right. There should be like that's gonna wash there should be a council of people that uh you know that are that get the distributed these uh you know laser readers. You're talking like city city employees? no, I'm talking about normal citizens that can uh can point at people and say, hey, they're going too fast. Oh, I I can't see that working. I don't I can I can see a real fair class against that. Are you against it? I think the first thing Against electric rights? no, I'm I'm against the laser pointer. So how how do you be between things? First thing to do? First thing to do is to ask anybody to take a driver's license, driver's license. They already do that. No, they don't. They do it on the app when you go to rent a bike, you have to have a driver's license. But how do we enforce these things? How do we enforce a driver's license? I know uh at least three, four people around me that do not have driver's license and that use their parents. Okay, so so how do we enforce the driving license, the speeds, the the all of that how we do it do we do it because it's good for public transportation it's good for less traffic same vault more people on the street who uh it's good for it's good for the environment but uh yeah but the um you know over overseeing is a bit of a nightmare, you know. Yeah, we could use biometrics, you know, where everybody has to do some kind of a retina scan. Right. Uh that way we know if they are aI, good idea. That's right. We're getting more and more frequent. Yeah. Yeah. More and more surv surveillance. But do you think maybe in general the majority bikes are good? Maybe. As a mode of transportation, yes. Maybe we should educate the parents not to let their kids under a certain age or without a driver's license do not give them the credit card because they don't have the home or do not give them their driver's license number to allow them. But you think they're educated enough on it though? The parents? Yeah. Parents want to be left alone. Because there are so many accidents of electricity. Parents do they want to be left alone? They want to go and make money so that they can travel. But don't you think they already know how that there are so many accidents? Yes, they know and do they care? Do they do something about it? It's parents are not there. Parents are not there enough. So what so what what can we do about it? What could we do about it? It's a problem, it's a oh if there is an accident, you do not say he is underage, you go after the parents. So because of course the other wage doesn't have an insurance, but the parents do have insurance. are responsible at Absolutely. Absolutely. How do we make how would we make the kids not do it? The parents don't let them do it. Because if they pay once, twice or three times they have some, you know, they cases like that, they might think But are kids the only ones that get in accidents? A lot of course. No, of course, of course not. No, but And there's also poor driving. And there's there's two sides to the liability. Yes. So what do we do for enforcing? I don't know. I know I'm That's what we're here to discuss and it's a very difficult issue. my car for to go the for the front and the back. Uh yeah, I installed a camera just because my uh my uh side uh my side mirror was taken twice. We can also increase the use of uh UAVs of uh of of drones in the city. Love the way we think. And that way we know the way we think There we go. What about more surveillance. Even more surveillance. But that way this is what will keep you can actu you can track the speed of people so that way you know how fast they're going and you also uh can identify people as they're uh is it reasonable though? Yes, it is something that there's enough money for it. it's something that's happening in every city all over the world that there are cameras all over the place. Absolutely. So what's just another few cameras if it's helping us be safe? Being safe. It's a bit of a paradox. We have a a a relatively low tech uh means of transportation that's relatively good for the environment and yet um what you're what you're proposing is more and more and more surveillance personal surveillance in order to use this thing. Because people are not the people don't have any uh uh discipline. So you see in New York, for example, now they're gonna come in and use these surveillances. I think there's enough there's enough cameras on the streets already. You think they're gonna I know that you something else in Paris it's uh the a law just passed in Paris that the uh the uh uh the public uh things are not there You always need a backup. You know, if the camera goes out, if uh, you know, you you want to have uh a couple of views of some kind of accident that might have occurred, so this way Do you think cops could give them tickets for people on bikes that don't follow the law? Because right now I don't think that's a thing. If they had access to UAV video shorts, I would think so. Okay, I don't know. Could be.",
+  "track" : "meeting",
+  "wallSeconds" : 5.815818667
+}

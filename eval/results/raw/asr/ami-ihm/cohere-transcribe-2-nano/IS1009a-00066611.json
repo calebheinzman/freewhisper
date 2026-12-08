@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.04,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00066611",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 5.268402514786835,
+  "text" : "because you're silly because",
+  "track" : "asr",
+  "wallSeconds" : 0.197403292
+}

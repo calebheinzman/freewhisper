@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.1,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00054142",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.778457501062295,
+  "text" : "And, uh, birds of prey, aren't they? Oh dear, intrepid, intrepid.",
+  "track" : "asr",
+  "wallSeconds" : 0.371927167
+}

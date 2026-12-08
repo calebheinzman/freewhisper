@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.38,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00111410",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 9.565209964899095,
+  "text" : "A case holder, a holder, remote holder.",
+  "track" : "asr",
+  "wallSeconds" : 0.248818375
+}

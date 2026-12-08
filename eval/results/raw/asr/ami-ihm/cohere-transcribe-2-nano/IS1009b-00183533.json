@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.2,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00183533",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.84241186234538,
+  "text" : "So that remains to s to be seen, but, uh, the target group as a whole is is basically everybody with a TV.",
+  "track" : "asr",
+  "wallSeconds" : 0.375416417
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5,
+  "dataset" : "librispeech",
+  "id" : "1580-141084-0011",
+  "model" : "parakeet-ultra",
+  "rtfx" : 51.493902478272794,
+  "text" : "When we were out in the darkness of the quadrangle, we again looked up at the windows.",
+  "track" : "asr",
+  "wallSeconds" : 0.097098875
+}

@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00074982",
   "model" : "parakeet-v3",
-  "rtfx" : 41.49144149512945,
+  "rtfx" : 58.3226638577107,
   "text" : "And symbols that you don't necessarily understand. Symbols you're meant to understand that you don't.",
   "track" : "asr",
-  "wallSeconds" : 0.131834417
+  "wallSeconds" : 0.093788583
 }

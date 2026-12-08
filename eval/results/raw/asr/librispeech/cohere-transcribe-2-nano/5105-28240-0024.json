@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.2,
+  "dataset" : "librispeech",
+  "id" : "5105-28240-0024",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 20.613488022109202,
+  "text" : "Doubts now arose, and some discussion followed, whether or not it was desirable for Ben Zuf to accompany his master.",
+  "track" : "asr",
+  "wallSeconds" : 0.397797791
+}

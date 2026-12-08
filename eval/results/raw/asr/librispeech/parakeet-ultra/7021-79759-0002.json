@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.25,
+  "dataset" : "librispeech",
+  "id" : "7021-79759-0002",
+  "model" : "parakeet-ultra",
+  "rtfx" : 64.0690236948606,
+  "text" : "They are chiefly formed from combinations of the impressions made in childhood,",
+  "track" : "asr",
+  "wallSeconds" : 0.081942875
+}

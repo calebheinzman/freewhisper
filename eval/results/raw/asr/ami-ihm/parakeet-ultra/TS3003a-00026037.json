@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.69,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00026037",
+  "model" : "parakeet-ultra",
+  "rtfx" : 25.67818323055096,
+  "text" : "That's about the new remote control.",
+  "track" : "asr",
+  "wallSeconds" : 0.065814625
+}

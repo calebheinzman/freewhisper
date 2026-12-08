@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.14,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00140149",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.80863098668347,
+  "text" : "Yeah, one other little thing thought it might be handy to put a battery status display on it.",
+  "track" : "asr",
+  "wallSeconds" : 0.326445875
+}

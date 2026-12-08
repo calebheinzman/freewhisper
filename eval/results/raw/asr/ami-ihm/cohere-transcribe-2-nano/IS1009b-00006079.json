@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.54,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00006079",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 22.669805840877558,
+  "text" : "I think the marketing manager probably should go first addressing the needs and desires.",
+  "track" : "asr",
+  "wallSeconds" : 0.288489458
+}

@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-240",
   "model" : "parakeet-v3",
-  "rtfx" : 37.22175471046023,
+  "rtfx" : 54.24317382454172,
   "text" : "Fashion and leather goods I mentioned up forty two percent with fifty one percent in Q four.",
   "track" : "asr",
-  "wallSeconds" : 0.130567125
+  "wallSeconds" : 0.089595375
 }

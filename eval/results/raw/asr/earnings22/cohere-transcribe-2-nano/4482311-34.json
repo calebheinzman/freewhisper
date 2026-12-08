@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.180125,
+  "dataset" : "earnings22",
+  "id" : "4482311-34",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 20.47137242438158,
+  "text" : "very strong demand in the US and Europe for champagne with the gradual reopening of restaurants, um, resumption of tourism.",
+  "track" : "asr",
+  "wallSeconds" : 0.3995885
+}

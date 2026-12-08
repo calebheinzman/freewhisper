@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.5000625,
+  "dataset" : "earnings22",
+  "id" : "4482311-46",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.03541222469718,
+  "text" : "So, um, sales that are strongly up, but, uh, as I say, limited by the supply constraints.",
+  "track" : "asr",
+  "wallSeconds" : 0.360405541
+}

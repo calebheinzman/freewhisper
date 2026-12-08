@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.6199375,
+  "dataset" : "earnings22",
+  "id" : "4482249-428",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.215979315891984,
+  "text" : "Three Q call, uh, we have had the lowering age of eligibility, boosters, increased purchase agreements, and so on and so forth.",
+  "track" : "asr",
+  "wallSeconds" : 0.435064833
+}

@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 5.225,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "908-157963-0027",
   "model" : "parakeet-110m",
+  "rtfx" : 146.4479340877228,
+  "text" : "and lay me down in thy cold bed, and leave my shining lot",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.035678209
 }

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.76,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00198668",
+  "model" : "parakeet-ultra",
+  "rtfx" : 70.47492847016845,
+  "text" : "But I think to see the earth",
+  "track" : "asr",
+  "wallSeconds" : 0.06754175
+}

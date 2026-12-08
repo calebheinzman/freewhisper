@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.25,
+  "dataset" : "librispeech",
+  "id" : "7021-79759-0002",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.667755336924092,
+  "text" : "They are chiefly formed from combinations of the impressions made in childhood.",
+  "track" : "asr",
+  "wallSeconds" : 0.2971515
+}

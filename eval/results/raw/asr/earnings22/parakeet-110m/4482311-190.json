@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 10.56,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-190",
   "model" : "parakeet-110m",
+  "rtfx" : 189.94200599299407,
+  "text" : "But in Q three and four, the situation had normalized and yet compared with that, we are twenty four percent up, which is quite significant.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.055595917
 }

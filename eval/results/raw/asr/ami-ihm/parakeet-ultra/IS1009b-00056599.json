@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.81,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00056599",
+  "model" : "parakeet-ultra",
+  "rtfx" : 87.8169370323555,
+  "text" : "Who would be next? Uh I guess that would be you. Yeah. Mm-hmm. You want me to get your slideshow up?",
+  "track" : "asr",
+  "wallSeconds" : 0.100322333
+}

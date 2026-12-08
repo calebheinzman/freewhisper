@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.11,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00024322",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 5.412757266158501,
+  "text" : "We're running out of blue,",
+  "track" : "asr",
+  "wallSeconds" : 0.205071084
+}

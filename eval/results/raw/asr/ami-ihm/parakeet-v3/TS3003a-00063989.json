@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00063989",
   "model" : "parakeet-v3",
-  "rtfx" : 11.8916448638061,
+  "rtfx" : 18.03154374081948,
   "text" : "Maybe you have to hold it a bit.",
   "track" : "asr",
-  "wallSeconds" : 0.099229334
+  "wallSeconds" : 0.065440875
 }

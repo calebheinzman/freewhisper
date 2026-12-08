@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-73",
   "model" : "parakeet-v3",
-  "rtfx" : 29.384666201629425,
+  "rtfx" : 45.608303144890094,
   "text" : "I believe it will be an unforgettable event.",
   "track" : "asr",
-  "wallSeconds" : 0.107541208
+  "wallSeconds" : 0.069287
 }

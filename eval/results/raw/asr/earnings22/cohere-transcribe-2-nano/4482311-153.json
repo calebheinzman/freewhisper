@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.5,
+  "dataset" : "earnings22",
+  "id" : "4482311-153",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 24.182324586075733,
+  "text" : "Once all that is resolved, um, inflation will, um, calm down and, um, things will, uh, resume normally.",
+  "track" : "asr",
+  "wallSeconds" : 0.392848916
+}

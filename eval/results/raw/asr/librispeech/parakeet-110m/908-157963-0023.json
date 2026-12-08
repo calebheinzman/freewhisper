@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 9.625,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "908-157963-0023",
   "model" : "parakeet-110m",
+  "rtfx" : 206.4413253966349,
+  "text" : "The helpless worm arose and sat upon the lily's leaf, and the bright cloud sailed on to find his partner in the vale.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.046623417
 }

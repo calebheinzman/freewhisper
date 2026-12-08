@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.43,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00028008",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.00036545714355,
+  "text" : "See if I remember how to draw a kitty cat or a rabbit or something.",
+  "track" : "asr",
+  "wallSeconds" : 0.301660542
+}

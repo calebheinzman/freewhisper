@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-100",
   "model" : "parakeet-v3",
-  "rtfx" : 60.07895771334876,
+  "rtfx" : 91.23770315404754,
   "text" : "Other smaller brands such as Givenchy, Benefit, Fresh, Maison, Kurdjan, Aquadipartment.",
   "track" : "asr",
-  "wallSeconds" : 0.156127875
+  "wallSeconds" : 0.102808375
 }

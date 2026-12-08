@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.88,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00198506",
+  "model" : "parakeet-ultra",
+  "rtfx" : 45.80853390554646,
+  "text" : "Well, we may have to come back to one or two of these points at our next meeting, but um",
+  "track" : "asr",
+  "wallSeconds" : 0.084700375
+}

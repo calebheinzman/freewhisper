@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.61,
+  "dataset" : "librispeech",
+  "id" : "4970-29095-0032",
+  "model" : "parakeet-ultra",
+  "rtfx" : 76.59623837611525,
+  "text" : "But Philip is honest, and he has talent enough, if he will stop scribbling, to make his way.",
+  "track" : "asr",
+  "wallSeconds" : 0.086296666
+}

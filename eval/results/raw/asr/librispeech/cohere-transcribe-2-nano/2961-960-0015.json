@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.83,
+  "dataset" : "librispeech",
+  "id" : "2961-960-0015",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.28993537800386,
+  "text" : "The style and plan of the Timaeus differ greatly from that of any other of the Platonic dialogues.",
+  "track" : "asr",
+  "wallSeconds" : 0.367779416
+}

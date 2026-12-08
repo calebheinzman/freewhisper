@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 7.44,
   "dataset" : "ami-ihm",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "ES2004a-00086430",
   "model" : "parakeet-110m",
+  "rtfx" : 155.51419797597018,
+  "text" : "I don't know. I don't know how I don't like the, you know, the new phones that are kind of got a Windows based Oh yeah running system.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.047841291
 }

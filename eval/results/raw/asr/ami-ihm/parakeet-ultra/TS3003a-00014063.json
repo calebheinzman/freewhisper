@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.14,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00014063",
+  "model" : "parakeet-ultra",
+  "rtfx" : 19.25545571245186,
+  "text" : "This is our agenda.",
+  "track" : "asr",
+  "wallSeconds" : 0.059204
+}

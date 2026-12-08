@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.02,
+  "dataset" : "earnings22",
+  "id" : "4482311-139",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 23.24292994956233,
+  "text" : "and is, uh, very good in terms of the, uh, current climate, where even during the year twenty one a number of stores were, were closed.",
+  "track" : "asr",
+  "wallSeconds" : 0.431098834
+}

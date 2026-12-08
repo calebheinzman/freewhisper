@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 8.5800625,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-54",
   "model" : "parakeet-110m",
+  "rtfx" : 199.4016622540655,
+  "text" : "because Louis Vuitton is a company that is involved in many aspects of cultural life.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.043029042
 }

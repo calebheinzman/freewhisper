@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-218",
   "model" : "parakeet-v3",
-  "rtfx" : 58.48308694538619,
+  "rtfx" : 81.98860985730178,
   "text" : "Now Europe uh is a more uh challenging story and we mentioned this before. Um it's a more difficult situation, but here we can draw the lessons.",
   "track" : "asr",
-  "wallSeconds" : 0.151496791
+  "wallSeconds" : 0.108063791
 }

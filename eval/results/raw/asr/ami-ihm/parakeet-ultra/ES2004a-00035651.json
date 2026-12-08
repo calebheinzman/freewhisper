@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.63,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00035651",
+  "model" : "parakeet-ultra",
+  "rtfx" : 56.6096075674195,
+  "text" : "Please please leave me a space at the bottom, I'm little. I can get to the top. We're standing on a chair.",
+  "track" : "asr",
+  "wallSeconds" : 0.099453083
+}

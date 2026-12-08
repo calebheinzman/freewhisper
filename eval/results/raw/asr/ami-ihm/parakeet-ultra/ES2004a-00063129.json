@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.78,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00063129",
+  "model" : "parakeet-ultra",
+  "rtfx" : 78.73090681863458,
+  "text" : "Y yes. Um, yeah, I presume so. Um",
+  "track" : "asr",
+  "wallSeconds" : 0.073414625
+}

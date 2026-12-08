@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-226",
   "model" : "parakeet-v3",
-  "rtfx" : 62.51885506587915,
+  "rtfx" : 82.67682472541999,
   "text" : "uh if uh you uh look at all the business lines uh we are doing better than twenty nineteen except for selective retailing and",
   "track" : "asr",
-  "wallSeconds" : 0.1375625
+  "wallSeconds" : 0.1040225
 }

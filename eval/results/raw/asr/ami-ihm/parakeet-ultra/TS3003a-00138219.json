@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.72,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00138219",
+  "model" : "parakeet-ultra",
+  "rtfx" : 38.32760591611961,
+  "text" : "Never know. No, uh I I would I mean uh",
+  "track" : "asr",
+  "wallSeconds" : 0.070967125
+}

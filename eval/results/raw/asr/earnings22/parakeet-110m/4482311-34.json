@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 8.180125,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-34",
   "model" : "parakeet-110m",
+  "rtfx" : 171.20052302007005,
+  "text" : "very strong demand in the US and Europe for champagne with the gradual reopening of restaurants , resumption of tourism.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.047780958
 }

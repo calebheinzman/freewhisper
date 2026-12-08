@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.76,
+  "dataset" : "librispeech",
+  "id" : "672-122797-0003",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.45870923628319,
+  "text" : "But this, was what the tree could not bear to hear.",
+  "track" : "asr",
+  "wallSeconds" : 0.244620542
+}

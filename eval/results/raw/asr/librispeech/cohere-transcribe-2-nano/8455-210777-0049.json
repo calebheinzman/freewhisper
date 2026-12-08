@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.11,
+  "dataset" : "librispeech",
+  "id" : "8455-210777-0049",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.632299887059107,
+  "text" : "Lieutenant Crosstrees is a very gallant officer.",
+  "track" : "asr",
+  "wallSeconds" : 0.262917167
+}

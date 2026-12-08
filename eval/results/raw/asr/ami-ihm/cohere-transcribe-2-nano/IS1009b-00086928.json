@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.35,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00086928",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.496728035498938,
+  "text" : "As a budget, we're looking at if you m build one mold, I don't think that's gonna make a big difference whether it's gonna be square or",
+  "track" : "asr",
+  "wallSeconds" : 0.465349792
+}

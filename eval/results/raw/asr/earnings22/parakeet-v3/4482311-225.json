@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-225",
   "model" : "parakeet-v3",
-  "rtfx" : 39.93161795902069,
+  "rtfx" : 57.549128357410154,
   "text" : "uh the fourteen percent which is uh or an organic growth uh compared with twenty nineteen.",
   "track" : "asr",
-  "wallSeconds" : 0.125215625
+  "wallSeconds" : 0.086883375
 }

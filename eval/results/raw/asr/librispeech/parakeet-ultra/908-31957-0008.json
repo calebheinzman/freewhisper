@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.005,
+  "dataset" : "librispeech",
+  "id" : "908-31957-0008",
+  "model" : "parakeet-ultra",
+  "rtfx" : 95.2865836623538,
+  "text" : "Nay, I rather thrilled, distrusting every light that seemed to gild the onward path, and feared to overlean a finger even.",
+  "track" : "asr",
+  "wallSeconds" : 0.104999042
+}

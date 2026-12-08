@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.9,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00005495",
+  "model" : "parakeet-ultra",
+  "rtfx" : 62.65362017236734,
+  "text" : "Okay. Everybody ready? I think so. Uh I think the first thing we do is introduce ourselves.",
+  "track" : "asr",
+  "wallSeconds" : 0.094168541
+}

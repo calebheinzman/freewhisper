@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 9.87,
   "dataset" : "ami-ihm",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "IS1009b-00126978",
   "model" : "parakeet-110m",
+  "rtfx" : 192.37187998684385,
+  "text" : "Now there should be some timer to set for viewing a particular particular program or switching on and off a particular program according to the user",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.051306875
 }

@@ -9,7 +9,8 @@ import Foundation
 public enum EngineKind: String, Codable, CaseIterable, Sendable, Identifiable {
     /// Whisper via CoreML, plus pyannote diarization (argmax-oss-swift).
     case whisperKit
-    /// Parakeet TDT plus pyannote diarization (FluidAudio).
+    /// Parakeet TDT and Cohere Transcribe, plus pyannote diarization
+    /// (FluidAudio).
     case fluidAudio
     /// Any OpenAI-compatible `/v1/audio/transcriptions` endpoint, using the
     /// user's own key. Speaker labels still come from the local diarizer.
@@ -33,13 +34,14 @@ public enum SpeechVariant: Sendable, Hashable {
     /// name like `"tiny"` is ambiguous; the folder name never is.
     case whisper(String)
     case parakeet(ParakeetVersion)
+    case cohere(CohereVersion)
     /// No weights at all — an OpenAI-compatible endpoint.
     case cloud
 
     public var engine: EngineKind {
         switch self {
         case .whisper: .whisperKit
-        case .parakeet: .fluidAudio
+        case .parakeet, .cohere: .fluidAudio
         case .cloud: .cloud
         }
     }
@@ -52,6 +54,17 @@ public enum ParakeetVersion: String, Sendable, Hashable {
     case v3
     case v2
     case tdtCtc110m
+    /// moondream's post-training of v3: same architecture, languages, speed
+    /// and decode path, different weights.
+    case ultra
+}
+
+/// Mirrors FluidAudio's `CohereAsrConfig.Model`, for the same reason as
+/// ``ParakeetVersion``. Only the checkpoint the app offers: 03-2026 needs
+/// 7 GB of memory and the full 2.0 a 3.7 GB download, neither of which is a
+/// reasonable thing to put in a menu bar app's model list.
+public enum CohereVersion: String, Sendable, Hashable {
+    case transcribe2Nano
 }
 
 /// Progress while a model downloads or audio is processed, for the UI.

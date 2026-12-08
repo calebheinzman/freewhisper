@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.96,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004b-00016866",
+  "model" : "parakeet-ultra",
+  "rtfx" : 30.596793580917588,
+  "text" : "Shall we hear from marketing first?",
+  "track" : "asr",
+  "wallSeconds" : 0.064059
+}

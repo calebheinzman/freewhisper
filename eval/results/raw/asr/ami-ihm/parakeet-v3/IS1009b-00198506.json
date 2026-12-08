@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00198506",
   "model" : "parakeet-v3",
-  "rtfx" : 32.308193520250384,
+  "rtfx" : 45.98704701336412,
   "text" : "Well we may have to come back to one or two of these points at our next meeting, but um",
   "track" : "asr",
-  "wallSeconds" : 0.120093375
+  "wallSeconds" : 0.084371584
 }

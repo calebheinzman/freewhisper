@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00137040",
   "model" : "parakeet-v3",
-  "rtfx" : 28.762455636151476,
+  "rtfx" : 46.517960069305005,
   "text" : "Maybe we can make it uh uh",
   "track" : "asr",
-  "wallSeconds" : 0.100478208
+  "wallSeconds" : 0.062126542
 }

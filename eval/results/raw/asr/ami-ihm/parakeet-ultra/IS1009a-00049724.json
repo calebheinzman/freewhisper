@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.03,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00049724",
+  "model" : "parakeet-ultra",
+  "rtfx" : 74.64744627005187,
+  "text" : "At um 1250 euros per",
+  "track" : "asr",
+  "wallSeconds" : 0.067383417
+}

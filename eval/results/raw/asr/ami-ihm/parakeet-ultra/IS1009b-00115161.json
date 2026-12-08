@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.12,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00115161",
+  "model" : "parakeet-ultra",
+  "rtfx" : 17.748068637739703,
+  "text" : "Well, you don't have to.",
+  "track" : "asr",
+  "wallSeconds" : 0.063105458
+}

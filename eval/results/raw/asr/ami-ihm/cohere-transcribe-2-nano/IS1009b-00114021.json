@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.26,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00114021",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 6.15227363570964,
+  "text" : "That's it from me now.",
+  "track" : "asr",
+  "wallSeconds" : 0.204802334
+}

@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-136",
   "model" : "parakeet-v3",
-  "rtfx" : 42.46199004837442,
+  "rtfx" : 70.38535781137516,
   "text" : "Um it it's expected to pick up strongly.",
   "track" : "asr",
-  "wallSeconds" : 0.120111834
+  "wallSeconds" : 0.072460916
 }

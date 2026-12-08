@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00070596",
   "model" : "parakeet-v3",
-  "rtfx" : 24.978285191273084,
+  "rtfx" : 39.26784294843518,
   "text" : "You didn't have six remote controls sitting in front of you.",
   "track" : "asr",
-  "wallSeconds" : 0.118102583
+  "wallSeconds" : 0.075125084
 }

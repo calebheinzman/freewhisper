@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.335,
+  "dataset" : "librispeech",
+  "id" : "5142-36586-0002",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 12.02709829379669,
+  "text" : "The variability of multiple parts.",
+  "track" : "asr",
+  "wallSeconds" : 0.194144917
+}

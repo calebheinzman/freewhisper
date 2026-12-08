@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.75,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00112017",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 7.208591405196468,
+  "text" : "Yeah, I'll get me one to the next.",
+  "track" : "asr",
+  "wallSeconds" : 0.242765875
+}

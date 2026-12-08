@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 5.25,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "7021-79759-0002",
   "model" : "parakeet-110m",
+  "rtfx" : 146.5250864065412,
+  "text" : "They are chiefly formed from combinations of the impressions made in childhood",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.035830042
 }

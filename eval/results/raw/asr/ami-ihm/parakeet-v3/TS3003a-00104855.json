@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00104855",
   "model" : "parakeet-v3",
-  "rtfx" : 37.31347349860674,
+  "rtfx" : 55.66972763455685,
   "text" : "Is it your kid or did you find him on the street?",
   "track" : "asr",
-  "wallSeconds" : 0.114703875
+  "wallSeconds" : 0.076882
 }

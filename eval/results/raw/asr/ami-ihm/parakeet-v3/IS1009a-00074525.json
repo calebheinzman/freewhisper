@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00074525",
   "model" : "parakeet-v3",
-  "rtfx" : 34.17235356525688,
+  "rtfx" : 52.763804716695,
   "text" : "We have to justify that price by having sufficient features to make it sell at that price. That's right.",
   "track" : "asr",
-  "wallSeconds" : 0.134904375
+  "wallSeconds" : 0.0873705
 }

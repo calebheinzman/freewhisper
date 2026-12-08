@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.33,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00058247",
+  "model" : "parakeet-ultra",
+  "rtfx" : 20.556546391395653,
+  "text" : "Number two. Number two.",
+  "track" : "asr",
+  "wallSeconds" : 0.064699584
+}

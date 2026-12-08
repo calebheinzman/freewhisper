@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.7200625,
+  "dataset" : "earnings22",
+  "id" : "4482311-211",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.04602012698719,
+  "text" : "So steady growth and significant in the United States.",
+  "track" : "asr",
+  "wallSeconds" : 0.231837083
+}

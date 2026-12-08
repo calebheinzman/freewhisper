@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-262",
   "model" : "parakeet-v3",
-  "rtfx" : 25.498145685276214,
+  "rtfx" : 41.80587228368936,
   "text" : "Looking at the income statement well.",
   "track" : "asr",
-  "wallSeconds" : 0.106676875
+  "wallSeconds" : 0.065064125
 }

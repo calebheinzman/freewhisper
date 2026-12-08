@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.23,
+  "dataset" : "librispeech",
+  "id" : "8224-274384-0007",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 20.549289433278307,
+  "text" : "Have mercy, Lord, on me. I pray, for men would me devour.",
+  "track" : "asr",
+  "wallSeconds" : 0.3031735
+}

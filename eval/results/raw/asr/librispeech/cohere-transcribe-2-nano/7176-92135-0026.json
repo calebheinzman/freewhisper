@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.95,
+  "dataset" : "librispeech",
+  "id" : "7176-92135-0026",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 12.51758960021683,
+  "text" : "Enter Hamlet with his favorite boarhound.",
+  "track" : "asr",
+  "wallSeconds" : 0.235668375
+}

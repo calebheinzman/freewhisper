@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "672-122797-0016",
   "model" : "parakeet-v3",
-  "rtfx" : 66.36492937493188,
+  "rtfx" : 100.09395688845198,
   "text" : "Yes then something better something still grander will surely follow. Or wherefore should they thus ornament me?",
   "track" : "asr",
-  "wallSeconds" : 0.138853459
+  "wallSeconds" : 0.0920635
 }

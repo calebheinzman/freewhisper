@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-57",
   "model" : "parakeet-v3",
-  "rtfx" : 19.256121439653406,
+  "rtfx" : 28.662945871305713,
   "text" : "It wasn't really a fashion show.",
   "track" : "asr",
-  "wallSeconds" : 0.105943583
+  "wallSeconds" : 0.071174209
 }

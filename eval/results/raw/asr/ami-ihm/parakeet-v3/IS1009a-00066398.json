@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00066398",
   "model" : "parakeet-v3",
-  "rtfx" : 10.855965489981264,
+  "rtfx" : 16.323831021631758,
   "text" : "What 's the right thing",
   "track" : "asr",
-  "wallSeconds" : 0.100405625
+  "wallSeconds" : 0.066773541
 }

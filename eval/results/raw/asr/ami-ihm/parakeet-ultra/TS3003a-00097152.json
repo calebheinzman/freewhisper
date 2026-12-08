@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00097152",
+  "model" : "parakeet-ultra",
+  "rtfx" : 32.679649387231244,
+  "text" : "Do you know what it is?",
+  "track" : "asr",
+  "wallSeconds" : 0.061200167
+}

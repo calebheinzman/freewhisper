@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.09,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00003130",
+  "model" : "parakeet-ultra",
+  "rtfx" : 32.25124093207753,
+  "text" : "Right, both of them, okay.",
+  "track" : "asr",
+  "wallSeconds" : 0.064803708
+}

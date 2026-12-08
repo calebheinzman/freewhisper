@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.5000625,
+  "dataset" : "earnings22",
+  "id" : "4482311-46",
+  "model" : "parakeet-ultra",
+  "rtfx" : 79.38526910333785,
+  "text" : "So sales that are strongly up, but, as I say, limited by the supply constraints.",
+  "track" : "asr",
+  "wallSeconds" : 0.081879958
+}

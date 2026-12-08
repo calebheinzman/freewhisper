@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.01,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00186614",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 12.651007919997877,
+  "text" : "You're an industrial person. Well, maybe there's, there's an idea.",
+  "track" : "asr",
+  "wallSeconds" : 0.316970792
+}

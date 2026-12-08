@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 2.515,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "5142-33396-0063",
   "model" : "parakeet-110m",
+  "rtfx" : 83.37028089817804,
+  "text" : "And would he not be a good gift for our baby?",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.030166625
 }

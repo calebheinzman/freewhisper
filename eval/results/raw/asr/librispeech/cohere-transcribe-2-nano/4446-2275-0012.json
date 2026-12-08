@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.025,
+  "dataset" : "librispeech",
+  "id" : "4446-2275-0012",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.12399533910142,
+  "text" : "She looked at his heavy shoulders and big, determined head, thrust forward like a catapult in leash.",
+  "track" : "asr",
+  "wallSeconds" : 0.351845459
+}

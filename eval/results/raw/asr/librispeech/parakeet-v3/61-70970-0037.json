@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "61-70970-0037",
   "model" : "parakeet-v3",
-  "rtfx" : 38.007840521745194,
+  "rtfx" : 58.951127927802105,
   "text" : "His tones rang pleasantly on Warranton's ears, and forthwith a good fellowship was heralded between them.",
   "track" : "asr",
-  "wallSeconds" : 0.157335958
+  "wallSeconds" : 0.101439959
 }

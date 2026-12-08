@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.97,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00050378",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 9.55944477972239,
+  "text" : "Well, who knows? If we get a really good designer, maybe we can do that.",
+  "track" : "asr",
+  "wallSeconds" : 0.3106875
+}

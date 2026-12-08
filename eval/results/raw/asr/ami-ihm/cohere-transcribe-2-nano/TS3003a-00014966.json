@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.35,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00014966",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 29.98114955262754,
+  "text" : "uh, maybe I can sit down, then I can take some notes or let's see,",
+  "track" : "asr",
+  "wallSeconds" : 0.311862625
+}

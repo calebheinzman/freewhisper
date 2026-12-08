@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 12.61,
+  "dataset" : "librispeech",
+  "id" : "4077-13751-0014",
+  "model" : "parakeet-ultra",
+  "rtfx" : 81.89718724532557,
+  "text" : "Making their way across the river, most of the refugees found shelter among the more hospitable people of Clay County, and afterward established themselves in Caldwell County, therein founding the city of far west.",
+  "track" : "asr",
+  "wallSeconds" : 0.153973542
+}

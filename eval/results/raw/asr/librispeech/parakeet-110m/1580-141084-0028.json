@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 2.655,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "1580-141084-0028",
   "model" : "parakeet-110m",
+  "rtfx" : 104.37739532362535,
+  "text" : "There was no man, sir",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.025436542
 }

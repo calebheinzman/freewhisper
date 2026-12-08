@@ -3,7 +3,7 @@
   "dataset" : "notsofar",
   "id" : "MTG_32000",
   "model" : "parakeet-110m",
-  "rtfx" : 87.81919015367856,
+  "rtfx" : 93.52920195815861,
   "segments" : [
     {
       "end" : 5.84,
@@ -24,10 +24,10 @@
       "text" : "park that we're going to be creating centre of the town."
     },
     {
-      "end" : 14.64,
+      "end" : 14.72,
       "speaker" : "speaker_S1",
-      "start" : 13.200000000000001,
-      "text" : "What are your suggestions?"
+      "start" : 13.280000000000001,
+      "text" : "What are your suggestions"
     },
     {
       "end" : 17.36,
@@ -72,10 +72,10 @@
       "text" : "I think"
     },
     {
-      "end" : 27.599999999999998,
+      "end" : 28.48,
       "speaker" : "speaker_S1",
       "start" : 26.080000000000002,
-      "text" : "the number one day in the park I should be"
+      "text" : "the number one day in the park I should be green."
     },
     {
       "end" : 29.919999999999998,
@@ -90,16 +90,16 @@
       "text" : "There should be trees, yes, but she was asking a question so maybe we went."
     },
     {
-      "end" : 37.68,
+      "end" : 37.6,
       "speaker" : "speaker_S1",
       "start" : 35.76,
-      "text" : "It's okay with a map of I was just"
+      "text" : "It's okay with a map of I was"
     },
     {
       "end" : 42.08,
       "speaker" : "speaker_S2",
-      "start" : 37.68,
-      "text" : "curious if we have a map of the exact shape of the of the territory."
+      "start" : 37.6,
+      "text" : "just curious if we have a map of the exact shape of the of the territory."
     },
     {
       "end" : 44.16,
@@ -120,16 +120,16 @@
       "text" : "Just so that we have an idea that if we want to know where it's going to be and if we want to"
     },
     {
-      "end" : 51.6,
+      "end" : 51.36,
       "speaker" : "speaker_S1",
       "start" : 50,
-      "text" : "but if we want to we know the area"
+      "text" : "but if we want to we know the"
     },
     {
       "end" : 53.68,
       "speaker" : "speaker_S2",
-      "start" : 52,
-      "text" : "this is more of the children's areas."
+      "start" : 51.36,
+      "text" : "area this is more of the children's areas."
     },
     {
       "end" : 54.72,
@@ -150,22 +150,28 @@
       "text" : "design."
     },
     {
-      "end" : 62.16,
+      "end" : 60.96,
       "speaker" : "speaker_S1",
       "start" : 58.24,
-      "text" : "We just have an area nothing is decided and waiting for okay."
+      "text" : "We just have an area nothing is decided and waiting for"
     },
     {
-      "end" : 65.84,
+      "end" : 62.16,
+      "speaker" : "speaker_S3",
+      "start" : 61.2,
+      "text" : "okay."
+    },
+    {
+      "end" : 65.2,
       "speaker" : "speaker_S3",
       "start" : 62.24,
-      "text" : "Probably list the things that are important to have"
+      "text" : "Probably list the things that are important"
     },
     {
       "end" : 67.28,
       "speaker" : "speaker_S3",
-      "start" : 66.48,
-      "text" : "within the park"
+      "start" : 65.92,
+      "text" : "to have within the park"
     },
     {
       "end" : 68.47999999999999,
@@ -186,7 +192,7 @@
       "text" : "together"
     },
     {
-      "end" : 78.56,
+      "end" : 78.72,
       "speaker" : "speaker_S1",
       "start" : 73.44,
       "text" : "If you think that we can move forward and just somebody has one idea, go ahead, Sarah."
@@ -198,16 +204,10 @@
       "text" : "Yeah, I was kind of thinking like I said before, just greenery trees."
     },
     {
-      "end" : 82.72,
-      "speaker" : "speaker_S1",
-      "start" : 82.48,
-      "text" : "I mean"
-    },
-    {
       "end" : 87.92,
       "speaker" : "speaker_S1",
-      "start" : 83.36,
-      "text" : "there's enough bus space if it's in within a city so it's the greener area a city."
+      "start" : 82.48,
+      "text" : "I mean casually there's enough bus space if it's in within a city so it's the greener area a city."
     },
     {
       "end" : 91.92,
@@ -218,7 +218,7 @@
     {
       "end" : 94.48,
       "speaker" : "speaker_S1",
-      "start" : 91.76,
+      "start" : 91.92,
       "text" : "they need their part place in the park."
     },
     {
@@ -252,22 +252,10 @@
       "text" : "older people, yes, yes, of course."
     },
     {
-      "end" : 101.68,
-      "speaker" : "speaker_S1",
-      "start" : 101.44,
-      "text" : "They need"
-    },
-    {
-      "end" : 103.76,
-      "speaker" : "speaker_S1",
-      "start" : 102.8,
-      "text" : "not only children and"
-    },
-    {
       "end" : 105.12,
       "speaker" : "speaker_S1",
-      "start" : 104.4,
-      "text" : "greenery."
+      "start" : 101.44,
+      "text" : "They need we need not only children and greenery."
     },
     {
       "end" : 105.44,
@@ -302,7 +290,7 @@
     {
       "end" : 118.24,
       "speaker" : "speaker_S3",
-      "start" : 116.08,
+      "start" : 116.32000000000001,
       "text" : "different areas where they can run around."
     },
     {
@@ -360,7 +348,7 @@
       "text" : "I know you're young, but physical safety."
     },
     {
-      "end" : 142.56,
+      "end" : 142.96,
       "speaker" : "speaker_S1",
       "start" : 141.12,
       "text" : "I think we're going to say some good things"
@@ -370,12 +358,6 @@
       "speaker" : "speaker_S1",
       "start" : 143.76,
       "text" : "but I think it's also important to see what features we can bring into the park, not just how we can be accessible."
-    },
-    {
-      "end" : 150.24,
-      "speaker" : "speaker_S1",
-      "start" : 150.16,
-      "text" : "on"
     },
     {
       "end" : 151.68,
@@ -390,16 +372,22 @@
       "text" : "So your"
     },
     {
-      "end" : 156.08,
+      "end" : 154.32000000000002,
       "speaker" : "speaker_S3",
       "start" : 152.48,
-      "text" : "thoughts on thinking about different playground areas"
+      "text" : "thoughts on thinking about different"
+    },
+    {
+      "end" : 155.44000000000003,
+      "speaker" : "speaker_S3",
+      "start" : 154.96,
+      "text" : "playground"
     },
     {
       "end" : 156.96,
       "speaker" : "speaker_S3",
-      "start" : 156.72,
-      "text" : "with"
+      "start" : 156.16,
+      "text" : "areas with"
     },
     {
       "end" : 161.2,
@@ -414,22 +402,16 @@
       "text" : "They've got a lot of new"
     },
     {
-      "end" : 165.44000000000003,
-      "speaker" : "speaker_S3",
-      "start" : 165.12,
-      "text" : "Yes."
-    },
-    {
       "end" : 167.76,
       "speaker" : "speaker_S3",
-      "start" : 166.8,
-      "text" : "Newly designed"
+      "start" : 167.04,
+      "text" : "ly designed"
     },
     {
       "end" : 170.08,
       "speaker" : "speaker_S3",
-      "start" : 168.64000000000001,
-      "text" : "plastic jug."
+      "start" : 168.4,
+      "text" : "a plastic jug."
     },
     {
       "end" : 170.64000000000001,
@@ -480,18 +462,6 @@
       "text" : "safety features and not Yeah"
     },
     {
-      "end" : 187.04,
-      "speaker" : "speaker_S1",
-      "start" : 186.88,
-      "text" : "But"
-    },
-    {
-      "end" : 187.76000000000002,
-      "speaker" : "speaker_S3",
-      "start" : 187.52,
-      "text" : "there."
-    },
-    {
       "end" : 192.96,
       "speaker" : "speaker_S3",
       "start" : 187.92000000000002,
@@ -504,10 +474,16 @@
       "text" : "I'm underneath."
     },
     {
-      "end" : 196.24,
+      "end" : 195.68,
       "speaker" : "speaker_S3",
       "start" : 194.64000000000001,
-      "text" : "It's not like anybody can drown."
+      "text" : "It's not like anybody can"
+    },
+    {
+      "end" : 196.24,
+      "speaker" : "speaker_S2",
+      "start" : 195.68,
+      "text" : "drown."
     },
     {
       "end" : 197.20000000000002,
@@ -540,16 +516,10 @@
       "text" : "Any kind of little pool or stream or something like that demands maintenance."
     },
     {
-      "end" : 207.52,
-      "speaker" : "speaker_S2",
-      "start" : 204.4,
-      "text" : "Absolutely yeah, but those Schwitzers, you know, don't don't"
-    },
-    {
       "end" : 208.72000000000003,
       "speaker" : "speaker_S2",
-      "start" : 208.24,
-      "text" : "those less"
+      "start" : 204.4,
+      "text" : "Absolutely yeah, but those Schwitzers, you know, don't don't those less"
     },
     {
       "end" : 211.76000000000002,
@@ -584,7 +554,7 @@
     {
       "end" : 221.92000000000002,
       "speaker" : "speaker_S1",
-      "start" : 219.92000000000002,
+      "start" : 220.16,
       "text" : "to the people that really do"
     },
     {
@@ -636,7 +606,7 @@
       "text" : "Of course there is to be a dog."
     },
     {
-      "end" : 245.44000000000003,
+      "end" : 245.60000000000002,
       "speaker" : "speaker_S2",
       "start" : 244.72,
       "text" : "A gated area"
@@ -644,7 +614,7 @@
     {
       "end" : 247.68,
       "speaker" : "speaker_S1",
-      "start" : 246.24,
+      "start" : 246.32,
       "text" : "Yes absolutely."
     },
     {
@@ -660,21 +630,15 @@
       "text" : "do you think that"
     },
     {
-      "end" : 255.44,
+      "end" : 258.24,
       "speaker" : "speaker_S1",
       "start" : 249.92000000000002,
-      "text" : "yes, if this could work out, can we take some example of existing parks already that we can kind of"
-    },
-    {
-      "end" : 256.96,
-      "speaker" : "speaker_S1",
-      "start" : 256.4,
-      "text" : "copy and"
+      "text" : "yes, if this could work out, can we take some example of existing parks already that we can kind of oh yeah copy and Definitely depends."
     },
     {
       "end" : 263.04,
       "speaker" : "speaker_S1",
-      "start" : 258.32,
+      "start" : 258.56,
       "text" : "it depends where the park can be, but if it's like in a city, for example, in Tel Aviv, you can have it be kind of"
     },
     {
@@ -688,6 +652,12 @@
       "speaker" : "speaker_S1",
       "start" : 268,
       "text" : "you know central"
+    },
+    {
+      "end" : 271.92,
+      "speaker" : "speaker_S1",
+      "start" : 271.04,
+      "text" : "Yeah."
     },
     {
       "end" : 277.2,
@@ -708,15 +678,15 @@
       "text" : "All right, then do you think we can conclude this"
     },
     {
-      "end" : 284.08,
+      "end" : 284.24,
       "speaker" : "speaker_S1",
-      "start" : 283.6,
+      "start" : 283.76,
       "text" : "meeting?"
     },
     {
       "end" : 285.76,
       "speaker" : "speaker_S1",
-      "start" : 284.24,
+      "start" : 284.40000000000003,
       "text" : "Holidays can mean a part."
     },
     {
@@ -744,10 +714,10 @@
       "text" : "Well, of course."
     },
     {
-      "end" : 304.4,
+      "end" : 304.71999999999997,
       "speaker" : "speaker_S2",
       "start" : 303.12,
-      "text" : "Off to the side a little bit, but"
+      "text" : "Off to the side a little bit, but least"
     },
     {
       "end" : 306.4,
@@ -756,16 +726,10 @@
       "text" : "usually those things are licensed"
     },
     {
-      "end" : 307.68,
-      "speaker" : "speaker_S2",
-      "start" : 307.28000000000003,
-      "text" : "that people could"
-    },
-    {
       "end" : 310.8,
       "speaker" : "speaker_S2",
-      "start" : 308.88,
-      "text" : "be apply for license by the right"
+      "start" : 307.28000000000003,
+      "text" : "that people could and be apply for license by the right"
     },
     {
       "end" : 311.84,
@@ -774,10 +738,16 @@
       "text" : "So"
     },
     {
-      "end" : 314.96,
+      "end" : 314.56,
       "speaker" : "speaker_S3",
       "start" : 311.92,
-      "text" : "you don't really need a space for them, especially if they're portable."
+      "text" : "you don't really need a space for them, especially if they're"
+    },
+    {
+      "end" : 314.96,
+      "speaker" : "speaker_S2",
+      "start" : 314.56,
+      "text" : "portable."
     },
     {
       "end" : 321.03999999999996,
@@ -786,15 +756,15 @@
       "text" : "Well, at least if you're planning you have to sort of plan, okay, well maybe a truck like that could park there, okay?"
     },
     {
-      "end" : 322.56,
+      "end" : 323.36,
       "speaker" : "speaker_S2",
       "start" : 321.04,
       "text" : "And it wouldn't get in the way of other things."
     },
     {
-      "end" : 323.52,
+      "end" : 323.68,
       "speaker" : "speaker_S2",
-      "start" : 322.96,
+      "start" : 323.6,
       "text" : "Okay, yeah."
     },
     {
@@ -810,22 +780,34 @@
       "text" : "It would be more than"
     },
     {
-      "end" : 328,
+      "end" : 327.84,
       "speaker" : "speaker_S2",
       "start" : 327.52,
-      "text" : "an area with"
+      "text" : "an area"
     },
     {
       "end" : 329.36,
       "speaker" : "speaker_S1",
-      "start" : 328,
-      "text" : "benches around benches"
+      "start" : 327.92,
+      "text" : "with benches around benches"
+    },
+    {
+      "end" : 332.56,
+      "speaker" : "speaker_S1",
+      "start" : 330.24,
+      "text" : "Tables make it accessible so older people can"
+    },
+    {
+      "end" : 333.59999999999997,
+      "speaker" : "speaker_S2",
+      "start" : 332.72,
+      "text" : "sit a few"
     },
     {
       "end" : 334.32,
       "speaker" : "speaker_S1",
-      "start" : 330.24,
-      "text" : "Tables make it accessible so older people can sit a few pigment tables."
+      "start" : 333.68,
+      "text" : "pigment tables."
     },
     {
       "end" : 335.2,
@@ -846,9 +828,9 @@
       "text" : "Yeah."
     },
     {
-      "end" : 336.24,
+      "end" : 336.32,
       "speaker" : "speaker_S1",
-      "start" : 336.08,
+      "start" : 336.16,
       "text" : "Pick"
     },
     {
@@ -864,10 +846,16 @@
       "text" : "You can think about"
     },
     {
+      "end" : 338.96,
+      "speaker" : "speaker_S1",
+      "start" : 338.88,
+      "text" : "the"
+    },
+    {
       "end" : 339.44,
       "speaker" : "speaker_S3",
-      "start" : 338.88,
-      "text" : "the pigeons."
+      "start" : 339.04,
+      "text" : "pigeons."
     },
     {
       "end" : 341.68,
@@ -914,8 +902,8 @@
     {
       "end" : 357.52,
       "speaker" : "speaker_S2",
-      "start" : 356.8,
-      "text" : "You do have coverage."
+      "start" : 356.32,
+      "text" : "do have You do have coverage."
     },
     {
       "end" : 358.4,
@@ -969,12 +957,22 @@
     {
       "end" : 46.162986755371094,
       "speaker" : "speaker_S2",
-      "start" : 37.64006805419922
+      "start" : 36.29881286621094
+    },
+    {
+      "end" : 43.29371643066406,
+      "speaker" : "speaker_S1",
+      "start" : 42.2241096496582
     },
     {
       "end" : 50,
       "speaker" : "speaker_S2",
       "start" : 46.38370132446289
+    },
+    {
+      "end" : 49.52461624145508,
+      "speaker" : "speaker_S1",
+      "start" : 47.385398864746094
     },
     {
       "end" : 51.56196975708008,
@@ -984,17 +982,17 @@
     {
       "end" : 57.860782623291016,
       "speaker" : "speaker_S2",
-      "start" : 51.56196975708008
+      "start" : 50.52631759643555
     },
     {
       "end" : 61.98641586303711,
       "speaker" : "speaker_S1",
-      "start" : 57.860782623291016
+      "start" : 56.70628356933594
     },
     {
       "end" : 63.633277893066406,
       "speaker" : "speaker_S3",
-      "start" : 61.98641586303711
+      "start" : 61.05263137817383
     },
     {
       "end" : 67.41935729980469,
@@ -1012,6 +1010,11 @@
       "start" : 69.32088470458984
     },
     {
+      "end" : 73.36163330078125,
+      "speaker" : "speaker_S3",
+      "start" : 69.33786010742188
+    },
+    {
       "end" : 97.67402648925781,
       "speaker" : "speaker_S1",
       "start" : 94.43123626708984
@@ -1019,7 +1022,7 @@
     {
       "end" : 100,
       "speaker" : "speaker_S2",
-      "start" : 97.67402648925781
+      "start" : 97.11375427246094
     },
     {
       "end" : 108.25127410888672,
@@ -1069,7 +1072,7 @@
     {
       "end" : 161.52801513671875,
       "speaker" : "speaker_S3",
-      "start" : 152.3259735107422
+      "start" : 151.6977996826172
     },
     {
       "end" : 164.75381469726562,
@@ -1097,6 +1100,11 @@
       "start" : 171.2903289794922
     },
     {
+      "end" : 173.56536865234375,
+      "speaker" : "speaker_S1",
+      "start" : 172.25807189941406
+    },
+    {
       "end" : 178.13243103027344,
       "speaker" : "speaker_S1",
       "start" : 174.0067901611328
@@ -1112,14 +1120,39 @@
       "start" : 181.52801513671875
     },
     {
+      "end" : 185.9932098388672,
+      "speaker" : "speaker_S2",
+      "start" : 184.83871459960938
+    },
+    {
       "end" : 196.01019287109375,
       "speaker" : "speaker_S3",
-      "start" : 187.52122497558594
+      "start" : 187.147705078125
+    },
+    {
+      "end" : 195.61968994140625,
+      "speaker" : "speaker_S2",
+      "start" : 193.32766723632812
     },
     {
       "end" : 208.82852172851562,
       "speaker" : "speaker_S2",
-      "start" : 196.01019287109375
+      "start" : 195.87435913085938
+    },
+    {
+      "end" : 200,
+      "speaker" : "speaker_S3",
+      "start" : 198.67572021484375
+    },
+    {
+      "end" : 201.25636291503906,
+      "speaker" : "speaker_S1",
+      "start" : 200
+    },
+    {
+      "end" : 209.3039093017578,
+      "speaker" : "speaker_S1",
+      "start" : 207.92869567871094
     },
     {
       "end" : 222.27503967285156,
@@ -1134,7 +1167,12 @@
     {
       "end" : 239.84719848632812,
       "speaker" : "speaker_S3",
-      "start" : 223.61630249023438
+      "start" : 223.4635009765625
+    },
+    {
+      "end" : 237.38540649414062,
+      "speaker" : "speaker_S1",
+      "start" : 235.297119140625
     },
     {
       "end" : 244.34634399414062,
@@ -1144,12 +1182,22 @@
     {
       "end" : 245.95925903320312,
       "speaker" : "speaker_S2",
-      "start" : 244.34634399414062
+      "start" : 243.82003784179688
     },
     {
       "end" : 257.65704345703125,
       "speaker" : "speaker_S1",
       "start" : 245.95925903320312
+    },
+    {
+      "end" : 247.58912658691406,
+      "speaker" : "speaker_S2",
+      "start" : 245.9932098388672
+    },
+    {
+      "end" : 257.5042419433594,
+      "speaker" : "speaker_S2",
+      "start" : 256.1969299316406
     },
     {
       "end" : 263.0899963378906,
@@ -1165,6 +1213,11 @@
       "end" : 271.93548583984375,
       "speaker" : "speaker_S1",
       "start" : 267.04583740234375
+    },
+    {
+      "end" : 270,
+      "speaker" : "speaker_S2",
+      "start" : 268.67572021484375
     },
     {
       "end" : 277.1646728515625,
@@ -1189,7 +1242,7 @@
     {
       "end" : 304.97454833984375,
       "speaker" : "speaker_S2",
-      "start" : 294.15960693359375
+      "start" : 292.35992431640625
     },
     {
       "end" : 306.5704650878906,
@@ -1204,17 +1257,22 @@
     {
       "end" : 314.8896484375,
       "speaker" : "speaker_S3",
-      "start" : 311.8505859375
+      "start" : 306.5874328613281
     },
     {
       "end" : 327.9796142578125,
       "speaker" : "speaker_S2",
-      "start" : 314.8896484375
+      "start" : 313.667236328125
     },
     {
       "end" : 332.95416259765625,
       "speaker" : "speaker_S1",
-      "start" : 327.9796142578125
+      "start" : 326.7232666015625
+    },
+    {
+      "end" : 333.4974670410156,
+      "speaker" : "speaker_S2",
+      "start" : 331.4940490722656
     },
     {
       "end" : 336.7062683105469,
@@ -1225,6 +1283,11 @@
       "end" : 338.3870849609375,
       "speaker" : "speaker_S3",
       "start" : 336.7062683105469
+    },
+    {
+      "end" : 338.5398864746094,
+      "speaker" : "speaker_S1",
+      "start" : 336.9609375
     },
     {
       "end" : 345.9931945800781,
@@ -1242,7 +1305,7 @@
       "start" : 353.14093017578125
     }
   ],
-  "text" : "Hello my friends. We're going to start the meeting now talking about this new park that we're going to be creating centre of the town. What are your suggestions? Linda? Okay. Where do we want to start? We have do we have an exact map of the of the location for everybody? Don't stop. Stop. I think the number one day in the park I should be there should be greenery. There should be trees, yes, but she was asking a question so maybe we went. It's okay with a map of I was just curious if we have a map of the exact shape of the of the territory. The shape is important. What do you say? Just so that we have an idea that if we want to know where it's going to be and if we want to but if we want to we know the area this is more of the children's areas. This is more for adults. This is more this maybe the dog park would no longer design. We just have an area nothing is decided and waiting for okay. Probably list the things that are important to have within the park and then that will be fit into the size together If you think that we can move forward and just somebody has one idea, go ahead, Sarah. Yeah, I was kind of thinking like I said before, just greenery trees. I mean there's enough bus space if it's in within a city so it's the greener area a city. What I was suggesting that we do not forget the elder babies. they need their part place in the park. You know, we forget about them. So what do you say? I forget about who the older people. Of the older people, yes, yes, of course. They need not only children and greenery. It's also what you suggest. What do you say wrong? Well, I think I think about the children first. You know, that there needs to be playgrounds, there needs to be different areas where they can run around. But this is automatic. This is what we do, no matter what, what I was trying to bring in here is something that typically we forget or we just don't don't forget that we need to think about accessibility Okay So there should be accessibility concerns. I know you're young, but physical safety. I think we're going to say some good things but I think it's also important to see what features we can bring into the park, not just how we can be accessible. on Yeah. So your thoughts on thinking about different playground areas with the kids and places for them to climb places for them to run They've got a lot of new Yes. Newly designed plastic jug. They don't. They do now. Places for that. I was thinking I have seen lately the water features. They are not a good idea because accident happens and it's better not to happen safety features and not Yeah But there. Also when you talk about water features, you have some of these parks where the water shoots from I'm underneath. It's not like anybody can drown. Absolutely like that. That's a good idea. That was a good idea. Kids, you know, in the summertime. Any kind of little pool or stream or something like that demands maintenance. Absolutely yeah, but those Schwitzers, you know, don't don't those less Those could be good ideas and we could try to, like you say, one set a list and submit it on this meeting to the to the people that really do put it together. Let's think about the environment that we're in because, you know, it's it's a hot area. You know, having during, you know, an area during the summer that can be used, let's say with shade Very important. And also with water Pets, we didn't talk about the pets. Of course there is to be a dog. A gated area Yes absolutely. So do you think that yes, if this could work out, can we take some example of existing parks already that we can kind of copy and it depends where the park can be, but if it's like in a city, for example, in Tel Aviv, you can have it be kind of inspired inspired by central park central park maybe you know central No, there are many good examples of, for example, good dog parks in Tel Aviv. yes, yes, yes. All right, then do you think we can conclude this meeting? Holidays can mean a part. Yes, of course we need but did we forget any topics, something that I need that you might think one very important thing in the park that I go do with my grandchildren sometimes is there's a coffee coffee truck. Oh yeah, yeah, okay. Well, of course. Off to the side a little bit, but usually those things are licensed that people could be apply for license by the right So you don't really need a space for them, especially if they're portable. Well, at least if you're planning you have to sort of plan, okay, well maybe a truck like that could park there, okay? And it wouldn't get in the way of other things. Okay, yeah. It wouldn't necessarily be right next to the children. It would be more than an area with benches around benches Tables make it accessible so older people can sit a few pigment tables. Picky tables. That could work. Yeah. Pick me. You can think about the pigeons. I think you can think about internet access too. You'll have, you know, an area that could be a WiFi We have wifi that's available to people coming in and again working at the park in Tell me if that's a city issue, yeah, yeah. You do have coverage. Yeah, that's right. So that's an advantage",
+  "text" : "Hello my friends. We're going to start the meeting now talking about this new park that we're going to be creating centre of the town. What are your suggestions Linda? Okay. Where do we want to start? We have do we have an exact map of the of the location for everybody? Don't stop. Stop. I think the number one day in the park I should be green. there should be greenery. There should be trees, yes, but she was asking a question so maybe we went. It's okay with a map of I was just curious if we have a map of the exact shape of the of the territory. The shape is important. What do you say? Just so that we have an idea that if we want to know where it's going to be and if we want to but if we want to we know the area this is more of the children's areas. This is more for adults. This is more this maybe the dog park would no longer design. We just have an area nothing is decided and waiting for okay. Probably list the things that are important to have within the park and then that will be fit into the size together If you think that we can move forward and just somebody has one idea, go ahead, Sarah. Yeah, I was kind of thinking like I said before, just greenery trees. I mean casually there's enough bus space if it's in within a city so it's the greener area a city. What I was suggesting that we do not forget the elder babies. they need their part place in the park. You know, we forget about them. So what do you say? I forget about who the older people. Of the older people, yes, yes, of course. They need we need not only children and greenery. It's also what you suggest. What do you say wrong? Well, I think I think about the children first. You know, that there needs to be playgrounds, there needs to be different areas where they can run around. But this is automatic. This is what we do, no matter what, what I was trying to bring in here is something that typically we forget or we just don't don't forget that we need to think about accessibility Okay So there should be accessibility concerns. I know you're young, but physical safety. I think we're going to say some good things but I think it's also important to see what features we can bring into the park, not just how we can be accessible. Yeah. So your thoughts on thinking about different playground areas with the kids and places for them to climb places for them to run They've got a lot of new ly designed a plastic jug. They don't. They do now. Places for that. I was thinking I have seen lately the water features. They are not a good idea because accident happens and it's better not to happen safety features and not Yeah Also when you talk about water features, you have some of these parks where the water shoots from I'm underneath. It's not like anybody can drown. Absolutely like that. That's a good idea. That was a good idea. Kids, you know, in the summertime. Any kind of little pool or stream or something like that demands maintenance. Absolutely yeah, but those Schwitzers, you know, don't don't those less Those could be good ideas and we could try to, like you say, one set a list and submit it on this meeting to the to the people that really do put it together. Let's think about the environment that we're in because, you know, it's it's a hot area. You know, having during, you know, an area during the summer that can be used, let's say with shade Very important. And also with water Pets, we didn't talk about the pets. Of course there is to be a dog. A gated area Yes absolutely. So do you think that yes, if this could work out, can we take some example of existing parks already that we can kind of oh yeah copy and Definitely depends. it depends where the park can be, but if it's like in a city, for example, in Tel Aviv, you can have it be kind of inspired inspired by central park central park maybe you know central Yeah. No, there are many good examples of, for example, good dog parks in Tel Aviv. yes, yes, yes. All right, then do you think we can conclude this meeting? Holidays can mean a part. Yes, of course we need but did we forget any topics, something that I need that you might think one very important thing in the park that I go do with my grandchildren sometimes is there's a coffee coffee truck. Oh yeah, yeah, okay. Well, of course. Off to the side a little bit, but least usually those things are licensed that people could and be apply for license by the right So you don't really need a space for them, especially if they're portable. Well, at least if you're planning you have to sort of plan, okay, well maybe a truck like that could park there, okay? And it wouldn't get in the way of other things. Okay, yeah. It wouldn't necessarily be right next to the children. It would be more than an area with benches around benches Tables make it accessible so older people can sit a few pigment tables. Picky tables. That could work. Yeah. Pick me. You can think about the pigeons. I think you can think about internet access too. You'll have, you know, an area that could be a WiFi We have wifi that's available to people coming in and again working at the park in Tell me if that's a city issue, yeah, yeah. do have You do have coverage. Yeah, that's right. So that's an advantage",
   "track" : "meeting",
-  "wallSeconds" : 4.137849875
+  "wallSeconds" : 3.88523175
 }

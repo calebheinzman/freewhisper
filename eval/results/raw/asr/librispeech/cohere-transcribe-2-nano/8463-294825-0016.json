@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.475,
+  "dataset" : "librispeech",
+  "id" : "8463-294825-0016",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 14.798178441124762,
+  "text" : "Milligram, roughly one twenty-eight thousandth of an ounce.",
+  "track" : "asr",
+  "wallSeconds" : 0.302402084
+}

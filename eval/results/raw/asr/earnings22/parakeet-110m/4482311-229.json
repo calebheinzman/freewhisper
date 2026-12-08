@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 8.060125,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-229",
   "model" : "parakeet-110m",
+  "rtfx" : 204.96880415552292,
+  "text" : "where Ciferal back in twenty twenty one went back over its level, its performance of twenty nineteen.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.039323667
 }

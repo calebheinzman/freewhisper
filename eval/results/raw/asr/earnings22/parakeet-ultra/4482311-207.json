@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.34,
+  "dataset" : "earnings22",
+  "id" : "4482311-207",
+  "model" : "parakeet-ultra",
+  "rtfx" : 72.7129549349343,
+  "text" : "In the US, you look at the last uh bar on the right, we were up",
+  "track" : "asr",
+  "wallSeconds" : 0.073439458
+}

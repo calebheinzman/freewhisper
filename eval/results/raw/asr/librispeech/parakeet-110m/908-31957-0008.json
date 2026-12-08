@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 10.005,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "908-31957-0008",
   "model" : "parakeet-110m",
+  "rtfx" : 204.56880555740145,
+  "text" : "Nay I rather thrilled, distrusting every light that seemed to guild the onward path, in fear to overlean a finger even",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.04890775
 }

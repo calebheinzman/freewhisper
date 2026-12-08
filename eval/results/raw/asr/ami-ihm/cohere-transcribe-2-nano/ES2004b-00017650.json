@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.73,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004b-00017650",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.391343397692324,
+  "text" : "Okay, yeah, I'll go first, can I grab the?",
+  "track" : "asr",
+  "wallSeconds" : 0.239655667
+}

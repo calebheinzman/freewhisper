@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 11.7000625,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-38",
   "model" : "parakeet-110m",
+  "rtfx" : 227.69541226748993,
+  "text" : "I'd also mention the first integration of Armand Brignac, fifty percent of which was acquired by the group in partnership with JZ.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.051384709
 }

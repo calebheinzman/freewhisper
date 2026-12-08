@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.62,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00040286",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.218916519296677,
+  "text" : "Um, so these are all things, of course.",
+  "track" : "asr",
+  "wallSeconds" : 0.223196167
+}

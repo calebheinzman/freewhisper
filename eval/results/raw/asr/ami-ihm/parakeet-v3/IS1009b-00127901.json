@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00127901",
   "model" : "parakeet-v3",
-  "rtfx" : 26.056237147358473,
+  "rtfx" : 39.86470427011153,
   "text" : "On the on on the remote. Yes.",
   "track" : "asr",
-  "wallSeconds" : 0.102470667
+  "wallSeconds" : 0.066976541
 }

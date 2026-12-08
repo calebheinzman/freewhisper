@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482249-248",
   "model" : "parakeet-v3",
-  "rtfx" : 34.0720475573677,
+  "rtfx" : 54.475723454238405,
   "text" : "Yeah. Um quite a number of um uh of questions.",
   "track" : "asr",
-  "wallSeconds" : 0.116805792
+  "wallSeconds" : 0.073056625
 }

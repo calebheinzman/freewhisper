@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.88,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00037960",
+  "model" : "parakeet-ultra",
+  "rtfx" : 57.16028701445133,
+  "text" : "Okay, now I'm gonna have to change what it was originally gonna be because that looks like a beak now, so",
+  "track" : "asr",
+  "wallSeconds" : 0.085373959
+}

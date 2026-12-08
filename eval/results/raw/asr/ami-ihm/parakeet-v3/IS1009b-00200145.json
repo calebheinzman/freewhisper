@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00200145",
   "model" : "parakeet-v3",
-  "rtfx" : 10.585112868954747,
+  "rtfx" : 17.11547008947431,
   "text" : "Do we agree? Do we",
   "track" : "asr",
-  "wallSeconds" : 0.09636175
+  "wallSeconds" : 0.059595208
 }

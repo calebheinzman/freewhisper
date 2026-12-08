@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.6200625,
+  "dataset" : "earnings22",
+  "id" : "4482249-159",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 14.882937359350093,
+  "text" : "Um, and, and that's how we are setting up, um, this projection.",
+  "track" : "asr",
+  "wallSeconds" : 0.310426792
+}

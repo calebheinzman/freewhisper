@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.45,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00071725",
+  "model" : "parakeet-ultra",
+  "rtfx" : 23.97818811715412,
+  "text" : "Technical function so",
+  "track" : "asr",
+  "wallSeconds" : 0.060471625
+}

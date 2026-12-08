@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.49,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004b-00009263",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 25.871188556046768,
+  "text" : "We decided upon a universal control, one handset for all T. B. video.",
+  "track" : "asr",
+  "wallSeconds" : 0.250858208
+}

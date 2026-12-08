@@ -32,10 +32,15 @@ party to consent. **Getting that consent is your responsibility, not the app's.*
 
 The app is built so recording is never a surprise:
 
-- **Detection never starts a recording. Ever.** When a call is detected, a panel
-  appears near the menu bar asking whether to record it. Nothing is captured
-  until you click **Record**. Ignore the panel and it goes away on its own,
-  having recorded nothing.
+- **By default, detection never starts a recording.** When a call is detected, a
+  panel appears near the menu bar asking whether to record it. Nothing is
+  captured until you click **Record**. Ignore the panel and it goes away on its
+  own, having recorded nothing.
+- **Unless you choose Settings → Detection → Record automatically.** Then
+  a detected call is recorded straight away with no panel, and stops when the
+  call ends. Anything under two minutes is deleted the moment it stops — a mic
+  check, not a meeting. Longer recordings are kept and transcribed. It is off
+  until you switch it on.
 - That panel is drawn by the app, not delivered as a notification, so a Focus
   mode or a denied permission cannot swallow the one prompt that matters.
 - The menu bar icon turns into a red record dot the entire time it's recording.
@@ -89,7 +94,7 @@ share one identity, so upgrades after that keep what you granted.
 
 Two things happen once, and then never again.
 
-**About 1.1 GB of speech models download.** Progress shows in the menu bar panel,
+**About 650 MB of speech models download.** Progress shows in the menu bar panel,
 and nothing can be transcribed until it finishes. See [Models](#models) for what
 they are and how to remove them later.
 
@@ -115,7 +120,7 @@ prompt. That's the **Check** button in the setup panel.
 
 ### Models
 
-**Setup downloads the models it needs — about 1.1 GB — the first time you launch
+**Setup downloads the models it needs — about 650 MB — the first time you launch
 the app.** Progress shows in the menu bar panel, and nothing can be transcribed
 until it finishes. They come from public repositories and need no account.
 
@@ -128,8 +133,8 @@ you select is also the row you download:
 
 | Role | Used for | Default |
 |---|---|---|
-| **Transcription Model** | Meeting recordings | Whisper large-v3 turbo |
-| **Voice to Text Model** | The ⌘⎋ dictation hotkey | Parakeet TDT 0.6b v3 |
+| **Transcription Model** | Meeting recordings | Parakeet Ultra |
+| **Voice to Text Model** | The ⌘⎋ dictation hotkey | Parakeet Ultra |
 | **Summary Model** | Summaries and action items | Qwen3 4B Instruct |
 
 The first two share one list, so a model fetched for meetings is already there
@@ -137,14 +142,16 @@ for dictation:
 
 | Model | Notes | Size | Downloaded |
 |---|---|---|---|
-| Whisper large-v3 turbo | 90+ languages, strongest on accents | 627 MB | at setup |
-| Parakeet TDT 0.6b v3 | ~8× faster, 25 European languages | 483 MB | at setup |
+| Parakeet Ultra | Most accurate here, ~8× Whisper's speed, 25 European languages | 632 MB | at setup |
+| Whisper large-v3 turbo | 90+ languages | 627 MB | on request |
+| Parakeet TDT 0.6b v3 | The previous default; Ultra is the same model retrained | 483 MB | on request |
 | Whisper large-v3 | The most accurate, and the slowest | 947 MB | on request |
+| Cohere Transcribe 2.0 Nano | Small and fast, 14 languages; speaker labels per phrase, not per word. macOS 15+ | 531 MB | on request |
 | Distil-Whisper large-v3 turbo | English only, ~2× Whisper turbo's speed | 607 MB | on request |
 | Parakeet TDT-CTC 110M | The smallest and fastest, English only | 227 MB | on request |
 | Cloud API | Your own key, nothing on disk | — | — |
-| Pyannote (SpeakerKit) | Speaker labels for meetings | 12 MB | at setup |
-| Pyannote (FluidAudio) | Speaker labels if meetings use Parakeet | 14 MB | on request |
+| Pyannote (FluidAudio) | Speaker labels for meetings | 22 MB | at setup |
+| Pyannote (SpeakerKit) | Speaker labels if meetings use Whisper or the cloud | 12 MB | on request |
 | Qwen3 4B Instruct | Summaries | 2.3 GB | on request |
 | Llama 3.2 3B Instruct | Summaries, smaller | 1.8 GB | on request |
 | Qwen3 1.7B | Summaries on an 8 GB Mac | 980 MB | on request |
@@ -178,9 +185,10 @@ Speed, measured on an M1 Max for a 15 s clip:
 | Whisper large-v3 turbo | ~7.7 s | 90+ |
 | Parakeet TDT 0.6b v3 | ~1.0 s | 25 European |
 
-Meetings default to Whisper for accuracy; dictation defaults to Parakeet,
-because there the text needs to land the moment you stop talking. The two roles
-are chosen independently.
+Both default to Parakeet Ultra, which measured best at each job — see
+[the scorecard](docs/MODEL_SCORECARD.md). Whisper is the pick if you speak
+something outside Parakeet's 25 European languages. The two roles are chosen
+independently.
 
 **Cloud API** is an option for either: any endpoint speaking OpenAI's
 `/v1/audio/transcriptions` shape, with your own key — OpenAI, Groq, Mistral,

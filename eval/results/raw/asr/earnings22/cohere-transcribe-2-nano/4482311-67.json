@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.9400625,
+  "dataset" : "earnings22",
+  "id" : "4482311-67",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 20.18786571378394,
+  "text" : "Mr. Dior was, uh, speaking. Uh, we managed to get him to speak during the fashion show.",
+  "track" : "asr",
+  "wallSeconds" : 0.343773958
+}

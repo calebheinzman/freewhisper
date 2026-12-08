@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "4992-41806-0008",
   "model" : "parakeet-v3",
-  "rtfx" : 63.589027664858385,
+  "rtfx" : 101.36811971605812,
   "text" : "Olive has another lovely gift for the yellow house, said Mother Carrie, rising. And to carry out the next part of the programme we shall have to go in procession upstairs to my bedroom.",
   "track" : "asr",
-  "wallSeconds" : 0.185881125
+  "wallSeconds" : 0.116604708
 }

@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 10.3,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-129",
   "model" : "parakeet-110m",
+  "rtfx" : 190.58750838400002,
+  "text" : "This year they launched the chronomaster sport that received the chronograph watch prize at the Grand Prix of Geneva.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.054043416
 }

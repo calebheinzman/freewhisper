@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.83,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00035999",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 14.783443986187269,
+  "text" : "I hope the kitty cat is hungry 'Cause. I don't like snakes.",
+  "track" : "asr",
+  "wallSeconds" : 0.326716833
+}

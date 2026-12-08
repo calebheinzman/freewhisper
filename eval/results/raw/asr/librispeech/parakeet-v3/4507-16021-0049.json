@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "4507-16021-0049",
   "model" : "parakeet-v3",
-  "rtfx" : 50.176718837888856,
+  "rtfx" : 67.19434274115149,
   "text" : "there is hardly one day out of a hundred which is wholly joyous and sunny.",
   "track" : "asr",
-  "wallSeconds" : 0.117783708
+  "wallSeconds" : 0.087953833
 }

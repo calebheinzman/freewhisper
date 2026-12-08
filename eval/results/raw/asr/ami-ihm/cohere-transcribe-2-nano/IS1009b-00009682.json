@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.04,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00009682",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 8.212298644249731,
+  "text" : "Four, I believe, yes, uh-huh.",
+  "track" : "asr",
+  "wallSeconds" : 0.248407917
+}

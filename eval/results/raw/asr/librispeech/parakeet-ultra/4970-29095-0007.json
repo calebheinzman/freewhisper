@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 14.81,
+  "dataset" : "librispeech",
+  "id" : "4970-29095-0007",
+  "model" : "parakeet-ultra",
+  "rtfx" : 115.24144705564757,
+  "text" : "I have not asked him, Ruth replied, with a look that might imply that she was one of those determined little bodies who first made up her own mind and then compelled others to make up theirs in accordance with hers.",
+  "track" : "asr",
+  "wallSeconds" : 0.128512791
+}

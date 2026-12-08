@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.505,
+  "dataset" : "librispeech",
+  "id" : "6829-68769-0038",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.768529487141883,
+  "text" : "And it ruins a man's disposition.",
+  "track" : "asr",
+  "wallSeconds" : 0.232622291
+}

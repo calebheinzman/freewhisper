@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.7000625,
+  "dataset" : "earnings22",
+  "id" : "4482249-84",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 20.329899505914675,
+  "text" : "It's a rather small company still, but fast growing and highly profitable.",
+  "track" : "asr",
+  "wallSeconds" : 0.280378292
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.8799375,
+  "dataset" : "earnings22",
+  "id" : "4482311-221",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 23.158186377381647,
+  "text" : "So we were not back to the, uh, pre crisis levels, but, uh, we're still below, but there is a steady improvement.",
+  "track" : "asr",
+  "wallSeconds" : 0.426628292
+}

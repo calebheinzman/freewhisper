@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.655,
+  "dataset" : "librispeech",
+  "id" : "2094-142345-0055",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.969863660791255,
+  "text" : "But you know more about that than I do, sir.",
+  "track" : "asr",
+  "wallSeconds" : 0.242026709
+}

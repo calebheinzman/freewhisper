@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.92,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00133775",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 9.075448514337733,
+  "text" : "So I think you can take minutes again,",
+  "track" : "asr",
+  "wallSeconds" : 0.211559792
+}

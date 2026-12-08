@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 9.1000625,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-159",
   "model" : "parakeet-110m",
+  "rtfx" : 199.57025363077753,
+  "text" : "So in the face of inflation, we have the ways and means to react. And I believe that demand will remain strong for our products.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.045598291
 }

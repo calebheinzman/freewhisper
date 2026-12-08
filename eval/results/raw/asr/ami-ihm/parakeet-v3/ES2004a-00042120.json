@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00042120",
   "model" : "parakeet-v3",
-  "rtfx" : 44.307656632224706,
+  "rtfx" : 64.0532862041625,
   "text" : "Yeah, and uh I'll have to think on the spot of uh things that it is. Um",
   "track" : "asr",
-  "wallSeconds" : 0.120746625
+  "wallSeconds" : 0.083524208
 }

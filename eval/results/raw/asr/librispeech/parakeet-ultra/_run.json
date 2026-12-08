@@ -1,0 +1,14 @@
+{
+  "dataset" : "librispeech",
+  "failureCount" : 0,
+  "host" : {
+    "chip" : "Apple M1 Max",
+    "memoryGB" : 32,
+    "os" : "macOS 26.6.2"
+  },
+  "itemCount" : 200,
+  "model" : "parakeet-ultra",
+  "modelLoadSeconds" : 29.895495,
+  "totalWallSeconds" : 21.751692959,
+  "track" : "asr"
+}

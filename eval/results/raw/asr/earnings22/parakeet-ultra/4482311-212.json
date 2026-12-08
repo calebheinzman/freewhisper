@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.1600625,
+  "dataset" : "earnings22",
+  "id" : "4482311-212",
+  "model" : "parakeet-ultra",
+  "rtfx" : 54.61176352007122,
+  "text" : "Japan had an overall growth of five percent over the year.",
+  "track" : "asr",
+  "wallSeconds" : 0.076175209
+}

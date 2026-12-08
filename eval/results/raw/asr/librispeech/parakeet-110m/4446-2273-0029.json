@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 3.3,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4446-2273-0029",
   "model" : "parakeet-110m",
+  "rtfx" : 102.20950625839647,
+  "text" : "It's really too warm in this room to sing. Don't you feel it?",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.032286625
 }

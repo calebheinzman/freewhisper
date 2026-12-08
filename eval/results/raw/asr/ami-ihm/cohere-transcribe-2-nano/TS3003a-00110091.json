@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.23,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00110091",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 23.816420041143317,
+  "text" : "uh, we're being haunted and a haunted whiteboard. So we've got the tool, uh, introduction,",
+  "track" : "asr",
+  "wallSeconds" : 0.38754775
+}

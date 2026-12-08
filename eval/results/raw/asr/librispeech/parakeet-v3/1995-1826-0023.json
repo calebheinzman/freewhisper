@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "1995-1826-0023",
   "model" : "parakeet-v3",
-  "rtfx" : 55.853511472184316,
+  "rtfx" : 84.98380265098933,
   "text" : "Goobles don't grow on the tops of vines, but on the ground, on the roots, like yams. Is that so?",
   "track" : "asr",
-  "wallSeconds" : 0.145738375
+  "wallSeconds" : 0.095782958
 }

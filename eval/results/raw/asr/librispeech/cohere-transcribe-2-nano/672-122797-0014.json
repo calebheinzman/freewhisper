@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.555,
+  "dataset" : "librispeech",
+  "id" : "672-122797-0014",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.711791343055472,
+  "text" : "Were I but already on the cart.",
+  "track" : "asr",
+  "wallSeconds" : 0.218156209
+}

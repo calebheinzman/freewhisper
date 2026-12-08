@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 6.515,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "2830-3980-0065",
   "model" : "parakeet-110m",
+  "rtfx" : 138.01723361773568,
+  "text" : "Paul answers The man who is named Jesus Christ, and the Son of God gave himself for our sins.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.04720425
 }

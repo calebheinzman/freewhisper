@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00120040",
   "model" : "parakeet-v3",
-  "rtfx" : 12.546514777798372,
+  "rtfx" : 21.285547502015223,
   "text" : "You are number two.",
   "track" : "asr",
-  "wallSeconds" : 0.096441125
+  "wallSeconds" : 0.056846083
 }

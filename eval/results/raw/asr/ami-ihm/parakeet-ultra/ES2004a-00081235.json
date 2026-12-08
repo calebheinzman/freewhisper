@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.74,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00081235",
+  "model" : "parakeet-ultra",
+  "rtfx" : 36.05016119421711,
+  "text" : "What about the older generation? What about granny and grandads?",
+  "track" : "asr",
+  "wallSeconds" : 0.076005208
+}

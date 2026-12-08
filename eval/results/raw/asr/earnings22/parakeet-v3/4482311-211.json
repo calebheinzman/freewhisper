@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-211",
   "model" : "parakeet-v3",
-  "rtfx" : 33.18150167355942,
+  "rtfx" : 50.54953624569141,
   "text" : "So steady growth and significant in the United States.",
   "track" : "asr",
-  "wallSeconds" : 0.112112542
+  "wallSeconds" : 0.073592416
 }

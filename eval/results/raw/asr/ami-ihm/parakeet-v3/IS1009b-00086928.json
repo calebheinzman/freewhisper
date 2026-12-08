@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00086928",
   "model" : "parakeet-v3",
-  "rtfx" : 35.9725431193461,
+  "rtfx" : 49.58740866138354,
   "text" : "Is the budget we're looking at if you build one mold I don't think that's gonna make a big difference, whether it's gonna be square or",
   "track" : "asr",
-  "wallSeconds" : 0.148724542
+  "wallSeconds" : 0.107890292
 }

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.85,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00042869",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.963998891655143,
+  "text" : "Ex I guess we we use them, we use them,",
+  "track" : "asr",
+  "wallSeconds" : 0.238214666
+}

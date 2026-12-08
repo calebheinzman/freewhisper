@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.12,
+  "dataset" : "librispeech",
+  "id" : "2830-3979-0000",
+  "model" : "parakeet-ultra",
+  "rtfx" : 67.54513380740673,
+  "text" : "we want you to help us publish some leading work of Luther's for the general American market. Will you do it?",
+  "track" : "asr",
+  "wallSeconds" : 0.090606083
+}

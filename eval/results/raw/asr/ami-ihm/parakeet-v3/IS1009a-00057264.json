@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00057264",
   "model" : "parakeet-v3",
-  "rtfx" : 37.646213277969274,
+  "rtfx" : 60.24624923229901,
   "text" : "Yeah, like that's a good thing.",
   "track" : "asr",
-  "wallSeconds" : 0.109439958
+  "wallSeconds" : 0.068386
 }

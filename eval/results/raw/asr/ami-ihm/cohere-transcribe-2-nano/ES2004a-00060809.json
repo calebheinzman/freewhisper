@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.84,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00060809",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 13.460907175665486,
+  "text" : "So I suppose later it depends if we want to undercut the price, or is it going to make our product look a cheapy, cheapy option?",
+  "track" : "asr",
+  "wallSeconds" : 0.433848917
+}
