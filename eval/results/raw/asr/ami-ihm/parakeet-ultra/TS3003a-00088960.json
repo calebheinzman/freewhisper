@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.27,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00088960",
+  "model" : "parakeet-ultra",
+  "rtfx" : 76.82925210913758,
+  "text" : "Okay. User interface design. I'm just gonna draw its uh head, but",
+  "track" : "asr",
+  "wallSeconds" : 0.081609541
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.145,
+  "dataset" : "librispeech",
+  "id" : "1995-1826-0017",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.088046399003314,
+  "text" : "There might be a bit of poetry here and there, but most of this place was such desperate prose.",
+  "track" : "asr",
+  "wallSeconds" : 0.339727125
+}

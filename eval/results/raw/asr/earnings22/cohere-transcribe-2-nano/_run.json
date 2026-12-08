@@ -1,0 +1,14 @@
+{
+  "dataset" : "earnings22",
+  "failureCount" : 0,
+  "host" : {
+    "chip" : "Apple M1 Max",
+    "memoryGB" : 32,
+    "os" : "macOS 26.6.2"
+  },
+  "itemCount" : 250,
+  "model" : "cohere-transcribe-2-nano",
+  "modelLoadSeconds" : 0.472528375,
+  "totalWallSeconds" : 86.366495625,
+  "track" : "asr"
+}

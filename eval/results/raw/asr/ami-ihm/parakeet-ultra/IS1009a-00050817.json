@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.4,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00050817",
+  "model" : "parakeet-ultra",
+  "rtfx" : 60.89907881346762,
+  "text" : "We certainly can try to I agree with her that to market something successfully it should do some more things.",
+  "track" : "asr",
+  "wallSeconds" : 0.088671292
+}

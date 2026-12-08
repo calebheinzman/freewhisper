@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00055366",
   "model" : "parakeet-v3",
-  "rtfx" : 27.256981485796114,
+  "rtfx" : 43.28193526976433,
   "text" : "There we go. Hope that pen's gonna be okay.",
   "track" : "asr",
-  "wallSeconds" : 0.114099208
+  "wallSeconds" : 0.071854458
 }

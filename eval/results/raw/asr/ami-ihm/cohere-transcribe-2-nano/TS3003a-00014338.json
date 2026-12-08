@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.32,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00014338",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.280176358702143,
+  "text" : "Uh, we have our opening acquaintance tool training project plan discussion closing.",
+  "track" : "asr",
+  "wallSeconds" : 0.28271925
+}

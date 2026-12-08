@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 7.055,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "1320-122617-0039",
   "model" : "parakeet-110m",
+  "rtfx" : 142.40406522731917,
+  "text" : "The Mohican started on his feet, and shook his shaggy covering as though the animal he counterfeited was about to make some desperate effort.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.049542125
 }

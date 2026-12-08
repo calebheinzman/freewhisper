@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-16",
   "model" : "parakeet-v3",
-  "rtfx" : 69.0027334126473,
+  "rtfx" : 100.72274267890114,
   "text" : "And Cepha that was um quite uh affected during the course of the year twenty twenty one uh rebounded well last year.",
   "track" : "asr",
-  "wallSeconds" : 0.149850042
+  "wallSeconds" : 0.102658667
 }

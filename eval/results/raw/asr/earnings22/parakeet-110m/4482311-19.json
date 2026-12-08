@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 10.2200625,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-19",
   "model" : "parakeet-110m",
+  "rtfx" : 203.92050740379554,
+  "text" : "seventy one percent of women in the group's total clot work for sixty five of whom occupy managerial positions.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.050117875
 }

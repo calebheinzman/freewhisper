@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "8224-274384-0007",
   "model" : "parakeet-v3",
-  "rtfx" : 52.55977537622444,
+  "rtfx" : 81.0976165371448,
   "text" : "Have mercy, Lord, on me I pray, for men would me devour.",
   "track" : "asr",
-  "wallSeconds" : 0.118531709
+  "wallSeconds" : 0.076821
 }

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.16,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00063909",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 9.282967755164545,
+  "text" : "So the light sensor would activate the signal.",
+  "track" : "asr",
+  "wallSeconds" : 0.232684208
+}

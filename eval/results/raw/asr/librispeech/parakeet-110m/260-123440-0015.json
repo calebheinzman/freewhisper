@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 6.2,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "260-123440-0015",
   "model" : "parakeet-110m",
+  "rtfx" : 170.53425052521112,
+  "text" : "I wish I hadn't cried so much, said Alice, as she swim about, trying to find her way out",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.036356333
 }

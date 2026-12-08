@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.625,
+  "dataset" : "librispeech",
+  "id" : "908-157963-0023",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 22.09399416374232,
+  "text" : "The helpless worm arose and sat upon the lily's leaf, and the bright cloud sailed on to find his partner in the vale.",
+  "track" : "asr",
+  "wallSeconds" : 0.43563875
+}

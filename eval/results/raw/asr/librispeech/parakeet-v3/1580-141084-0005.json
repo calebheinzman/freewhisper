@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "1580-141084-0005",
   "model" : "parakeet-v3",
-  "rtfx" : 25.17983810815817,
+  "rtfx" : 41.672938319610594,
   "text" : "That is very important, said Holmes.",
   "track" : "asr",
-  "wallSeconds" : 0.0998815
+  "wallSeconds" : 0.060350916
 }

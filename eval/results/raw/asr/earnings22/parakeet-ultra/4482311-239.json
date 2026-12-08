@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.760125,
+  "dataset" : "earnings22",
+  "id" : "4482311-239",
+  "model" : "parakeet-ultra",
+  "rtfx" : 71.34054773737093,
+  "text" : "The performance was relatively stable, again, for wines and spirits.",
+  "track" : "asr",
+  "wallSeconds" : 0.08074125
+}

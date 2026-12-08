@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.16,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00033747",
+  "model" : "parakeet-ultra",
+  "rtfx" : 35.25063034981355,
+  "text" : "What should I do?",
+  "track" : "asr",
+  "wallSeconds" : 0.0612755
+}

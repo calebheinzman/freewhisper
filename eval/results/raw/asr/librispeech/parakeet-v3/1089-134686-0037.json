@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "1089-134686-0037",
   "model" : "parakeet-v3",
-  "rtfx" : 42.60505492703377,
+  "rtfx" : 59.91286185974238,
   "text" : "In the silence their dark fire kindled the dusk into a tawny glow.",
   "track" : "asr",
-  "wallSeconds" : 0.122285959
+  "wallSeconds" : 0.086959625
 }

@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 8.6800625,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-202",
   "model" : "parakeet-110m",
+  "rtfx" : 196.88633980881337,
+  "text" : "And these five points and two points were taken away from Europe which was down seven points, seven percentage points in a matter of two years well.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.044086667
 }

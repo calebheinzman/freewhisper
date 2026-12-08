@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.31,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00057762",
+  "model" : "parakeet-ultra",
+  "rtfx" : 19.14576059223128,
+  "text" : "I was thinking about a swordfish.",
+  "track" : "asr",
+  "wallSeconds" : 0.068422458
+}

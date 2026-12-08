@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 5,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "1580-141084-0011",
   "model" : "parakeet-110m",
+  "rtfx" : 139.6443259019278,
+  "text" : "When we were out in the darkness of the quadrangle, we again looked up at the windows.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.03580525
 }

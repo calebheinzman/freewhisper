@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.219875,
+  "dataset" : "earnings22",
+  "id" : "4482311-234",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.03487459824868,
+  "text" : "Uh, you have the performance of all brands, including Vuitton and Diabeton, not only, uh, them, uh, Louis Vuitton, Céline, L'Europiana, Fendi, of course.",
+  "track" : "asr",
+  "wallSeconds" : 0.613232584
+}

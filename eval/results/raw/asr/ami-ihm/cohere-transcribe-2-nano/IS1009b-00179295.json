@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.51,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00179295",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 6.776281349478391,
+  "text" : "No, it, it doesn't cost.",
+  "track" : "asr",
+  "wallSeconds" : 0.222836084
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.415,
+  "dataset" : "librispeech",
+  "id" : "61-70970-0015",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.401445059466976,
+  "text" : "Will cried he softly, and Stutley, who had chosen his couch across the door of his young master's chamber, sprang up at once in answer.",
+  "track" : "asr",
+  "wallSeconds" : 0.457301042
+}

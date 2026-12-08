@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.48,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00060245",
+  "model" : "parakeet-ultra",
+  "rtfx" : 47.66187482668643,
+  "text" : "Cup. Cup shape. Yeah, yeah.",
+  "track" : "asr",
+  "wallSeconds" : 0.073014333
+}

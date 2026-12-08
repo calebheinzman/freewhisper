@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.46,
+  "dataset" : "librispeech",
+  "id" : "7127-75946-0008",
+  "model" : "parakeet-ultra",
+  "rtfx" : 55.92762894591367,
+  "text" : "Does your Majesty, then, no longer believe the disloyal attempt?",
+  "track" : "asr",
+  "wallSeconds" : 0.079745916
+}

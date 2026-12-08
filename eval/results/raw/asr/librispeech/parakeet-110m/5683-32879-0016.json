@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 10.185,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "5683-32879-0016",
   "model" : "parakeet-110m",
+  "rtfx" : 134.25929935469722,
+  "text" : "And the wan oracle, having spoken, she sat down in the same sort of abstraction again beside Dorcas, and she looked full in her cousin's eyes.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.075860667
 }

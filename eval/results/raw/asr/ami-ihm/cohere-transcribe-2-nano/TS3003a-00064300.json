@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.19,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00064300",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 20.684975850229797,
+  "text" : "Upside down, I think that's it because if you wanna are going to do it like this, then it will be a stripe. But I don't know, just trying.",
+  "track" : "asr",
+  "wallSeconds" : 0.492628083
+}

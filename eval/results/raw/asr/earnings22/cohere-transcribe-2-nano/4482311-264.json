@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.320125,
+  "dataset" : "earnings22",
+  "id" : "4482311-264",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 23.65469750378788,
+  "text" : "Um, income tax, well, they were up, but the, the tax rate was slightly down to, uh, about 26%, so that was, uh, a po a positive effect.",
+  "track" : "asr",
+  "wallSeconds" : 0.478557166
+}

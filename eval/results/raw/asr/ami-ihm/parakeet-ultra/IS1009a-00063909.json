@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.16,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00063909",
+  "model" : "parakeet-ultra",
+  "rtfx" : 32.173777962829966,
+  "text" : "So the light sensor would activate the signal.",
+  "track" : "asr",
+  "wallSeconds" : 0.067135417
+}

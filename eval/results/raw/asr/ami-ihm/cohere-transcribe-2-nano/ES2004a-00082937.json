@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.68,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00082937",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 14.421521347241267,
+  "text" : "Yeah, right, my granddad's actually better than me at using teletext, so right,",
+  "track" : "asr",
+  "wallSeconds" : 0.324515
+}

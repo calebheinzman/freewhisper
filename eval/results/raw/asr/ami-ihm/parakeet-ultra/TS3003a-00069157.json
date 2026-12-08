@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.62,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00069157",
+  "model" : "parakeet-ultra",
+  "rtfx" : 24.401066043413234,
+  "text" : "It lives for the thin.",
+  "track" : "asr",
+  "wallSeconds" : 0.066390542
+}

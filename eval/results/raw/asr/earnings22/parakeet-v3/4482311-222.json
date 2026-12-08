@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-222",
   "model" : "parakeet-v3",
-  "rtfx" : 59.24603553548025,
+  "rtfx" : 79.46362056121181,
   "text" : "And we can be proud of this because it means that our people were able to make up for the uh uh absence of tourist uh of tourists in",
   "track" : "asr",
-  "wallSeconds" : 0.137055584
+  "wallSeconds" : 0.102185125
 }

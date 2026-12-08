@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-164",
   "model" : "parakeet-v3",
-  "rtfx" : 40.96204609207927,
+  "rtfx" : 60.92663574525905,
   "text" : "are part of the family. They are viewed as such. We",
   "track" : "asr",
-  "wallSeconds" : 0.110835833
+  "wallSeconds" : 0.074516875
 }

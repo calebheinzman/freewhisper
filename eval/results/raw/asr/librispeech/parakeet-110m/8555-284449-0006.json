@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 3.92,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "8555-284449-0006",
   "model" : "parakeet-110m",
+  "rtfx" : 121.72999690458009,
+  "text" : "Don't worry, sizzled dear it'll all come right pretty soon.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.032202416
 }

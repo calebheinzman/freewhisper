@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.95,
+  "dataset" : "librispeech",
+  "id" : "7176-92135-0026",
+  "model" : "parakeet-ultra",
+  "rtfx" : 42.55915191930739,
+  "text" : "Enter Hamlet with his favourite boar hound,",
+  "track" : "asr",
+  "wallSeconds" : 0.069315291
+}

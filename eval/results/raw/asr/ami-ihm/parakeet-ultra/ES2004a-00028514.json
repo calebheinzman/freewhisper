@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.46,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00028514",
+  "model" : "parakeet-ultra",
+  "rtfx" : 24.122711905012693,
+  "text" : "Where'd this come from?",
+  "track" : "asr",
+  "wallSeconds" : 0.060523875
+}

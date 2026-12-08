@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.03,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00058494",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.16690750263102,
+  "text" : "Well, now we've got another function, we've got the eraser, and then you can undo,",
+  "track" : "asr",
+  "wallSeconds" : 0.366778
+}

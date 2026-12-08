@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 7.1000625,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482249-41",
   "model" : "parakeet-110m",
+  "rtfx" : 143.72135605452158,
+  "text" : "In Asia Pacific, we also grew over fifty percent to be specific fifty two point three to eight hundred ninety seven million.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.049401583
 }

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.0400625,
+  "dataset" : "earnings22",
+  "id" : "4482311-154",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 24.0662833048608,
+  "text" : "I can't tell you that I, uh, favor one or other of the explanations, but those are the two that we have, uh, heard and listened to.",
+  "track" : "asr",
+  "wallSeconds" : 0.458735666
+}

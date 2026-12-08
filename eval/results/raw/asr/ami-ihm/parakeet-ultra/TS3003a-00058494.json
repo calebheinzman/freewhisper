@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.03,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00058494",
+  "model" : "parakeet-ultra",
+  "rtfx" : 76.42259630279872,
+  "text" : "Well now we've got another function, we've got the eraser , and then you can undo",
+  "track" : "asr",
+  "wallSeconds" : 0.0919885
+}

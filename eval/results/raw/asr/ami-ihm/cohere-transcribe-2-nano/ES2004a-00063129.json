@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.78,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00063129",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 22.325020918216293,
+  "text" : "Y yes, um, yeah, I presume so, um,",
+  "track" : "asr",
+  "wallSeconds" : 0.258902333
+}

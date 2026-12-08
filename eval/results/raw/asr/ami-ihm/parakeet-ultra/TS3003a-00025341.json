@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.55,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00025341",
+  "model" : "parakeet-ultra",
+  "rtfx" : 72.93662389562287,
+  "text" : "And we've got our user interface designer. It's also uh",
+  "track" : "asr",
+  "wallSeconds" : 0.076093459
+}

@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00011131",
   "model" : "parakeet-v3",
-  "rtfx" : 20.564576359305764,
+  "rtfx" : 33.019887833820846,
   "text" : "Mm. Let's do it read only.",
   "track" : "asr",
-  "wallSeconds" : 0.107952625
+  "wallSeconds" : 0.067232209
 }

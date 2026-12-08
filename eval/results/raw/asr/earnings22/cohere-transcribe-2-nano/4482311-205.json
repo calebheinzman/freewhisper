@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.3800625,
+  "dataset" : "earnings22",
+  "id" : "4482311-205",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 20.316070956244477,
+  "text" : "Now back to the, uh, geographical areas and looking at, uh, the, uh, development quarter on quarter.",
+  "track" : "asr",
+  "wallSeconds" : 0.363262292
+}

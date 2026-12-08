@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.58,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00071692",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.294294712727527,
+  "text" : "That's already been eliminated by management, so we're off the hook.",
+  "track" : "asr",
+  "wallSeconds" : 0.305013125
+}

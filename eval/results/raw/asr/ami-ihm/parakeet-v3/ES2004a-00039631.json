@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00039631",
   "model" : "parakeet-v3",
-  "rtfx" : 33.050729081090296,
+  "rtfx" : 48.762199509407566,
   "text" : "But it was it was an at first.",
   "track" : "asr",
-  "wallSeconds" : 0.10559525
+  "wallSeconds" : 0.071571833
 }

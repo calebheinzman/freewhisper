@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.65,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00079796",
+  "model" : "parakeet-ultra",
+  "rtfx" : 71.20913745569122,
+  "text" : "Then uh we see you in about 30 minutes and see what we can come up with.",
+  "track" : "asr",
+  "wallSeconds" : 0.07934375
+}

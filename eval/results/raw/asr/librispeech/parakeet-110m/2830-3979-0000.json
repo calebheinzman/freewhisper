@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 6.12,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "2830-3979-0000",
   "model" : "parakeet-110m",
+  "rtfx" : 141.07748203526953,
+  "text" : "We want you to help us publish some leading work of Luther's for the general American market. Will you do it?",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.043380417
 }

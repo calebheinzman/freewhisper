@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.020125,
+  "dataset" : "earnings22",
+  "id" : "4482311-59",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 12.731211306702527,
+  "text" : "That is the spirit of Louis Vuitton.",
+  "track" : "asr",
+  "wallSeconds" : 0.237222125
+}

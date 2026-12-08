@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 6.375,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "61-70968-0011",
   "model" : "parakeet-110m",
+  "rtfx" : 94.20648583947215,
+  "text" : "He gave way to the others very readily and retreated unperceived by the squire and Mistress Fitzooth to the rear of the tent.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.0676705
 }

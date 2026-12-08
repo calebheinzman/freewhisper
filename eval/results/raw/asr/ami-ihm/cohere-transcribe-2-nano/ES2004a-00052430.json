@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.32,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00052430",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.943998671097436,
+  "text" : "Yeah, are they? Eagle. Oh, oh, right, okay, I'm not good at golf,",
+  "track" : "asr",
+  "wallSeconds" : 0.361687917
+}

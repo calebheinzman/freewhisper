@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.54,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00035911",
+  "model" : "parakeet-ultra",
+  "rtfx" : 75.6536090899707,
+  "text" : "I can get to the top. We're standing on a chair. Well, since you guys have chosen the ones I wanted to do, have some good dogged tree.",
+  "track" : "asr",
+  "wallSeconds" : 0.112882916
+}

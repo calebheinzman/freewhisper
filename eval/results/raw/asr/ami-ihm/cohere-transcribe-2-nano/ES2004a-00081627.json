@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.69,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00081627",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 13.814060942347478,
+  "text" : "My granddad can answer his.",
+  "track" : "asr",
+  "wallSeconds" : 0.194729125
+}

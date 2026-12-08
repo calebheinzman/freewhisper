@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.61,
+  "dataset" : "librispeech",
+  "id" : "4970-29095-0032",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.571902201093522,
+  "text" : "That Philip is honest, and he has talent enough, if he will stop scribbling, to make his way.",
+  "track" : "asr",
+  "wallSeconds" : 0.355914
+}

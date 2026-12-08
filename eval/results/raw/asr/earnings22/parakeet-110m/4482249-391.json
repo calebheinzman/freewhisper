@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 9.4199375,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482249-391",
   "model" : "parakeet-110m",
+  "rtfx" : 200.35279980007124,
+  "text" : "And Korea, what plays hero role, of course, is that Korea has become the hub or one of the most important hubs to say the",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.04701675
 }

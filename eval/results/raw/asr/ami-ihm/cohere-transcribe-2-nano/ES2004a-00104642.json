@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.06,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00104642",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.037971306507748,
+  "text" : "Do we go back to our room?",
+  "track" : "asr",
+  "wallSeconds" : 0.20522075
+}

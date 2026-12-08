@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.71,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00027570",
+  "model" : "parakeet-ultra",
+  "rtfx" : 27.978302123155544,
+  "text" : "still the sizzle.",
+  "track" : "asr",
+  "wallSeconds" : 0.061118791
+}

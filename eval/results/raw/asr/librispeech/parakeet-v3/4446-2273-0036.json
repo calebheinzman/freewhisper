@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "4446-2273-0036",
   "model" : "parakeet-v3",
-  "rtfx" : 29.35646314009545,
+  "rtfx" : 46.303510607510965,
   "text" : "Alexander clenched the two hands at his sides.",
   "track" : "asr",
-  "wallSeconds" : 0.106279833
+  "wallSeconds" : 0.0673815
 }

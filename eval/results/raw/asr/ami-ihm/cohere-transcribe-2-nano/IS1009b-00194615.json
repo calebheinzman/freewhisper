@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.26,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00194615",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 8.495806772393273,
+  "text" : "I think the idea here is to, to, to do this.",
+  "track" : "asr",
+  "wallSeconds" : 0.266013583
+}

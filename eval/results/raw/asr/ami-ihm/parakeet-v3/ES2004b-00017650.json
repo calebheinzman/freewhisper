@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004b-00017650",
   "model" : "parakeet-v3",
-  "rtfx" : 25.938221578996554,
+  "rtfx" : 39.05418768541351,
   "text" : "Okay, yeah, I'll go first. Can I grab the",
   "track" : "asr",
-  "wallSeconds" : 0.105250084
+  "wallSeconds" : 0.069902875
 }

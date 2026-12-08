@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "2300-131720-0009",
   "model" : "parakeet-v3",
-  "rtfx" : 58.356923129678684,
+  "rtfx" : 89.83534112592798,
   "text" : "For some years it was not found feasible to operate motors on alternating current circuits, and that reason was often urged against it seriously.",
   "track" : "asr",
-  "wallSeconds" : 0.164590583
+  "wallSeconds" : 0.106917833
 }

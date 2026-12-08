@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 5.08,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "2300-131720-0000",
   "model" : "parakeet-110m",
+  "rtfx" : 126.25313380533284,
+  "text" : "The Paris plant, like that of the Crystal Palace, was a temporary exhibit.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.040236625
 }

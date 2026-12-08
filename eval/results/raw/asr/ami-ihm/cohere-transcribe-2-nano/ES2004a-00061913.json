@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.24,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00061913",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 28.313191175215174,
+  "text" : "Half of the selling price is taken up by building it, um, and profit aim is fifty million euros, which is a",
+  "track" : "asr",
+  "wallSeconds" : 0.361668875
+}

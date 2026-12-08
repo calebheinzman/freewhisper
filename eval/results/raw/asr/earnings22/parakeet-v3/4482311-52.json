@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-52",
   "model" : "parakeet-v3",
-  "rtfx" : 46.0561412980401,
+  "rtfx" : 67.88561286929918,
   "text" : "And Louis Vuitton is far more than just a fashion company and the first time.",
   "track" : "asr",
-  "wallSeconds" : 0.123330458
+  "wallSeconds" : 0.083672
 }

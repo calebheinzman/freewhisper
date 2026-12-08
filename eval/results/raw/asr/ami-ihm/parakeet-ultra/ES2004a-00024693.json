@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.67,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00024693",
+  "model" : "parakeet-ultra",
+  "rtfx" : 40.38607058675216,
+  "text" : "Okay. I'm not gonna ask you to guess, I'm going to tell you that's supposed to be a tiger.",
+  "track" : "asr",
+  "wallSeconds" : 0.090872916
+}

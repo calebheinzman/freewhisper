@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00124053",
   "model" : "parakeet-v3",
-  "rtfx" : 10.629716149632802,
+  "rtfx" : 16.691559778293303,
   "text" : "Well it was on, but",
   "track" : "asr",
-  "wallSeconds" : 0.096898166
+  "wallSeconds" : 0.061707834
 }

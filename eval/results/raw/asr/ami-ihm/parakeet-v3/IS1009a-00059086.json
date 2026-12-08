@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00059086",
   "model" : "parakeet-v3",
-  "rtfx" : 23.442901421389568,
-  "text" : "",
+  "rtfx" : 11.919567658275641,
+  "text" : "Whether a light or do you think a girl",
   "track" : "asr",
-  "wallSeconds" : 0.092565334
+  "wallSeconds" : 0.182053583
 }

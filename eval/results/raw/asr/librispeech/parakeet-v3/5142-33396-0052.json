@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "5142-33396-0052",
   "model" : "parakeet-v3",
-  "rtfx" : 14.851780556101938,
+  "rtfx" : 58.930654564929355,
   "text" : "Here is a ring for Sift the Friendly, and here is a bracelet, and a sword would not be ashamed to hang at your side.",
   "track" : "asr",
-  "wallSeconds" : 0.395912125
+  "wallSeconds" : 0.099778291
 }

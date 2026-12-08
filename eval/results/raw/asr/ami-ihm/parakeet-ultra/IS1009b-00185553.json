@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.94,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00185553",
+  "model" : "parakeet-ultra",
+  "rtfx" : 28.170547982502313,
+  "text" : "Yeah, well that's that's the question.",
+  "track" : "asr",
+  "wallSeconds" : 0.06886625
+}

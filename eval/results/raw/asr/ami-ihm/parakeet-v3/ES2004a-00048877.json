@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00048877",
   "model" : "parakeet-v3",
-  "rtfx" : 28.003070791285637,
-  "text" : "",
+  "rtfx" : 21.394549232893578,
+  "text" : "It's not a vampire bat, honestly.",
   "track" : "asr",
-  "wallSeconds" : 0.094275375
+  "wallSeconds" : 0.123395916
 }

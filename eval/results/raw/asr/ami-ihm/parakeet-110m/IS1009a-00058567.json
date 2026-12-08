@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 6.86,
   "dataset" : "ami-ihm",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "IS1009a-00058567",
   "model" : "parakeet-110m",
+  "rtfx" : 119.3616933352763,
+  "text" : "Exactly. I mean, just that's why I'm saying I'm just saying throw signal meaning just whether it's a bee or whether it's a light or",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.057472375
 }

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.74,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00081235",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.300900352075,
+  "text" : "What about the older generation? What about granny and granddads?",
+  "track" : "asr",
+  "wallSeconds" : 0.265996166
+}

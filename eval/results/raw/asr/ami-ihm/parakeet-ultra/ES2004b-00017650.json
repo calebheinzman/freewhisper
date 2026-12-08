@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.73,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004b-00017650",
+  "model" : "parakeet-ultra",
+  "rtfx" : 38.82866850024268,
+  "text" : "Okay, yeah, I'll go first. Can I grab the",
+  "track" : "asr",
+  "wallSeconds" : 0.070308875
+}

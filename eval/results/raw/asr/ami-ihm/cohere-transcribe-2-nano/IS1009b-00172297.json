@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.69,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00172297",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.43351828688116,
+  "text" : "Sort of subgroups with maybe different buttons for each group, how much would that throw us?",
+  "track" : "asr",
+  "wallSeconds" : 0.344250583
+}

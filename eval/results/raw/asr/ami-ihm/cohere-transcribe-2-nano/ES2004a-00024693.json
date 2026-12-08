@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.67,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00024693",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 9.54576756363424,
+  "text" : "Okay, I'm not gonna ask you to guess, I'm going to tell you that it's supposed to be a tiger,",
+  "track" : "asr",
+  "wallSeconds" : 0.384463583
+}

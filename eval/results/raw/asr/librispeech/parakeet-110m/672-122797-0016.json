@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 9.215,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "672-122797-0016",
   "model" : "parakeet-110m",
+  "rtfx" : 193.0815092281647,
+  "text" : "Yes and something better something still grander will surely follow or wherefore should they thus ornament me?",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.047725958
 }

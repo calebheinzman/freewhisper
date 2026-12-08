@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.97,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00115275",
+  "model" : "parakeet-ultra",
+  "rtfx" : 83.58823707562314,
+  "text" : "Uh, it's not like that. I have referred the page to get new ideas or like what can be the working design to how it works and all these things.",
+  "track" : "asr",
+  "wallSeconds" : 0.10731175
+}

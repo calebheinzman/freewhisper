@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 14.3,
+  "dataset" : "librispeech",
+  "id" : "7176-88083-0007",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.84701620207603,
+  "text" : "But such was his keenness that even while the wide flukes of his engorged victim were still sticking out at the corners of his beak His fierce red eyes were once more peering downward into the torrent in search of fresh prey.",
+  "track" : "asr",
+  "wallSeconds" : 0.758740792
+}

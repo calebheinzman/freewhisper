@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.35,
+  "dataset" : "librispeech",
+  "id" : "2300-131720-0020",
+  "model" : "parakeet-ultra",
+  "rtfx" : 86.12711885090546,
+  "text" : "It was specially suited for a trial plant also, in the early days, when a yield of six or eight lamps to the horsepower was considered subject for congratulation.",
+  "track" : "asr",
+  "wallSeconds" : 0.120171209
+}

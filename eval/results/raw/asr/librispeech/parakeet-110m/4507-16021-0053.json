@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 8.095,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4507-16021-0053",
   "model" : "parakeet-110m",
+  "rtfx" : 197.04193682852548,
+  "text" : "To diminish the number of the shady to augment the number of the luminous that is the object",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.041082625
 }

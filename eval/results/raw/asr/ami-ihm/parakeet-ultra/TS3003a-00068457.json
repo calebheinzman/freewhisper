@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.23,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00068457",
+  "model" : "parakeet-ultra",
+  "rtfx" : 63.76487085486125,
+  "text" : "I think it's it wants to draw a another animal, I don't know.",
+  "track" : "asr",
+  "wallSeconds" : 0.082020083
+}

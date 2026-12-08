@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 9.645,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4446-2273-0016",
   "model" : "parakeet-110m",
+  "rtfx" : 164.8328182500025,
+  "text" : "Her hair is still like flax, and her blue eyes are just like a baby's, and she has the same three freckles on her little nose and talks about going back to her bandamaire.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.058513833
 }

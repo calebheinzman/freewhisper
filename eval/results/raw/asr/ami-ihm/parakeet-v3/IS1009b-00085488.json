@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00085488",
   "model" : "parakeet-v3",
-  "rtfx" : 27.899824425843146,
+  "rtfx" : 40.488832819856576,
   "text" : "And the colours also differently.",
   "track" : "asr",
-  "wallSeconds" : 0.106810708
+  "wallSeconds" : 0.073600541
 }

@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-54",
   "model" : "parakeet-v3",
-  "rtfx" : 67.12482152985585,
+  "rtfx" : 93.68593601995998,
   "text" : "Because Louis Vuitton is a company that is involved in many aspects of cultural life.",
   "track" : "asr",
-  "wallSeconds" : 0.1278225
+  "wallSeconds" : 0.09158325
 }

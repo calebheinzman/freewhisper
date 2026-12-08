@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482249-362",
   "model" : "parakeet-v3",
-  "rtfx" : 29.058808039873938,
+  "rtfx" : 42.219341687982066,
   "text" : "I know you've been talking a bit about China expansion.",
   "track" : "asr",
-  "wallSeconds" : 0.110123667
+  "wallSeconds" : 0.075796125
 }

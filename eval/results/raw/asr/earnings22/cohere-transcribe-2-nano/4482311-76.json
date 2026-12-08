@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.9800625,
+  "dataset" : "earnings22",
+  "id" : "4482311-76",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.486010761268606,
+  "text" : "Now there are other brands in, um, the fashion and leather goods.",
+  "track" : "asr",
+  "wallSeconds" : 0.284802667
+}

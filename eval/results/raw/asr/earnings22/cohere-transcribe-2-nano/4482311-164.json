@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.5400625,
+  "dataset" : "earnings22",
+  "id" : "4482311-164",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.837816553382968,
+  "text" : "a part of the family. They are viewed as such.",
+  "track" : "asr",
+  "wallSeconds" : 0.254518959
+}

@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00004975",
   "model" : "parakeet-v3",
-  "rtfx" : 29.318536436098373,
+  "rtfx" : 41.62467691423334,
   "text" : "Gee, this is gonna fall off. It doesn't let you put it on.",
   "track" : "asr",
-  "wallSeconds" : 0.116990833
+  "wallSeconds" : 0.082403042
 }

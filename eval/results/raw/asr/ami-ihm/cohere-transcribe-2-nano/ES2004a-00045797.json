@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.6,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00045797",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.66550506652178,
+  "text" : "Oops, oh dear, what happened there?",
+  "track" : "asr",
+  "wallSeconds" : 0.222879334
+}

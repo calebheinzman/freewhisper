@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "61-70970-0015",
   "model" : "parakeet-v3",
-  "rtfx" : 48.18878100124868,
+  "rtfx" : 78.65116954803176,
   "text" : "Will cried he softly, and Stutley, who had chosen his couch across the door of his young master's chamber, sprang up at once in answer.",
   "track" : "asr",
-  "wallSeconds" : 0.174625708
+  "wallSeconds" : 0.106991416
 }

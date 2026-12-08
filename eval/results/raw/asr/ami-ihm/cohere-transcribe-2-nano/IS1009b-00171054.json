@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.36,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00171054",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 22.064351503247995,
+  "text" : "And with the €25, you know, can we, can we afford to have, uh, I'm asking the technical people here whether, um, to look at,",
+  "track" : "asr",
+  "wallSeconds" : 0.469535667
+}

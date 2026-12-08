@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.17,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00054362",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 8.656450127428332,
+  "text" : "uh, see here, you have to do it real slow,",
+  "track" : "asr",
+  "wallSeconds" : 0.250680125
+}

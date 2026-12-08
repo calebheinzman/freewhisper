@@ -22,6 +22,7 @@ public actor EngineRegistry {
         let engine: any TranscriptionEngine = switch model.variant {
         case .whisper(let folder): WhisperKitEngine(variant: folder)
         case .parakeet(let version): FluidAudioEngine(version: version)
+        case .cohere(let version): CohereEngine(version: version)
         case .cloud, .none: CloudTranscriptionEngine()
         }
         transcribers[model.id] = engine

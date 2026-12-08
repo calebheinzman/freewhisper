@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 4.95,
   "dataset" : "ami-ihm",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "ES2004a-00059098",
   "model" : "parakeet-110m",
+  "rtfx" : 124.19009866213395,
+  "text" : "I think so. I think I'll be able to pull it up or put it over shared shoulders. Having said that.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.03985825
 }

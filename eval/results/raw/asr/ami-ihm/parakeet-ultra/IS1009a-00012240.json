@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.99,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00012240",
+  "model" : "parakeet-ultra",
+  "rtfx" : 86.99195306147585,
+  "text" : "Yes, opening, acquaintance, tool training. Well, the tools are I think we already I guess the tool is really our the computer, as far as I can see.",
+  "track" : "asr",
+  "wallSeconds" : 0.114838208
+}

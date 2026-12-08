@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.69,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00172297",
+  "model" : "parakeet-ultra",
+  "rtfx" : 75.23468667676919,
+  "text" : "sort of subgroups with maybe different buttons for each group, how much would that throw us?",
+  "track" : "asr",
+  "wallSeconds" : 0.08892175
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.06,
+  "dataset" : "librispeech",
+  "id" : "1089-134691-0016",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.41738484681821,
+  "text" : "They were voyaging across the deserts of the sky, a host of nomads on the march, voyaging high over Ireland, westward bound.",
+  "track" : "asr",
+  "wallSeconds" : 0.423020834
+}

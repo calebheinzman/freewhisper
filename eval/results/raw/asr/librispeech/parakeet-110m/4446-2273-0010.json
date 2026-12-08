@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 12.44,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4446-2273-0010",
   "model" : "parakeet-110m",
+  "rtfx" : 192.51912168319652,
+  "text" : "There was watercress soup and sole, and a delightful omelet stuffed with mushrooms and truffles and two small rare ducklings, and artichokes, and a dry yellow ran wine, of which Bartley had always been very fond.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.064616958
 }

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.65,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00056614",
+  "model" : "parakeet-ultra",
+  "rtfx" : 84.44624810351448,
+  "text" : "Well, or yeah, or if it's really if it's really in a dark spot that it gives out a a a sound or a signal, yeah, that's a little bit if lost",
+  "track" : "asr",
+  "wallSeconds" : 0.114273875
+}

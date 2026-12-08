@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-268",
   "model" : "parakeet-v3",
-  "rtfx" : 41.04036842077069,
+  "rtfx" : 63.16268852717065,
   "text" : "Now uh you start with wines and spirits uh up eight percent compared to twenty nine.",
   "track" : "asr",
-  "wallSeconds" : 0.130115791
+  "wallSeconds" : 0.084543583
 }

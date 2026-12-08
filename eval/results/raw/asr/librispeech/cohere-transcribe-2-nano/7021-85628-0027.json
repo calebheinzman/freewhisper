@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.5,
+  "dataset" : "librispeech",
+  "id" : "7021-85628-0027",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.2624496426709,
+  "text" : "If you dressed in silk and gold from top to toe, you could not look any nicer than in your little red cap.",
+  "track" : "asr",
+  "wallSeconds" : 0.399765791
+}

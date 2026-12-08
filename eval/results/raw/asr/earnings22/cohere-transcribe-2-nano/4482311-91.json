@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.2200625,
+  "dataset" : "earnings22",
+  "id" : "4482311-91",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.554757385550255,
+  "text" : "care firstly at, uh, Christian Dion. Well, it's, uh, the perfume.",
+  "track" : "asr",
+  "wallSeconds" : 0.335592666
+}

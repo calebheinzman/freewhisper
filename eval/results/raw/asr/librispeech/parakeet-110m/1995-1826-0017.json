@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 6.145,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "1995-1826-0017",
   "model" : "parakeet-110m",
+  "rtfx" : 171.68261140399443,
+  "text" : "There might be a bit of poetry here and there, but most of this place was such desperate prose.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.035792792
 }

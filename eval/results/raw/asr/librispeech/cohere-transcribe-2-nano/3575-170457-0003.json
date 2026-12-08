@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.595,
+  "dataset" : "librispeech",
+  "id" : "3575-170457-0003",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.465077571554673,
+  "text" : "Surely it must be because we are in danger of loving each other too well, of losing sight of the Creator in idolatry of the creature.",
+  "track" : "asr",
+  "wallSeconds" : 0.461279333
+}

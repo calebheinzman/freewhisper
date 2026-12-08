@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.71,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00057674",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.936858305799905,
+  "text" : "If lost, uh, signal with me, throw signal, you know,",
+  "track" : "asr",
+  "wallSeconds" : 0.262587791
+}

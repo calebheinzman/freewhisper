@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 10.3,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-210",
   "model" : "parakeet-110m",
+  "rtfx" : 193.45417557972348,
+  "text" : "And if you look at the quarters quarter after quarter, we are looking at growth anywhere between fifteen percent and thirty percent, some volatility, but that calls for no special comments.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.053242583
 }

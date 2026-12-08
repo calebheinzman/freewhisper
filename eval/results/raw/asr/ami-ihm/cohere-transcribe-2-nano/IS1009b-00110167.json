@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.36,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00110167",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.602309708476614,
+  "text" : "And, uh, uh, of course, there should be a case where we can keep all the things and, you know, different shapes or whatever it is. There should be a case to put to give it to keep the remote. Yeah.",
+  "track" : "asr",
+  "wallSeconds" : 0.588559125
+}

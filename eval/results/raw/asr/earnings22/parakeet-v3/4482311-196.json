@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-196",
   "model" : "parakeet-v3",
-  "rtfx" : 59.59155815089813,
+  "rtfx" : 84.69506217923067,
   "text" : "Uh we're looking at uh for fashion and leather goods, uh we're looking at forty two percent uh above uh twenty nineteen.",
   "track" : "asr",
-  "wallSeconds" : 0.1463305
+  "wallSeconds" : 0.102958334
 }

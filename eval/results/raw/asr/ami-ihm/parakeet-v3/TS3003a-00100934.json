@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00100934",
   "model" : "parakeet-v3",
-  "rtfx" : 78.74800463676084,
+  "rtfx" : 110.52720051337234,
   "text" : "Well I was gonna draw a cat too, so I'll just try something else Something different than Garfield.",
   "track" : "asr",
-  "wallSeconds" : 0.14298775
+  "wallSeconds" : 0.101875375
 }

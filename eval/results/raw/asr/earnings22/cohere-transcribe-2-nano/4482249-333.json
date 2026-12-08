@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.6200625,
+  "dataset" : "earnings22",
+  "id" : "4482249-333",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 24.1693236440367,
+  "text" : "Um, and, uh, we are, uh, have started to pass those price increases, uh, forward, um, uh, to customers.",
+  "track" : "asr",
+  "wallSeconds" : 0.398027791
+}

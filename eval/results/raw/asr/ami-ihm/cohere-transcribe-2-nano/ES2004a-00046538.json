@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.04,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00046538",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.906490243603937,
+  "text" : "Hopefully that'll stay on two handed version. Okay,",
+  "track" : "asr",
+  "wallSeconds" : 0.266575125
+}

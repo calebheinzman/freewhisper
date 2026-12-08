@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.86,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00058567",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 13.92476130345696,
+  "text" : "Exactly. I mean, just, you know, that's why I'm saying I'm just saying throw signal meaning just whether it's a bee, whether a light or",
+  "track" : "asr",
+  "wallSeconds" : 0.492647583
+}

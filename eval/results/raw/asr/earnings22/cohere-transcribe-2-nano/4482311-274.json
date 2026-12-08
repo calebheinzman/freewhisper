@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.7200625,
+  "dataset" : "earnings22",
+  "id" : "4482311-274",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.387895317132976,
+  "text" : "So these, uh, brands did extremely well, um, in 2020.",
+  "track" : "asr",
+  "wallSeconds" : 0.267443917
+}

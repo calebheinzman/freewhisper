@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.23,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00068457",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.596593948417173,
+  "text" : "uh, I think it's W wants to draw, uh, another animal, I don't know,",
+  "track" : "asr",
+  "wallSeconds" : 0.335329625
+}

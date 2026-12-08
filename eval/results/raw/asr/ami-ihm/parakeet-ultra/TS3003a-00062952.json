@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.08,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00062952",
+  "model" : "parakeet-ultra",
+  "rtfx" : 96.82067504860505,
+  "text" : "Okay, this is typically a a do action, I think. Yeah. Pen.",
+  "track" : "asr",
+  "wallSeconds" : 0.08345325
+}

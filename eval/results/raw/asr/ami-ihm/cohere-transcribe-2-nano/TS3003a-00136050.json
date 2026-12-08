@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.28,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00136050",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.737571595402446,
+  "text" : "Yeah, but that would be really good if we could do that.",
+  "track" : "asr",
+  "wallSeconds" : 0.255712125
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.66,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00057201",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.765640406362454,
+  "text" : "Or a signal, yeah, so it's really there.",
+  "track" : "asr",
+  "wallSeconds" : 0.247082375
+}

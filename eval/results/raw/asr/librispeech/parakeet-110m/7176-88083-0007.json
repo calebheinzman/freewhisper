@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 14.3,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "7176-88083-0007",
   "model" : "parakeet-110m",
+  "rtfx" : 207.25100842108677,
+  "text" : "but such was his keenness that even while the wide flukes of his engorged victim were still sticking out at the corners of his beak, his fierce red eyes were once more peering downward into the torrent in search of fresh prey.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.068998458
 }

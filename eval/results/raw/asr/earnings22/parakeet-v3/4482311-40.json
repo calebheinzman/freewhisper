@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-40",
   "model" : "parakeet-v3",
-  "rtfx" : 25.567872643102984,
-  "text" : "",
+  "rtfx" : 19.88467361331611,
+  "text" : "It's absolutely extraordinary. I",
   "track" : "asr",
-  "wallSeconds" : 0.093090459
+  "wallSeconds" : 0.119696458
 }

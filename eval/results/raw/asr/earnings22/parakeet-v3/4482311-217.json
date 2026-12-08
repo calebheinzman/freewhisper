@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-217",
   "model" : "parakeet-v3",
-  "rtfx" : 48.66494162499665,
+  "rtfx" : 68.62988326556378,
   "text" : "Uh so uh we were anywhere between twenty five and forty percent quarter on quarter. Now we're gonna",
   "track" : "asr",
-  "wallSeconds" : 0.135214125
+  "wallSeconds" : 0.095879334
 }

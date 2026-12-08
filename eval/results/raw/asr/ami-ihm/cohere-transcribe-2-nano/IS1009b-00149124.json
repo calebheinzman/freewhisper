@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.54,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00149124",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 13.126932989753318,
+  "text" : "Later and use it. Okay, it's like a timer. Timer, yeah. Timer. Yeah, and then you can use it.",
+  "track" : "asr",
+  "wallSeconds" : 0.422033083
+}

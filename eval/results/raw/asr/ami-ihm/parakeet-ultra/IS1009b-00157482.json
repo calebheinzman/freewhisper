@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.03,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00157482",
+  "model" : "parakeet-ultra",
+  "rtfx" : 32.62513854032044,
+  "text" : "Yeah, who has a TV?",
+  "track" : "asr",
+  "wallSeconds" : 0.062221958
+}

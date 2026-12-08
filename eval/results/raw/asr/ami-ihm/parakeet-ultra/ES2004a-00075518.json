@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.88,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00075518",
+  "model" : "parakeet-ultra",
+  "rtfx" : 48.38855282086865,
+  "text" : "When there",
+  "track" : "asr",
+  "wallSeconds" : 0.059518209
+}

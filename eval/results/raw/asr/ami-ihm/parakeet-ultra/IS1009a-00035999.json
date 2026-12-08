@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.83,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00035999",
+  "model" : "parakeet-ultra",
+  "rtfx" : 61.160950321125384,
+  "text" : "I hope the kitty cat is hungry because I don't like snakes.",
+  "track" : "asr",
+  "wallSeconds" : 0.078971958
+}

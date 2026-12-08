@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.78,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00111068",
+  "model" : "parakeet-ultra",
+  "rtfx" : 26.69092481865241,
+  "text" : "To keep the remote? Yes.",
+  "track" : "asr",
+  "wallSeconds" : 0.066689334
+}

@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-161",
   "model" : "parakeet-v3",
-  "rtfx" : 59.24674391084142,
+  "rtfx" : 82.11292071106263,
   "text" : "Nevertheless, we are vigilant, uh we're continuing our uh management efforts.",
   "track" : "asr",
-  "wallSeconds" : 0.121864292
+  "wallSeconds" : 0.087928458
 }

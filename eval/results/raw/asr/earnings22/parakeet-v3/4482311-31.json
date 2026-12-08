@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-31",
   "model" : "parakeet-v3",
-  "rtfx" : 39.77552752876196,
+  "rtfx" : 65.74275952787985,
   "text" : "Turning now to the various business groups for",
   "track" : "asr",
-  "wallSeconds" : 0.11514775
+  "wallSeconds" : 0.069666417
 }

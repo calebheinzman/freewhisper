@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.88,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00047133",
+  "model" : "parakeet-ultra",
+  "rtfx" : 63.309197598987915,
+  "text" : "Is everybody is anybody playing with the mouse? No. Okay. But we're going to uh draw an animal.",
+  "track" : "asr",
+  "wallSeconds" : 0.0928775
+}

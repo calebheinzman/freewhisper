@@ -1,0 +1,14 @@
+{
+  "dataset" : "earnings22",
+  "failureCount" : 0,
+  "host" : {
+    "chip" : "Apple M1 Max",
+    "memoryGB" : 32,
+    "os" : "macOS 26.6.2"
+  },
+  "itemCount" : 250,
+  "model" : "parakeet-ultra",
+  "modelLoadSeconds" : 0.6148255,
+  "totalWallSeconds" : 22.017285584,
+  "track" : "asr"
+}

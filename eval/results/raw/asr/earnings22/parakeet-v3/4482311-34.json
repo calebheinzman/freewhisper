@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-34",
   "model" : "parakeet-v3",
-  "rtfx" : 56.51335867644696,
+  "rtfx" : 80.54604063918903,
   "text" : "There's very strong demand in the US and Europe for champagne with the gradual reopening of restaurants, um resumption of tourism.",
   "track" : "asr",
-  "wallSeconds" : 0.14474675
+  "wallSeconds" : 0.101558375
 }

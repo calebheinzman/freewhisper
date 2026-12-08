@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.225,
+  "dataset" : "librispeech",
+  "id" : "908-157963-0027",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.86983246477932,
+  "text" : "And lay me down in thy cold bed, and leave my shining lot.",
+  "track" : "asr",
+  "wallSeconds" : 0.276897
+}

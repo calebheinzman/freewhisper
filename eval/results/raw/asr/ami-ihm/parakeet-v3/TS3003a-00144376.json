@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00144376",
   "model" : "parakeet-v3",
-  "rtfx" : 35.34110625396643,
+  "rtfx" : 51.291502057390105,
   "text" : "Okay, then I'll put the minutes from this meeting in the project folder.",
   "track" : "asr",
-  "wallSeconds" : 0.117144041
+  "wallSeconds" : 0.080715125
 }

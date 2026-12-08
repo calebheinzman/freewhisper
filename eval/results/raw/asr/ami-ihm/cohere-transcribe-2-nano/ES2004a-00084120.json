@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.04,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00084120",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.098264179174453,
+  "text" : "Perhaps, and that's another",
+  "track" : "asr",
+  "wallSeconds" : 0.202014917
+}

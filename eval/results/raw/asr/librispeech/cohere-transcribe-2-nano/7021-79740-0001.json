@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.995,
+  "dataset" : "librispeech",
+  "id" : "7021-79740-0001",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.77282961424878,
+  "text" : "Della had a young sister named Maria and a cousin whose name was Jane.",
+  "track" : "asr",
+  "wallSeconds" : 0.303193833
+}

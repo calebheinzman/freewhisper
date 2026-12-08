@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 13.885,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "1221-135767-0012",
   "model" : "parakeet-110m",
+  "rtfx" : 200.41497519170048,
+  "text" : "They approached the door, which was of an arched form, and flanked on each side by a narrow tower or projection of the edifice, in both of which were lattice windows, the wooden shutters to close over them at need.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.06928125
 }

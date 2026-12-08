@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.025,
+  "dataset" : "librispeech",
+  "id" : "61-70968-0024",
+  "model" : "parakeet-ultra",
+  "rtfx" : 68.15090476688714,
+  "text" : "spoke the squire, losing all patience, and it was to you that I gave another person consolation.",
+  "track" : "asr",
+  "wallSeconds" : 0.08840675
+}

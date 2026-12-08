@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 6.61,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4970-29095-0032",
   "model" : "parakeet-110m",
+  "rtfx" : 152.15295860967646,
+  "text" : "That Philip is honest, and he has talent enough, if he will stop scribbling, to make his way.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.043443125
 }

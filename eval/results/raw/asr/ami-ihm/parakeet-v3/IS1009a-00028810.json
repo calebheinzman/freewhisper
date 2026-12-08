@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00028810",
   "model" : "parakeet-v3",
-  "rtfx" : 29.076788327825934,
+  "rtfx" : 45.542383885175376,
   "text" : "And remember you have to press so it works.",
   "track" : "asr",
-  "wallSeconds" : 0.104894666
+  "wallSeconds" : 0.066970583
 }

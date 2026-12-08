@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "1580-141084-0028",
   "model" : "parakeet-v3",
-  "rtfx" : 27.63035862706902,
+  "rtfx" : 45.508076852326134,
   "text" : "There was no man, sir",
   "track" : "asr",
-  "wallSeconds" : 0.096089958
+  "wallSeconds" : 0.058341292
 }

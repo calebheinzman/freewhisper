@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 7.815,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "2961-961-0011",
   "model" : "parakeet-110m",
+  "rtfx" : 168.3833255131506,
+  "text" : "The genealogies which you have recited to us out of your own annual Solon, are a mere children's story.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.046411959
 }

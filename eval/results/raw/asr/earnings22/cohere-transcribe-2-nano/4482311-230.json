@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.16,
+  "dataset" : "earnings22",
+  "id" : "4482311-230",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.212273016098244,
+  "text" : "So a fine performance by Sephora.",
+  "track" : "asr",
+  "wallSeconds" : 0.211510209
+}

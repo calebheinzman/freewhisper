@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 6.98,
   "dataset" : "ami-ihm",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "IS1009b-00157798",
   "model" : "parakeet-110m",
+  "rtfx" : 169.59430660736018,
+  "text" : "Yeah, and I think today there are probably not many people who don't have a TV. There are a few, but in general not.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.041157042
 }

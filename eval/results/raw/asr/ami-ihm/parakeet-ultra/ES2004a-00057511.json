@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.55,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00057511",
+  "model" : "parakeet-ultra",
+  "rtfx" : 39.50321500400888,
+  "text" : "Seventeen four.",
+  "track" : "asr",
+  "wallSeconds" : 0.064551708
+}

@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00065819",
   "model" : "parakeet-v3",
-  "rtfx" : 29.536034684215032,
+  "rtfx" : 42.01304692874945,
   "text" : "But it could be some place really obvious and you still wouldn't be able to find it.",
   "track" : "asr",
-  "wallSeconds" : 0.121207875
+  "wallSeconds" : 0.085211625
 }

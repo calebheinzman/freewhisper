@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 3.075,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "6829-68769-0002",
   "model" : "parakeet-110m",
+  "rtfx" : 101.7383729747943,
+  "text" : "I can't see it in that light, said the old lawyer.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.030224584
 }

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.55,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00057511",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 14.328089872387457,
+  "text" : "It's about 17.4,",
+  "track" : "asr",
+  "wallSeconds" : 0.177972083
+}

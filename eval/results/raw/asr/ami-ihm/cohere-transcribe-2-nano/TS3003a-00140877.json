@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.63,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00140877",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 7.987323187064456,
+  "text" : "So you can see battery status.",
+  "track" : "asr",
+  "wallSeconds" : 0.204073375
+}

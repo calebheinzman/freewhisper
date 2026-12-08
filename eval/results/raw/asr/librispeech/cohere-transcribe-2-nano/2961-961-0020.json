@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.125,
+  "dataset" : "librispeech",
+  "id" : "2961-961-0020",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.497660316262333,
+  "text" : "This is the explanation of the shallows which are found in that part of the Atlantic Ocean.",
+  "track" : "asr",
+  "wallSeconds" : 0.331122958
+}

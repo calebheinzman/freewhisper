@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.4600625,
+  "dataset" : "earnings22",
+  "id" : "4482311-63",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.76305718712308,
+  "text" : "Uh, of course, we also have Christian Dior. That is a very different, uh, brand.",
+  "track" : "asr",
+  "wallSeconds" : 0.326875667
+}

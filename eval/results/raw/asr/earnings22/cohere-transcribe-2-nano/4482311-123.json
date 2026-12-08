@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.6800625,
+  "dataset" : "earnings22",
+  "id" : "4482311-123",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.49617924166077,
+  "text" : "Well, Shumir needs no introduction.",
+  "track" : "asr",
+  "wallSeconds" : 0.210335208
+}

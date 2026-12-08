@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.3,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00142562",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 9.90206994893679,
+  "text" : "That's an idea as well, other ideas,",
+  "track" : "asr",
+  "wallSeconds" : 0.232274667
+}

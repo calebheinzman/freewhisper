@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.665,
+  "dataset" : "librispeech",
+  "id" : "4446-2275-0030",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.292414962889646,
+  "text" : "Yes, Hilda, I know that,\" he said simply.",
+  "track" : "asr",
+  "wallSeconds" : 0.258928542
+}

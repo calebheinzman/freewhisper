@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.66,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00027623",
+  "model" : "parakeet-ultra",
+  "rtfx" : 36.12514767002915,
+  "text" : "Okay, I'll see what I can do. Whether you see if I",
+  "track" : "asr",
+  "wallSeconds" : 0.073632917
+}

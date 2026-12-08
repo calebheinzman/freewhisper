@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.12,
+  "dataset" : "librispeech",
+  "id" : "2830-3979-0000",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.047108226535613,
+  "text" : "We want you to help us publish some leading work of Luther's for the general American market. Will you do it?",
+  "track" : "asr",
+  "wallSeconds" : 0.381377125
+}

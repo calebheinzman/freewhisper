@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-232",
   "model" : "parakeet-v3",
-  "rtfx" : 54.252819924023676,
+  "rtfx" : 70.62499934471056,
   "text" : "Regarding wines and spirits growth, almost double digit uh growth uh driven by champagne and cognac in the United States and in China, by the way.",
   "track" : "asr",
-  "wallSeconds" : 0.155200458
+  "wallSeconds" : 0.119222125
 }

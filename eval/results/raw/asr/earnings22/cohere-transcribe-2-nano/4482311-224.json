@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.5799375,
+  "dataset" : "earnings22",
+  "id" : "4482311-224",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.985496719372312,
+  "text" : "Now looking at the various business lines then, uh.",
+  "track" : "asr",
+  "wallSeconds" : 0.234849417
+}

@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00054142",
   "model" : "parakeet-v3",
-  "rtfx" : 60.71681416267514,
+  "rtfx" : 90.21183040839664,
   "text" : "And uh birds of prey, aren't they? Oh dear. Intrepid. Intrepid.",
   "track" : "asr",
-  "wallSeconds" : 0.133406209
+  "wallSeconds" : 0.089788667
 }

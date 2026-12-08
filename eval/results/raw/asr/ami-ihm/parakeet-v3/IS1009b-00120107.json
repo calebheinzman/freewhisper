@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00120107",
   "model" : "parakeet-v3",
-  "rtfx" : 15.62840782846154,
+  "rtfx" : 24.99458889735844,
   "text" : "Number two? No, no, I'm three.",
   "track" : "asr",
-  "wallSeconds" : 0.106216834
+  "wallSeconds" : 0.066414375
 }

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.77,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00112286",
+  "model" : "parakeet-ultra",
+  "rtfx" : 27.703992636810923,
+  "text" : "Uh next slide please.",
+  "track" : "asr",
+  "wallSeconds" : 0.063889708
+}

@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "121-121726-0004",
   "model" : "parakeet-v3",
-  "rtfx" : 41.540458675897874,
+  "rtfx" : 46.46422987671479,
   "text" : "Heaven a good place to be raised to.",
   "track" : "asr",
-  "wallSeconds" : 0.096773125
+  "wallSeconds" : 0.086518167
 }

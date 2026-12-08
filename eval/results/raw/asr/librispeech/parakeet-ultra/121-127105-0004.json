@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.11,
+  "dataset" : "librispeech",
+  "id" : "121-127105-0004",
+  "model" : "parakeet-ultra",
+  "rtfx" : 33.09983465456055,
+  "text" : "The story's written.",
+  "track" : "asr",
+  "wallSeconds" : 0.063746542
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.05,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00137840",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 9.17351309815232,
+  "text" : "My remote control tends to fall a lot,",
+  "track" : "asr",
+  "wallSeconds" : 0.223469458
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.225,
+  "dataset" : "librispeech",
+  "id" : "5683-32866-0004",
+  "model" : "parakeet-ultra",
+  "rtfx" : 92.22636699345792,
+  "text" : "By this time Lord Chelford and Wilder returned, and, disgusted rather with myself, I ruminated on my want of generalship.",
+  "track" : "asr",
+  "wallSeconds" : 0.100025625
+}

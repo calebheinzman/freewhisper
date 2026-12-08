@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.56,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00108020",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.613630589272418,
+  "text" : "And then, uh, infrared bulbs. Um, this is like, uh, when it is dark.",
+  "track" : "asr",
+  "wallSeconds" : 0.334664959
+}

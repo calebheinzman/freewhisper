@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.8000625,
+  "dataset" : "earnings22",
+  "id" : "4482311-121",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 26.72757160912719,
+  "text" : "But, um, that company is, uh, rebounding with a great team and is offering, uh, products that are extremely attractive and, um, and interesting.",
+  "track" : "asr",
+  "wallSeconds" : 0.441494
+}

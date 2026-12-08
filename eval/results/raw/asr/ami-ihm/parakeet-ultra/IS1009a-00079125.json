@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.7,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00079125",
+  "model" : "parakeet-ultra",
+  "rtfx" : 43.870695188034674,
+  "text" : "How about two people?",
+  "track" : "asr",
+  "wallSeconds" : 0.0615445
+}

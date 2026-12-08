@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.6400625,
+  "dataset" : "earnings22",
+  "id" : "4482311-18",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 27.682348601617335,
+  "text" : "We've, um, conducted some, um, major programs to, uh, respect each one's dignity and individuality.",
+  "track" : "asr",
+  "wallSeconds" : 0.384362709
+}

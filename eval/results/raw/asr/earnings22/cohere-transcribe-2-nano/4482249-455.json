@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.9803125,
+  "dataset" : "earnings22",
+  "id" : "4482249-455",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 14.200370946645316,
+  "text" : "Yeah, so therefore to say it's anything for 2023 now is difficult.",
+  "track" : "asr",
+  "wallSeconds" : 0.280296375
+}

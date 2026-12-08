@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.71,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00190462",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.004705730640595,
+  "text" : "Yeah, like for mobile phones, we have, uh, different, you know, covers. That's right, and but like if, if then everybody.",
+  "track" : "asr",
+  "wallSeconds" : 0.447193042
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.9800625,
+  "dataset" : "earnings22",
+  "id" : "4482311-148",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 25.82325115267945,
+  "text" : "That's interesting because the leading experts and specialists, various Nobel Prize, uh, winners, have very differing views.",
+  "track" : "asr",
+  "wallSeconds" : 0.386475833
+}

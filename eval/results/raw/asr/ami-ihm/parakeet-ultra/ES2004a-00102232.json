@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.67,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00102232",
+  "model" : "parakeet-ultra",
+  "rtfx" : 26.94647629481368,
+  "text" : "I would yeah, probably.",
+  "track" : "asr",
+  "wallSeconds" : 0.061974708
+}

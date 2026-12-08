@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-15",
   "model" : "parakeet-v3",
-  "rtfx" : 50.177522297790944,
+  "rtfx" : 75.85619814946729,
   "text" : "I don't believe that they will uh fully resume before the year twenty twenty three or possibly even twenty four.",
   "track" : "asr",
-  "wallSeconds" : 0.143890375
+  "wallSeconds" : 0.095180917
 }

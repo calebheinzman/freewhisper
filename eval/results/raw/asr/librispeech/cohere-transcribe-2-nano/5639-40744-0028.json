@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 12.25,
+  "dataset" : "librispeech",
+  "id" : "5639-40744-0028",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.031223670466805,
+  "text" : "I have great things to tell you, Signor,\" said Donna Estefania to her husband. The cream and substance of which is this: the fainting girl before you is your daughter. And the boy is your grandson.",
+  "track" : "asr",
+  "wallSeconds" : 0.719267167
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.140125,
+  "dataset" : "earnings22",
+  "id" : "4482311-60",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.110092958106048,
+  "text" : "It's not just a fashion brand, it's a cultural brand with a global audience.",
+  "track" : "asr",
+  "wallSeconds" : 0.300414791
+}

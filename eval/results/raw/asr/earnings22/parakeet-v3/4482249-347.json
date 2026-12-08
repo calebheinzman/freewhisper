@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482249-347",
   "model" : "parakeet-v3",
-  "rtfx" : 39.83127901264808,
-  "text" : "",
+  "rtfx" : 30.80617760617761,
+  "text" : "Because the processes can look very different.",
   "track" : "asr",
-  "wallSeconds" : 0.093897625
+  "wallSeconds" : 0.12140625
 }

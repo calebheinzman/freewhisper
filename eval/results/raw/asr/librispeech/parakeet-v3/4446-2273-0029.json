@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "4446-2273-0029",
   "model" : "parakeet-v3",
-  "rtfx" : 28.281835795558525,
+  "rtfx" : 39.69727818018053,
   "text" : "It's really too warm in this room to sing. Don't you feel it?",
   "track" : "asr",
-  "wallSeconds" : 0.116682666
+  "wallSeconds" : 0.083129125
 }

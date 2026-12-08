@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.17,
+  "dataset" : "librispeech",
+  "id" : "8555-292519-0012",
+  "model" : "parakeet-ultra",
+  "rtfx" : 60.85294142814933,
+  "text" : "Through the black night rain he sang to her window bars.",
+  "track" : "asr",
+  "wallSeconds" : 0.084958917
+}

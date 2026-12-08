@@ -17,7 +17,7 @@ permissions:
 
 jobs:
   build-test:
-    # macos-26, not macos-15: Package.swift declares swift-tools-version 6.0,
+    # macos-26, not macos-15: Package.swift declares swift-tools-version 6.2,
     # which Xcode 15.4 cannot parse, and MLX needs the Metal toolchain, which
     # macos-26 ships preinstalled.
     runs-on: macos-26

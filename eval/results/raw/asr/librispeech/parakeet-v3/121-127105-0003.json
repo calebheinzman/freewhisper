@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "121-127105-0003",
   "model" : "parakeet-v3",
-  "rtfx" : 55.03984154225555,
+  "rtfx" : 73.6645033205908,
   "text" : "There was a unanimous groan at this, and much reproach, after which, in his preoccupied way, he explained",
   "track" : "asr",
-  "wallSeconds" : 0.140352875
+  "wallSeconds" : 0.104867333
 }

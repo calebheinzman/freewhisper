@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.9800625,
+  "dataset" : "earnings22",
+  "id" : "4482311-65",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.207837082508313,
+  "text" : "Kim Jong-Un's latest, uh, show was a perfect illustration of, uh, Monsieur Dior, of his style, his elegance, his, um, refinement and",
+  "track" : "asr",
+  "wallSeconds" : 0.517736083
+}

@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-187",
   "model" : "parakeet-v3",
-  "rtfx" : 57.34039369216926,
+  "rtfx" : 81.41388725523245,
   "text" : "Uh we offset as it were the decline of twenty uh twenty and over two years we are registering growth.",
   "track" : "asr",
-  "wallSeconds" : 0.129053875
+  "wallSeconds" : 0.090893584
 }

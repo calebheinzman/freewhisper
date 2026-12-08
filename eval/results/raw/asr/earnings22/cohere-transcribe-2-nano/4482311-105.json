@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.7201875,
+  "dataset" : "earnings22",
+  "id" : "4482311-105",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.739276538922566,
+  "text" : "uh, Tiffany achieved the record years,",
+  "track" : "asr",
+  "wallSeconds" : 0.231716792
+}

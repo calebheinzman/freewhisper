@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.26,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00194615",
+  "model" : "parakeet-ultra",
+  "rtfx" : 33.17323674852491,
+  "text" : "I think the idea here is to to to do this.",
+  "track" : "asr",
+  "wallSeconds" : 0.068127208
+}

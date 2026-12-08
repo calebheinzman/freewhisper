@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.16,
+  "dataset" : "librispeech",
+  "id" : "7176-92135-0010",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.32882073371897,
+  "text" : "Ham to be or not to be.",
+  "track" : "asr",
+  "wallSeconds" : 0.209123583
+}

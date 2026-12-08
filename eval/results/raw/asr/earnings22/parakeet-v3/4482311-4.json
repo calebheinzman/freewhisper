@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-4",
   "model" : "parakeet-v3",
-  "rtfx" : 32.71503529339042,
+  "rtfx" : 50.52459588217476,
   "text" : "It's a very pleasant meeting.",
   "track" : "asr",
-  "wallSeconds" : 0.10515425
+  "wallSeconds" : 0.068088125
 }

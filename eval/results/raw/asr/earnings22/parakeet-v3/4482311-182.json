@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-182",
   "model" : "parakeet-v3",
-  "rtfx" : 36.94360465517026,
+  "rtfx" : 55.00098958775114,
   "text" : "It had it was uh stronger in the first half of the year and became positive in the second half.",
   "track" : "asr",
-  "wallSeconds" : 0.125057166
+  "wallSeconds" : 0.083999625
 }

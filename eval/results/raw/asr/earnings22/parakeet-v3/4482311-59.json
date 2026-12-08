@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-59",
   "model" : "parakeet-v3",
-  "rtfx" : 28.758073804522553,
+  "rtfx" : 43.06392383830035,
   "text" : "That is the spirit of Louis Vuitton.",
   "track" : "asr",
-  "wallSeconds" : 0.105018334
+  "wallSeconds" : 0.070131208
 }

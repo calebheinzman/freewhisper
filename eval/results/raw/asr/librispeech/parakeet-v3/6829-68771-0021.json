@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "6829-68771-0021",
   "model" : "parakeet-v3",
-  "rtfx" : 24.269512546282588,
+  "rtfx" : 38.97939226736673,
   "text" : "But it can't be, protested the girl.",
   "track" : "asr",
-  "wallSeconds" : 0.107542333
+  "wallSeconds" : 0.066958458
 }

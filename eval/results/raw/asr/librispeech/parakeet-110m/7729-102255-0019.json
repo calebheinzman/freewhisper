@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 8.93,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "7729-102255-0019",
   "model" : "parakeet-110m",
+  "rtfx" : 171.94404598010993,
+  "text" : "To embarrass this damaging exposure, Judge Le Comp issued a writ against the ex governor on a frivolous charge of contempt.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.0519355
 }

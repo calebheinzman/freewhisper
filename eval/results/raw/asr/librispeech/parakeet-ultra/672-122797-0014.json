@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.555,
+  "dataset" : "librispeech",
+  "id" : "672-122797-0014",
+  "model" : "parakeet-ultra",
+  "rtfx" : 40.24591244871127,
+  "text" : "were I but already on the cart.",
+  "track" : "asr",
+  "wallSeconds" : 0.063484708
+}

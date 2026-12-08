@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.48,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00089813",
+  "model" : "parakeet-ultra",
+  "rtfx" : 24.6603815574204,
+  "text" : "Like the door.",
+  "track" : "asr",
+  "wallSeconds" : 0.060015292
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.46,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00143247",
+  "model" : "parakeet-ultra",
+  "rtfx" : 70.1540988746473,
+  "text" : "Okay. Any questions about this uh presentation? Kickoff presentation?",
+  "track" : "asr",
+  "wallSeconds" : 0.077828667
+}

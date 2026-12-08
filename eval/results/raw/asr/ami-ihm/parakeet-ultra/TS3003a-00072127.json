@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.23,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00072127",
+  "model" : "parakeet-ultra",
+  "rtfx" : 18.57260220457694,
+  "text" : "And use a different line width.",
+  "track" : "asr",
+  "wallSeconds" : 0.066226584
+}

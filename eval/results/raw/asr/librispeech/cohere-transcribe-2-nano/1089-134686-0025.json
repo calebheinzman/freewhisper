@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.61,
+  "dataset" : "librispeech",
+  "id" : "1089-134686-0025",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.885291051769446,
+  "text" : "A gentle kick from the tall boy in the bench behind urged Stephen to ask a difficult question.",
+  "track" : "asr",
+  "wallSeconds" : 0.3324065
+}

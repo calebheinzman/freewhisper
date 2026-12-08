@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.56,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00099002",
+  "model" : "parakeet-ultra",
+  "rtfx" : 38.271479396892914,
+  "text" : "You know, like the a triangle.",
+  "track" : "asr",
+  "wallSeconds" : 0.066890542
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.14,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00007589",
+  "model" : "parakeet-ultra",
+  "rtfx" : 17.320709048446282,
+  "text" : "Okay, you want me to start right now?",
+  "track" : "asr",
+  "wallSeconds" : 0.065817167
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.9400625,
+  "dataset" : "earnings22",
+  "id" : "4482249-101",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 13.830606548443178,
+  "text" : "and by almost 70% until the year.",
+  "track" : "asr",
+  "wallSeconds" : 0.212576541
+}

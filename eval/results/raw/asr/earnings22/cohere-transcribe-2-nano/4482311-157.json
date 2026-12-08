@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.92,
+  "dataset" : "earnings22",
+  "id" : "4482311-157",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.448872406298158,
+  "text" : "We've just gone through two very challenging years.",
+  "track" : "asr",
+  "wallSeconds" : 0.238314208
+}

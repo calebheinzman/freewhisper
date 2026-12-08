@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.27,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00027468",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 6.009735079946583,
+  "text" : "You wanna go, Eileen and?",
+  "track" : "asr",
+  "wallSeconds" : 0.211323791
+}

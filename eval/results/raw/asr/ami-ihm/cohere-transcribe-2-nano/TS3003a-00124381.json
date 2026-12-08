@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.68,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00124381",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.747726343728392,
+  "text" : "uh, it's those laptops,",
+  "track" : "asr",
+  "wallSeconds" : 0.22812925
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.375,
+  "dataset" : "librispeech",
+  "id" : "61-70968-0011",
+  "model" : "parakeet-ultra",
+  "rtfx" : 61.881913738611885,
+  "text" : "He gave way to the others very readily, and retreated unperceived by the squire and Mistress Fitzooth to the rear of the tent.",
+  "track" : "asr",
+  "wallSeconds" : 0.103018792
+}

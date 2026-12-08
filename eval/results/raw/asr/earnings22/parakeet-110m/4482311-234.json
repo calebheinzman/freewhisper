@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 9.219875,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-234",
   "model" : "parakeet-110m",
+  "rtfx" : 172.6899826277516,
+  "text" : "you have the performance of all brands, including Vito and Jobeton, not only them , Luve Selene, Lao Piana, Fendi, of course. So",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.05338975
 }

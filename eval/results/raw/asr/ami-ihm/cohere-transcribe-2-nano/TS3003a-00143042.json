@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.05,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00143042",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.42004645744674,
+  "text" : "No, they were all mentioned,",
+  "track" : "asr",
+  "wallSeconds" : 0.196736167
+}

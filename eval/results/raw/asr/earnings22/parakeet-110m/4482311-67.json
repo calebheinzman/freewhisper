@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 6.9400625,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-67",
   "model" : "parakeet-110m",
+  "rtfx" : 173.04156179025392,
+  "text" : "Mr. Do was speaking. We managed to get him to speak during the fashion show.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.040106333
 }

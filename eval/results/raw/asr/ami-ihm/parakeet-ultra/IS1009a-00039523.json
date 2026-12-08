@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.28,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00039523",
+  "model" : "parakeet-ultra",
+  "rtfx" : 42.98735935728656,
+  "text" : "Okay, that should keep everybody on their toes and challenged.",
+  "track" : "asr",
+  "wallSeconds" : 0.0763015
+}

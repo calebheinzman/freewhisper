@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00006200",
   "model" : "parakeet-v3",
-  "rtfx" : 44.24282244049815,
+  "rtfx" : 65.1456106611617,
   "text" : "And uh misname and what your function is. So maybe we start with you.",
   "track" : "asr",
-  "wallSeconds" : 0.119567417
+  "wallSeconds" : 0.081202708
 }

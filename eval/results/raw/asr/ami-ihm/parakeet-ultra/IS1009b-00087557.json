@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.1,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00087557",
+  "model" : "parakeet-ultra",
+  "rtfx" : 67.50774021405182,
+  "text" : "Do you think there's any chance of um having so uh having basically the same machine with the same buttons, but maybe several different shapes?",
+  "track" : "asr",
+  "wallSeconds" : 0.105173125
+}

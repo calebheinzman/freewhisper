@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.095,
+  "dataset" : "librispeech",
+  "id" : "1995-1826-0024",
+  "model" : "parakeet-ultra",
+  "rtfx" : 61.22283474029496,
+  "text" : "the golden fleece it's the silver fleece. He hearkened.",
+  "track" : "asr",
+  "wallSeconds" : 0.083220583
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.320125,
+  "dataset" : "earnings22",
+  "id" : "4482249-266",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.70180271408217,
+  "text" : "Uh, that we said we, we do see this, this, uh, a different ordering pattern, and this will change again, uh, and that we have seen.",
+  "track" : "asr",
+  "wallSeconds" : 0.444883583
+}

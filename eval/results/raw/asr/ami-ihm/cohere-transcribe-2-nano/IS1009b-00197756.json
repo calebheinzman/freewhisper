@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.49,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00197756",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 7.384304318222719,
+  "text" : "Warning, finish meeting now.",
+  "track" : "asr",
+  "wallSeconds" : 0.201779333
+}

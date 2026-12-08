@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.11,
+  "dataset" : "librispeech",
+  "id" : "6829-68769-0018",
+  "model" : "parakeet-ultra",
+  "rtfx" : 71.50456640128752,
+  "text" : "Mr Graf, said Kenneth, noticing the boy's face critically, as he stood where the light from the passage fell upon it,",
+  "track" : "asr",
+  "wallSeconds" : 0.099434209
+}

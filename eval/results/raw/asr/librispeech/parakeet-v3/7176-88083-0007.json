@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "7176-88083-0007",
   "model" : "parakeet-v3",
-  "rtfx" : 76.08524576037182,
+  "rtfx" : 104.37235654198413,
   "text" : "but such was his keenness that even while the wide flukes of his engorged victim were still sticking out at the corners of his beak, his fierce red eyes were once more peering downward into the torrent in search of fresh prey.",
   "track" : "asr",
-  "wallSeconds" : 0.187947083
+  "wallSeconds" : 0.137009458
 }

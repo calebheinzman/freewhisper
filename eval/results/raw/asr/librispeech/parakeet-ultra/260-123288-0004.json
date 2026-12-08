@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.31,
+  "dataset" : "librispeech",
+  "id" : "260-123288-0004",
+  "model" : "parakeet-ultra",
+  "rtfx" : 62.599589265358524,
+  "text" : "The air is heavy, the sea is calm.",
+  "track" : "asr",
+  "wallSeconds" : 0.068850292
+}

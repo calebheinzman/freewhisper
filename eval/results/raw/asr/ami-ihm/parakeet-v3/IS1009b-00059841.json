@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00059841",
   "model" : "parakeet-v3",
-  "rtfx" : 25.84557413244621,
+  "rtfx" : 38.028626530673975,
   "text" : "No, it's like uh well yeah you have to plus yeah.",
   "track" : "asr",
-  "wallSeconds" : 0.109883417
+  "wallSeconds" : 0.074680583
 }

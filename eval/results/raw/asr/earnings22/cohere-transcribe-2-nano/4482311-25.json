@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.6600625,
+  "dataset" : "earnings22",
+  "id" : "4482311-25",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.362761682044983,
+  "text" : "That is, the recycling of, uh, our materials.",
+  "track" : "asr",
+  "wallSeconds" : 0.268394083
+}

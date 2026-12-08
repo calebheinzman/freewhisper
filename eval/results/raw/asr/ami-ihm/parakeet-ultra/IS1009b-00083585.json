@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.51,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00083585",
+  "model" : "parakeet-ultra",
+  "rtfx" : 71.8359690200487,
+  "text" : "Yeah, well yeah, well that has been a that has been eliminated, so that's that's unfortunately a mute point now.",
+  "track" : "asr",
+  "wallSeconds" : 0.090623125
+}

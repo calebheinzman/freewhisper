@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.04,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00042895",
+  "model" : "parakeet-ultra",
+  "rtfx" : 75.38778151782165,
+  "text" : "Exp I guess we we use 'em we use 'em, right, every day. And um",
+  "track" : "asr",
+  "wallSeconds" : 0.080119084
+}

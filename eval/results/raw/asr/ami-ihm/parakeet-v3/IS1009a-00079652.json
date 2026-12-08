@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00079652",
   "model" : "parakeet-v3",
-  "rtfx" : 12.611943216925424,
+  "rtfx" : 20.874799747560562,
   "text" : "All right, well I can see.",
   "track" : "asr",
-  "wallSeconds" : 0.102284
+  "wallSeconds" : 0.061797
 }

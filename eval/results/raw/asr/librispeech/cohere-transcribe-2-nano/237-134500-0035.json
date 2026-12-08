@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.555,
+  "dataset" : "librispeech",
+  "id" : "237-134500-0035",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.464813084149055,
+  "text" : "And you never used to be cross to me.",
+  "track" : "asr",
+  "wallSeconds" : 0.222855792
+}

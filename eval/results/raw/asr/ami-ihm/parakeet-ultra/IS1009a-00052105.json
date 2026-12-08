@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.35,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00052105",
+  "model" : "parakeet-ultra",
+  "rtfx" : 46.181591858238434,
+  "text" : "Yeah, design should be yeah, it should be different. All the almost all the like trained, you know, like",
+  "track" : "asr",
+  "wallSeconds" : 0.094193375
+}

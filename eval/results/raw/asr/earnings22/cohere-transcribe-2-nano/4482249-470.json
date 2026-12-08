@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.519875,
+  "dataset" : "earnings22",
+  "id" : "4482249-470",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 12.045636445846396,
+  "text" : "Is that, uh, an impact you've been seeing on your side as well?",
+  "track" : "asr",
+  "wallSeconds" : 0.292211625
+}

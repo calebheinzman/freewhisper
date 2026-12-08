@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.9400625,
+  "dataset" : "earnings22",
+  "id" : "4482249-116",
+  "model" : "parakeet-ultra",
+  "rtfx" : 76.59524889909669,
+  "text" : "This should include one percentage point of non organic growth related to the acquisitions that have been mentioned.",
+  "track" : "asr",
+  "wallSeconds" : 0.090606958
+}

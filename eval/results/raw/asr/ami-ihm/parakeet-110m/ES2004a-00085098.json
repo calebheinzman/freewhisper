@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 10.96,
   "dataset" : "ami-ihm",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "ES2004a-00085098",
   "model" : "parakeet-110m",
+  "rtfx" : 201.04834974341574,
+  "text" : "why everything's doing because I mean menus on sort of new phones now they're sort of goldies pictures and stuff which makes it fairly obvious what you're trying to do.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.05451425
 }

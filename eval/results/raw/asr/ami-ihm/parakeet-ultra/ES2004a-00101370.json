@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.71,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00101370",
+  "model" : "parakeet-ultra",
+  "rtfx" : 77.20915227630928,
+  "text" : "Yeah. I mean it doesn't have to be that you know that that was my main point. We don't have to use metal. I don't know if using plastic does make it cheaper, I presume it would. Yeah. It would. Yeah, probably. Yeah.",
+  "track" : "asr",
+  "wallSeconds" : 0.138714125
+}

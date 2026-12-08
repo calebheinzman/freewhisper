@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "7729-102255-0002",
   "model" : "parakeet-v3",
-  "rtfx" : 54.44561286041586,
+  "rtfx" : 82.58388047227035,
   "text" : "That summer's emigration, however, being mainly from the free states, greatly changed the relative strengths of the two parties.",
   "track" : "asr",
-  "wallSeconds" : 0.152445708
+  "wallSeconds" : 0.100503875
 }

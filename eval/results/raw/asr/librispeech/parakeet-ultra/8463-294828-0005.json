@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.44,
+  "dataset" : "librispeech",
+  "id" : "8463-294828-0005",
+  "model" : "parakeet-ultra",
+  "rtfx" : 35.951458517520095,
+  "text" : "Conseil was my man's servant.",
+  "track" : "asr",
+  "wallSeconds" : 0.067869291
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.35,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00157657",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 6.784405415965717,
+  "text" : "TV, television viewers.",
+  "track" : "asr",
+  "wallSeconds" : 0.19898575
+}

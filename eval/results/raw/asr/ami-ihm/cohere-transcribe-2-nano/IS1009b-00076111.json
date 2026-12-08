@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.04,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00076111",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 8.854131426916153,
+  "text" : "So can you go to the next slide, please?",
+  "track" : "asr",
+  "wallSeconds" : 0.230400917
+}

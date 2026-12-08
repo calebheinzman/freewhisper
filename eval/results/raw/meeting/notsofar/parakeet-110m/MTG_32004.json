@@ -3,7 +3,7 @@
   "dataset" : "notsofar",
   "id" : "MTG_32004",
   "model" : "parakeet-110m",
-  "rtfx" : 84.12691609175242,
+  "rtfx" : 95.18743395782326,
   "segments" : [
     {
       "end" : 12,
@@ -12,9 +12,9 @@
       "text" : "So the meeting's topic is about whether we should be bringing personal weapons"
     },
     {
-      "end" : 13.84,
+      "end" : 14.08,
       "speaker" : "speaker_S1",
-      "start" : 13.36,
+      "start" : 13.6,
       "text" : "to work"
     },
     {
@@ -42,10 +42,10 @@
       "text" : "I think"
     },
     {
-      "end" : 27.04,
+      "end" : 27.84,
       "speaker" : "speaker_S1",
-      "start" : 25.52,
-      "text" : "everybody has a right"
+      "start" : 24.88,
+      "text" : "you know, everybody has a right to"
     },
     {
       "end" : 35.12,
@@ -72,10 +72,16 @@
       "text" : "Anybody have"
     },
     {
+      "end" : 39.839999999999996,
+      "speaker" : "speaker_S1",
+      "start" : 39.76,
+      "text" : "anything"
+    },
+    {
       "end" : 41.6,
       "speaker" : "speaker_S1",
-      "start" : 39.6,
-      "text" : "anything to offer?"
+      "start" : 40.800000000000004,
+      "text" : "to offer?"
     },
     {
       "end" : 41.92,
@@ -108,7 +114,7 @@
       "text" : "body"
     },
     {
-      "end" : 52.24,
+      "end" : 52.48,
       "speaker" : "speaker_S1",
       "start" : 50.72,
       "text" : "anybody should be able to have a weapon if"
@@ -140,7 +146,7 @@
     {
       "end" : 71.04,
       "speaker" : "speaker_S3",
-      "start" : 65.12,
+      "start" : 65.44,
       "text" : "proper companies where you have security in the office, there's no reason for someone to carry personal weapons"
     },
     {
@@ -156,16 +162,22 @@
       "text" : "Happened on the way to work."
     },
     {
-      "end" : 77.76,
+      "end" : 77.84,
       "speaker" : "speaker_S2",
       "start" : 77.36,
       "text" : "Exactly."
     },
     {
-      "end" : 78.88,
+      "end" : 78.4,
       "speaker" : "speaker_S2",
       "start" : 77.92,
-      "text" : "You take the subway"
+      "text" : "You take the"
+    },
+    {
+      "end" : 78.88,
+      "speaker" : "speaker_S3",
+      "start" : 78.4,
+      "text" : "subway"
     },
     {
       "end" : 81.12,
@@ -228,16 +240,10 @@
       "text" : "which has really comfortable having everyone carry these types of weapons"
     },
     {
-      "end" : 95.67999999999999,
-      "speaker" : "speaker_S2",
-      "start" : 94.8,
-      "text" : "If they if they"
-    },
-    {
       "end" : 97.03999999999999,
       "speaker" : "speaker_S2",
-      "start" : 96.48,
-      "text" : "If there is"
+      "start" : 94.8,
+      "text" : "if the if the, uh, If there is"
     },
     {
       "end" : 98.8,
@@ -264,16 +270,16 @@
       "text" : "Would you think it's a little excessive that everyone would have a weapon on them?"
     },
     {
-      "end" : 113.04,
+      "end" : 112.88,
       "speaker" : "speaker_S2",
       "start" : 111.84,
-      "text" : "Like truly feel"
+      "text" : "Like truly"
     },
     {
       "end" : 114,
       "speaker" : "speaker_S3",
-      "start" : 113.12,
-      "text" : "safe."
+      "start" : 112.96000000000001,
+      "text" : "feel safe."
     },
     {
       "end" : 116.08,
@@ -290,7 +296,7 @@
     {
       "end" : 120.56,
       "speaker" : "speaker_S1",
-      "start" : 116.8,
+      "start" : 116.96000000000001,
       "text" : "The crime that's been happening in the city for over the past six months."
     },
     {
@@ -312,28 +318,28 @@
       "text" : "to"
     },
     {
-      "end" : 130.16000000000003,
+      "end" : 129.04000000000002,
       "speaker" : "speaker_S1",
       "start" : 126.16,
-      "text" : "know that there might be somebody with a personal weapon when they see"
+      "text" : "know that there might be somebody with a personal weapon"
+    },
+    {
+      "end" : 130.32000000000002,
+      "speaker" : "speaker_S1",
+      "start" : 129.68,
+      "text" : "when they see"
     },
     {
       "end" : 132.24,
       "speaker" : "speaker_S1",
-      "start" : 131.52,
-      "text" : "Of course, of"
-    },
-    {
-      "end" : 142.64000000000001,
-      "speaker" : "speaker_S3",
-      "start" : 132.32,
-      "text" : "course, we can look at it from the standpoint of what it has been happening and the bad side of it, but also think in certain areas where crime is not so high and this regulation will be good"
+      "start" : 132.16,
+      "text" : "of"
     },
     {
       "end" : 146.88,
       "speaker" : "speaker_S3",
-      "start" : 143.44,
-      "text" : "to be standing for many places, not just the city we're living in"
+      "start" : 132.32,
+      "text" : "course, we can look at it from the standpoint of what it has been happening and the bad side of it, but also think in certain areas where crime is not so high and this regulation will be good to be standing for many places, not just the city we're living in"
     },
     {
       "end" : 153.60000000000002,
@@ -342,7 +348,7 @@
       "text" : "Would you feel comfortable walking into the office knowing that there's no potential danger around?"
     },
     {
-      "end" : 156.4,
+      "end" : 156.96,
       "speaker" : "speaker_S3",
       "start" : 153.68,
       "text" : "I know you carry the weapons for that one time that it's not."
@@ -366,25 +372,19 @@
       "text" : "You would have to"
     },
     {
-      "end" : 165.84,
-      "speaker" : "speaker_S2",
-      "start" : 161.68,
-      "text" : "have yeah, but you would have to have security at the entrance of the building asking you"
-    },
-    {
       "end" : 167.92000000000002,
       "speaker" : "speaker_S2",
-      "start" : 166.96,
-      "text" : "carrying a weapon?"
+      "start" : 161.68,
+      "text" : "have yeah, but you would have to have security at the entrance of the building asking you are you carrying a weapon?"
     },
     {
       "end" : 171.92000000000002,
       "speaker" : "speaker_S2",
-      "start" : 167.92000000000002,
+      "start" : 168.24,
       "text" : "And if you are, then you have the possibility not the opposite."
     },
     {
-      "end" : 182.16000000000003,
+      "end" : 182.56,
       "speaker" : "speaker_S2",
       "start" : 171.92000000000002,
       "text" : "You must leave your weapon at the entrance so that you don't go in the working environment with this because when you travel, that's when you want to, you know, really protect yourself."
@@ -402,28 +402,22 @@
       "text" : "not every workplace is like that."
     },
     {
-      "end" : 194.24,
-      "speaker" : "speaker_S1",
-      "start" : 192.32,
-      "text" : "There's workplaces that do not have to be"
-    },
-    {
       "end" : 198.08,
       "speaker" : "speaker_S1",
-      "start" : 194.96,
-      "text" : "when we're talking about our workplace in a particular bar office"
+      "start" : 192.32,
+      "text" : "There's workplaces that do not have to be We're when we're talking about our workplace in a particular bar office"
     },
     {
-      "end" : 206.16000000000003,
+      "end" : 206.88000000000002,
       "speaker" : "speaker_S1",
       "start" : 198.8,
-      "text" : "which is located downtown and not such a great area and people have been assaulted and we want to feel that everybody is"
+      "text" : "which is located downtown and not such a great area and people have been assaulted and we want to feel that everybody is okay."
     },
     {
       "end" : 208.00000000000003,
       "speaker" : "speaker_S1",
-      "start" : 207.20000000000002,
-      "text" : "limited to that"
+      "start" : 206.88,
+      "text" : "If we're limited to that"
     },
     {
       "end" : 210.48000000000002,
@@ -492,10 +486,16 @@
       "text" : "just to"
     },
     {
-      "end" : 234.88000000000002,
+      "end" : 231.76,
       "speaker" : "speaker_S1",
       "start" : 231.36,
-      "text" : "you know, if people thought that well, you know, having"
+      "text" : "you know,"
+    },
+    {
+      "end" : 234.88000000000002,
+      "speaker" : "speaker_S1",
+      "start" : 232.48000000000002,
+      "text" : "if people thought that well, you know, having"
     },
     {
       "end" : 237.28000000000003,
@@ -528,16 +528,10 @@
       "text" : "So where does it stop?"
     },
     {
-      "end" : 246.4,
-      "speaker" : "speaker_S3",
-      "start" : 241.6,
-      "text" : "You walk into the office with a collection of weapons and you're like, I'm going to admit all this to the security guard"
-    },
-    {
       "end" : 248.16000000000003,
       "speaker" : "speaker_S3",
-      "start" : 247.04,
-      "text" : "and then you take all of it."
+      "start" : 241.6,
+      "text" : "You walk into the office with a collection of weapons and you're like, I'm going to admit all this to the security guard and then you take all of it."
     },
     {
       "end" : 250.08,
@@ -552,10 +546,16 @@
       "text" : "Are we discussing the fact that do we think that about the law that should make or about how people feel about it and how"
     },
     {
-      "end" : 260.08,
+      "end" : 259.68,
       "speaker" : "speaker_S2",
-      "start" : 258.4,
-      "text" : "I think both it goes together."
+      "start" : 258.48,
+      "text" : "I think both it goes"
+    },
+    {
+      "end" : 260.08,
+      "speaker" : "speaker_S3",
+      "start" : 259.76,
+      "text" : "together."
     },
     {
       "end" : 260.8,
@@ -590,8 +590,8 @@
     {
       "end" : 282.15999999999997,
       "speaker" : "speaker_S1",
-      "start" : 270.4,
-      "text" : "access to a weapon that they can defend themselves with or at least show, you know, a potential threat that they have this weapon and maybe they'll leave them alone because they're not that easily to be bothered."
+      "start" : 270.32,
+      "text" : "access access to a weapon that they can defend themselves with or at least show, you know, a potential threat that they have this weapon and maybe they'll leave them alone because they're not that easily to be bothered."
     },
     {
       "end" : 282.48,
@@ -608,7 +608,7 @@
     {
       "end" : 284.48,
       "speaker" : "speaker_S1",
-      "start" : 284.40000000000003,
+      "start" : 284.32,
       "text" : "the"
     },
     {
@@ -632,8 +632,8 @@
     {
       "end" : 299.03999999999996,
       "speaker" : "speaker_S2",
-      "start" : 292.40000000000003,
-      "text" : "the the toothpaste and now it's locked to buy a toothpaste, you have to ask for them but a reason"
+      "start" : 292.96,
+      "text" : "the toothpaste and now it's locked to buy a toothpaste, you have to ask for them but a reason"
     },
     {
       "end" : 300.64,
@@ -672,16 +672,10 @@
       "text" : "Yeah, trying different than saying each subject."
     },
     {
-      "end" : 311.12,
-      "speaker" : "speaker_S1",
-      "start" : 307.68,
-      "text" : "If you take the toothpaste and you put it in somebody's mouth, that's gonna be a"
-    },
-    {
       "end" : 312.15999999999997,
       "speaker" : "speaker_S1",
-      "start" : 311.76,
-      "text" : "Yeah."
+      "start" : 307.68,
+      "text" : "If you take the toothpaste and you put it in somebody's mouth, that's gonna be a short yeah."
     },
     {
       "end" : 313.59999999999997,
@@ -696,13 +690,19 @@
       "text" : "Where do you stop a weapon and continues being something else?"
     },
     {
-      "end" : 320.8,
-      "speaker" : "speaker_S1",
-      "start" : 317.76,
-      "text" : "I don't think having a personal hand grenade for, you know, for"
+      "end" : 317.52,
+      "speaker" : "speaker_S3",
+      "start" : 317.44,
+      "text" : "I"
     },
     {
-      "end" : 323.28,
+      "end" : 320.8,
+      "speaker" : "speaker_S1",
+      "start" : 317.52,
+      "text" : "don't I don't think having a personal hand grenade for, you know, for"
+    },
+    {
+      "end" : 323.52,
       "speaker" : "speaker_S1",
       "start" : 321.76,
       "text" : "example, is a good idea because"
@@ -750,16 +750,16 @@
       "text" : "But that goes all the"
     },
     {
-      "end" : 348.16,
+      "end" : 348.00000000000006,
       "speaker" : "speaker_S3",
       "start" : 347.52,
-      "text" : "way back to"
+      "text" : "way back"
     },
     {
       "end" : 350.56,
       "speaker" : "speaker_S3",
       "start" : 348.8,
-      "text" : "gun regulations in general, right?"
+      "text" : "to gun regulations in general, right?"
     },
     {
       "end" : 352.24,
@@ -816,10 +816,16 @@
       "text" : "these kind of things were a big problem."
     },
     {
-      "end" : 376.00000000000006,
+      "end" : 373.59999999999997,
       "speaker" : "speaker_S1",
       "start" : 369.6,
-      "text" : "And you know, we take we can also go back to see how they handled that discussion back then and"
+      "text" : "And you know, we take we can also go back to see how they handled"
+    },
+    {
+      "end" : 376.00000000000006,
+      "speaker" : "speaker_S1",
+      "start" : 374.24,
+      "text" : "that discussion back then and"
     },
     {
       "end" : 377.03999999999996,
@@ -889,17 +895,17 @@
     {
       "end" : 50.37351608276367,
       "speaker" : "speaker_S2",
-      "start" : 47.385398864746094
+      "start" : 47.19864273071289
     },
     {
       "end" : 53.259761810302734,
       "speaker" : "speaker_S1",
-      "start" : 50.37351608276367
+      "start" : 49.62648391723633
     },
     {
       "end" : 59.847198486328125,
       "speaker" : "speaker_S3",
-      "start" : 53.259761810302734
+      "start" : 53.225807189941406
     },
     {
       "end" : 63.633277893066406,
@@ -919,11 +925,16 @@
     {
       "end" : 77.33446502685547,
       "speaker" : "speaker_S1",
-      "start" : 76.332763671875
+      "start" : 75.82343292236328
     },
     {
       "end" : 78.82852172851562,
       "speaker" : "speaker_S2",
+      "start" : 77.33446502685547
+    },
+    {
+      "end" : 79.0152816772461,
+      "speaker" : "speaker_S3",
       "start" : 77.33446502685547
     },
     {
@@ -937,9 +948,19 @@
       "start" : 81.06961059570312
     },
     {
+      "end" : 82.86927032470703,
+      "speaker" : "speaker_S2",
+      "start" : 81.12054443359375
+    },
+    {
       "end" : 95.94227600097656,
       "speaker" : "speaker_S2",
       "start" : 86.65534973144531
+    },
+    {
+      "end" : 91.6298828125,
+      "speaker" : "speaker_S3",
+      "start" : 90.59423065185547
     },
     {
       "end" : 97.3853988647461,
@@ -957,9 +978,19 @@
       "start" : 99.72835540771484
     },
     {
+      "end" : 113.2258071899414,
+      "speaker" : "speaker_S3",
+      "start" : 112.12223815917969
+    },
+    {
       "end" : 116.17996978759766,
       "speaker" : "speaker_S3",
       "start" : 113.48047637939453
+    },
+    {
+      "end" : 115.6706314086914,
+      "speaker" : "speaker_S1",
+      "start" : 114.00679016113281
     },
     {
       "end" : 120.83191680908203,
@@ -984,7 +1015,7 @@
     {
       "end" : 137.50424194335938,
       "speaker" : "speaker_S3",
-      "start" : 132.29202270507812
+      "start" : 129.49066162109375
     },
     {
       "end" : 146.8590850830078,
@@ -1004,7 +1035,7 @@
     {
       "end" : 165.9083251953125,
       "speaker" : "speaker_S2",
-      "start" : 161.6977996826172
+      "start" : 161.00169372558594
     },
     {
       "end" : 182.3769073486328,
@@ -1017,6 +1048,11 @@
       "start" : 182.5297088623047
     },
     {
+      "end" : 211.03565979003906,
+      "speaker" : "speaker_S3",
+      "start" : 206.57046508789062
+    },
+    {
       "end" : 213.63327026367188,
       "speaker" : "speaker_S3",
       "start" : 211.46009826660156
@@ -1024,12 +1060,17 @@
     {
       "end" : 219.42274475097656,
       "speaker" : "speaker_S1",
-      "start" : 213.63327026367188
+      "start" : 213.4635009765625
     },
     {
       "end" : 231.25636291503906,
       "speaker" : "speaker_S1",
       "start" : 219.60951232910156
+    },
+    {
+      "end" : 224.83871459960938,
+      "speaker" : "speaker_S2",
+      "start" : 222.92019653320312
     },
     {
       "end" : 239.3887939453125,
@@ -1039,7 +1080,7 @@
     {
       "end" : 250,
       "speaker" : "speaker_S3",
-      "start" : 239.3887939453125
+      "start" : 237.6740264892578
     },
     {
       "end" : 260,
@@ -1049,7 +1090,7 @@
     {
       "end" : 263.75213623046875,
       "speaker" : "speaker_S3",
-      "start" : 260
+      "start" : 259.2359924316406
     },
     {
       "end" : 284.6180114746094,
@@ -1057,9 +1098,14 @@
       "start" : 265.63665771484375
     },
     {
+      "end" : 283.2937316894531,
+      "speaker" : "speaker_S2",
+      "start" : 282.22412109375
+    },
+    {
       "end" : 286.0950622558594,
       "speaker" : "speaker_S2",
-      "start" : 284.6180114746094
+      "start" : 283.95587158203125
     },
     {
       "end" : 291.3582458496094,
@@ -1077,6 +1123,16 @@
       "start" : 295.7724914550781
     },
     {
+      "end" : 302.631591796875,
+      "speaker" : "speaker_S1",
+      "start" : 298.1494140625
+    },
+    {
+      "end" : 305.9931945800781,
+      "speaker" : "speaker_S1",
+      "start" : 303.4125671386719
+    },
+    {
       "end" : 311.443115234375,
       "speaker" : "speaker_S1",
       "start" : 307.5042419433594
@@ -1089,12 +1145,17 @@
     {
       "end" : 321.001708984375,
       "speaker" : "speaker_S1",
-      "start" : 317.5382080078125
+      "start" : 316.7572021484375
     },
     {
       "end" : 330,
       "speaker" : "speaker_S1",
       "start" : 321.222412109375
+    },
+    {
+      "end" : 324.17657470703125,
+      "speaker" : "speaker_S2",
+      "start" : 323.0050964355469
     },
     {
       "end" : 340.1358337402344,
@@ -1104,12 +1165,12 @@
     {
       "end" : 347.5212097167969,
       "speaker" : "speaker_S1",
-      "start" : 340.1358337402344
+      "start" : 339.779296875
     },
     {
       "end" : 360,
       "speaker" : "speaker_S3",
-      "start" : 347.5212097167969
+      "start" : 344.0068054199219
     },
     {
       "end" : 366.8081359863281,
@@ -1127,7 +1188,7 @@
       "start" : 375.9762268066406
     }
   ],
-  "text" : "So the meeting's topic is about whether we should be bringing personal weapons to work Of course, the situation with the crime in the neighborhood has gotten a little bit more dangerous. And I think everybody has a right to personal defense, but is it too much to expect people to be bringing weapons to work? And what type of weapons should they bring? Anybody have anything to offer? And the first thing, is it limited by age Is what do you limit the port of any body anybody should be able to have a weapon if we think that's a different discussion if someone should be able to have a weapon or not have a weapon but bring it to work. I personally think it's reasonable to bring something to work, especially like in proper companies where you have security in the office, there's no reason for someone to carry personal weapons God forbid something happens or something, there's security for that. Happened on the way to work. Exactly. You take the subway If you get on the subway and you get a packed you can only go on the way to yourself. Yeah. That's a good. That's a point. That's a point. Yeah. Oh, then you can do the way you can which has really comfortable having everyone carry these types of weapons If they if they If there is let's say, lockers or whatever, and when you walk into the building, if you have if you have a weapon, then you drop it in your own weapon with a locker and a thing. Would you think it's a little excessive that everyone would have a weapon on them? Like truly feel safe. Everyone carrying a weapon depends which town you live in. The crime that's been happening in the city for over the past six months. Yes. You know, so many people have been assaulted and to know that there might be somebody with a personal weapon when they see Of course, of course, we can look at it from the standpoint of what it has been happening and the bad side of it, but also think in certain areas where crime is not so high and this regulation will be good to be standing for many places, not just the city we're living in Would you feel comfortable walking into the office knowing that there's no potential danger around? I know you carry the weapons for that one time that it's not. Would you feel comfortable? You don't know what's going on in the next person next to your head? You would have to have yeah, but you would have to have security at the entrance of the building asking you carrying a weapon? And if you are, then you have the possibility not the opposite. You must leave your weapon at the entrance so that you don't go in the working environment with this because when you travel, that's when you want to, you know, really protect yourself. We can assume that when you're at the workplace that the security within the workplace is strong enough that not every workplace is like that. There's workplaces that do not have to be when we're talking about our workplace in a particular bar office which is located downtown and not such a great area and people have been assaulted and we want to feel that everybody is limited to that That's about these weapons are they gonna carry weapons like these? Are they? Well, see, that's the question. You know, let's take a look at, you know, we have the different types of handguns And I'm assuming we're talking about handguns some kind of background and not yeah a rifle would be a little bit more scary. You know, I also put this up just to you know, if people thought that well, you know, having a gun is a little bit too dangerous. You can also Where does it stop? There's so many things you can use as a weapon. So where does it stop? You walk into the office with a collection of weapons and you're like, I'm going to admit all this to the security guard and then you take all of it. I think it becomes like no. Are we discussing the fact that do we think that about the law that should make or about how people feel about it and how I think both it goes together. It goes together. Depends on the law, that's how people are going to feel about it. So but if people have you know, if people have some access to a weapon that they can defend themselves with or at least show, you know, a potential threat that they have this weapon and maybe they'll leave them alone because they're not that easily to be bothered. Yeah, just then the environment is changing. I don't remember any time where we had to lock in stores the the toothpaste and now it's locked to buy a toothpaste, you have to ask for them but a reason have changes. It's got a reason to carry shoplifting. Yeah, that's everybody differently. Yeah, trying different than saying each subject. If you take the toothpaste and you put it in somebody's mouth, that's gonna be a Yeah. That's yeah, so exactly. Where do you stop a weapon and continues being something else? I don't think having a personal hand grenade for, you know, for example, is a good idea because that causes, you know, a little more of a spreaded danger, you know, to a certain area. But also do we do we trust our fellow employees with with, you know, to, you know, to know how to handle weapons and not to not freak out and misandleaps. We have a special weapons training that goes on. You know, we have a group that goes all the way back But that goes all the way back to gun regulations in general, right? Who's going to be able to carry a gun? What are the regulations for it? Is it based on mental health? Certain people won't be able to carry it based on that. Are we in a state that has good gun regulation or not? Well, you know, we take a look at New York during the nineteen seventies and nineteen eighties when these kind of things were a big problem. And you know, we take we can also go back to see how they handled that discussion back then and how they 're doing it. Yeah, that's right",
+  "text" : "So the meeting's topic is about whether we should be bringing personal weapons to work Of course, the situation with the crime in the neighborhood has gotten a little bit more dangerous. And I think you know, everybody has a right to to personal defense, but is it too much to expect people to be bringing weapons to work? And what type of weapons should they bring? Anybody have anything to offer? And the first thing, is it limited by age Is what do you limit the port of any body anybody should be able to have a weapon if we think that's a different discussion if someone should be able to have a weapon or not have a weapon but bring it to work. I personally think it's reasonable to bring something to work, especially like in proper companies where you have security in the office, there's no reason for someone to carry personal weapons God forbid something happens or something, there's security for that. Happened on the way to work. Exactly. You take the subway If you get on the subway and you get a packed you can only go on the way to yourself. Yeah. That's a good. That's a point. That's a point. Yeah. Oh, then you can do the way you can which has really comfortable having everyone carry these types of weapons if the if the, uh, If there is let's say, lockers or whatever, and when you walk into the building, if you have if you have a weapon, then you drop it in your own weapon with a locker and a thing. Would you think it's a little excessive that everyone would have a weapon on them? Like truly feel safe. Everyone carrying a weapon depends which town you live in. The crime that's been happening in the city for over the past six months. Yes. You know, so many people have been assaulted and to know that there might be somebody with a personal weapon when they see of course, we can look at it from the standpoint of what it has been happening and the bad side of it, but also think in certain areas where crime is not so high and this regulation will be good to be standing for many places, not just the city we're living in Would you feel comfortable walking into the office knowing that there's no potential danger around? I know you carry the weapons for that one time that it's not. Would you feel comfortable? You don't know what's going on in the next person next to your head? You would have to have yeah, but you would have to have security at the entrance of the building asking you are you carrying a weapon? And if you are, then you have the possibility not the opposite. You must leave your weapon at the entrance so that you don't go in the working environment with this because when you travel, that's when you want to, you know, really protect yourself. We can assume that when you're at the workplace that the security within the workplace is strong enough that not every workplace is like that. There's workplaces that do not have to be We're when we're talking about our workplace in a particular bar office which is located downtown and not such a great area and people have been assaulted and we want to feel that everybody is okay. If we're limited to that That's about these weapons are they gonna carry weapons like these? Are they? Well, see, that's the question. You know, let's take a look at, you know, we have the different types of handguns And I'm assuming we're talking about handguns some kind of background and not yeah a rifle would be a little bit more scary. You know, I also put this up just to you know, if people thought that well, you know, having a gun is a little bit too dangerous. You can also Where does it stop? There's so many things you can use as a weapon. So where does it stop? You walk into the office with a collection of weapons and you're like, I'm going to admit all this to the security guard and then you take all of it. I think it becomes like no. Are we discussing the fact that do we think that about the law that should make or about how people feel about it and how I think both it goes together. It goes together. Depends on the law, that's how people are going to feel about it. So but if people have you know, if people have some access access to a weapon that they can defend themselves with or at least show, you know, a potential threat that they have this weapon and maybe they'll leave them alone because they're not that easily to be bothered. Yeah, just then the environment is changing. I don't remember any time where we had to lock in stores the toothpaste and now it's locked to buy a toothpaste, you have to ask for them but a reason have changes. It's got a reason to carry shoplifting. Yeah, that's everybody differently. Yeah, trying different than saying each subject. If you take the toothpaste and you put it in somebody's mouth, that's gonna be a short yeah. That's yeah, so exactly. Where do you stop a weapon and continues being something else? I don't I don't think having a personal hand grenade for, you know, for example, is a good idea because that causes, you know, a little more of a spreaded danger, you know, to a certain area. But also do we do we trust our fellow employees with with, you know, to, you know, to know how to handle weapons and not to not freak out and misandleaps. We have a special weapons training that goes on. You know, we have a group that goes all the way back But that goes all the way back to gun regulations in general, right? Who's going to be able to carry a gun? What are the regulations for it? Is it based on mental health? Certain people won't be able to carry it based on that. Are we in a state that has good gun regulation or not? Well, you know, we take a look at New York during the nineteen seventies and nineteen eighties when these kind of things were a big problem. And you know, we take we can also go back to see how they handled that discussion back then and how they 're doing it. Yeah, that's right",
   "track" : "meeting",
-  "wallSeconds" : 4.569317917
+  "wallSeconds" : 4.03837575
 }

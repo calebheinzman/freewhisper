@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "4446-2275-0030",
   "model" : "parakeet-v3",
-  "rtfx" : 23.438221588306522,
+  "rtfx" : 39.87357160223681,
   "text" : "Yes, Hilda, I know that, he said simply.",
   "track" : "asr",
-  "wallSeconds" : 0.113703166
+  "wallSeconds" : 0.06683625
 }

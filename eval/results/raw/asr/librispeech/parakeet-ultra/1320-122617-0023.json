@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.815,
+  "dataset" : "librispeech",
+  "id" : "1320-122617-0023",
+  "model" : "parakeet-ultra",
+  "rtfx" : 74.84667278382187,
+  "text" : "Uncas, who had already approached the door in readiness to lead the way, now recoiled and placed himself once more in the bottom of the lodge.",
+  "track" : "asr",
+  "wallSeconds" : 0.104413459
+}

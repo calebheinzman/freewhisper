@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 18.63,
+  "dataset" : "librispeech",
+  "id" : "1221-135767-0003",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.39993748024921,
+  "text" : "The period was hardly, if at all, earlier than that of our story, when a dispute concerning the right of property in a pig, not only caused a. Fierce and bitter contest in the legislative body of the colony, but resulted in an important modification of the framework itself of the legislature.",
+  "track" : "asr",
+  "wallSeconds" : 0.870563291
+}

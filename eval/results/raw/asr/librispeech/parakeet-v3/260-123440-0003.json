@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "260-123440-0003",
   "model" : "parakeet-v3",
-  "rtfx" : 30.24783608794653,
+  "rtfx" : 45.488718226891635,
   "text" : "Oh, won't she be savage if I've kept her waiting?",
   "track" : "asr",
-  "wallSeconds" : 0.118520875
+  "wallSeconds" : 0.07881075
 }

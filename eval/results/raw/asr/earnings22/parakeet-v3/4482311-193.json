@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-193",
   "model" : "parakeet-v3",
-  "rtfx" : 36.68546357267046,
+  "rtfx" : 53.35559718448919,
   "text" : "And then Q four, significant growth uh twenty two percent.",
   "track" : "asr",
-  "wallSeconds" : 0.111217417
+  "wallSeconds" : 0.07646925
 }

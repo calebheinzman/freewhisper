@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.2,
+  "dataset" : "librispeech",
+  "id" : "260-123440-0015",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.034801924488615,
+  "text" : "I wish I hadn't cried so much,\" said Alice as she swam about, trying to find her way out.",
+  "track" : "asr",
+  "wallSeconds" : 0.363960792
+}

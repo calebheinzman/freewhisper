@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.02,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00097292",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.295858810005075,
+  "text" : "um, right, okay, we've got half an hour before the next meeting, so we're all gonna go off and do our individual things, um,",
+  "track" : "asr",
+  "wallSeconds" : 0.430784292
+}

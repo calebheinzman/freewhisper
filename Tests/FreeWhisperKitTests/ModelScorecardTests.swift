@@ -53,7 +53,7 @@ struct ModelScorecardTests {
     @Test("the word comes from the bundled score for that job")
     func qualityLabels() {
         #expect(ModelScorecard.qualityLabel(for: "parakeet-v3", role: .dictation) == "Good")
-        #expect(ModelScorecard.qualityLabel(for: "parakeet-110m", role: .dictation) == "Poor")
+        #expect(ModelScorecard.qualityLabel(for: "whisper-large-v3", role: .dictation) == "Medium")
         #expect(ModelScorecard.qualityLabel(for: "a-model-that-does-not-exist", role: .dictation) == nil)
     }
 
@@ -77,13 +77,14 @@ struct ModelScorecardTests {
         #expect(ModelScorecard.quality(for: 0.62, role: .dictation) == .poor)
     }
 
-    /// Parakeet 110M crashes on short clips and runs on long ones, so it is
-    /// genuinely broken for one job and merely poor at the other. One badge per
-    /// model could not say that.
-    @Test("a model broken at one job is not condemned at the other")
-    func brokenAtOneJob() {
-        #expect(ModelScorecard.qualityLabel(for: "parakeet-110m", role: .dictation) == "Poor")
-        #expect(ModelScorecard.entry(for: "parakeet-110m", role: .meeting)?.accuracy ?? 0 > 0.25)
+    /// Cohere Transcribe 2.0 Nano is among the best at dictation and has no
+    /// word timings, which costs it the speaker half of a meeting score. One
+    /// badge per model would have to either oversell it for meetings or
+    /// undersell it for dictation.
+    @Test("a model good at one job is not oversold at the other")
+    func goodAtOneJob() {
+        #expect(ModelScorecard.qualityLabel(for: "cohere-transcribe-2-nano", role: .dictation) == "Good")
+        #expect(ModelScorecard.qualityLabel(for: "cohere-transcribe-2-nano", role: .meeting) == "Medium")
     }
 
     /// The picker must survive a model nobody has measured — which is every

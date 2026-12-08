@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00010687",
   "model" : "parakeet-v3",
-  "rtfx" : 56.14350050237416,
+  "rtfx" : 81.30926062369309,
   "text" : "It's being modified by the administrator. Okay. Let's do it read only.",
   "track" : "asr",
-  "wallSeconds" : 0.122543125
+  "wallSeconds" : 0.084615208
 }

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.1,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00137424",
+  "model" : "parakeet-ultra",
+  "rtfx" : 16.6599037554331,
+  "text" : "Think it has to be shockproof.",
+  "track" : "asr",
+  "wallSeconds" : 0.066026792
+}

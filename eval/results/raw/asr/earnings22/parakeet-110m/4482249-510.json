@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 9.279625,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482249-510",
   "model" : "parakeet-110m",
+  "rtfx" : 250.45489223621342,
+  "text" : "What would prevent you from gaining market shares from twenty twenty three to twenty twenty five?",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.037051083
 }

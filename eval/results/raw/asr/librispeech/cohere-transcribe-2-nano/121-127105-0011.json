@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.78,
+  "dataset" : "librispeech",
+  "id" : "121-127105-0011",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.027474085335207,
+  "text" : "She was the most agreeable woman I've ever known in her position. She would have been worthy of any whatever.",
+  "track" : "asr",
+  "wallSeconds" : 0.36063075
+}

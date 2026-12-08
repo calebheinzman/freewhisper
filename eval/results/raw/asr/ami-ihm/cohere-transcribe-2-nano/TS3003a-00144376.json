@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.14,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00144376",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 14.07779396425601,
+  "text" : "Okay, then I'll put the minutes from this meeting in the project folder,",
+  "track" : "asr",
+  "wallSeconds" : 0.294080167
+}

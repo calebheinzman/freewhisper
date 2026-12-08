@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.360125,
+  "dataset" : "earnings22",
+  "id" : "4482311-203",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 9.651994503562053,
+  "text" : "Well, you have, uh, several things, uh.",
+  "track" : "asr",
+  "wallSeconds" : 0.244522
+}

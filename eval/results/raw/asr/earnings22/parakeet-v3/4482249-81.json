@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482249-81",
   "model" : "parakeet-v3",
-  "rtfx" : 19.84931851496074,
+  "rtfx" : 31.701535396624635,
   "text" : "Thank you very much, Raina.",
   "track" : "asr",
-  "wallSeconds" : 0.102777458
+  "wallSeconds" : 0.064352167
 }

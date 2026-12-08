@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.99,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00086627",
+  "model" : "parakeet-ultra",
+  "rtfx" : 39.90217960651646,
+  "text" : "The you know just the shape, so it doesn't matter.",
+  "track" : "asr",
+  "wallSeconds" : 0.07493325
+}

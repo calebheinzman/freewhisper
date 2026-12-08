@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.3800625,
+  "dataset" : "earnings22",
+  "id" : "4482311-173",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.775628150290732,
+  "text" : "So I'll give you, uh, some details on the, uh, uh, remarkable financial performance that.",
+  "track" : "asr",
+  "wallSeconds" : 0.339805542
+}

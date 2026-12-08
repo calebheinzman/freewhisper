@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.71,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00101370",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 14.756154037852431,
+  "text" : "But good, but yeah, I mean, it doesn't have to be that, you know, but that was my main point. We do have to use metal. I don't know if using plastic does make it cheaper. I presume it would. Yeah, it would. Yeah, probably. Yeah.",
+  "track" : "asr",
+  "wallSeconds" : 0.725798875
+}

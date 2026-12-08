@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.56,
+  "dataset" : "librispeech",
+  "id" : "8230-279154-0021",
+  "model" : "parakeet-ultra",
+  "rtfx" : 68.0695637737102,
+  "text" : "Remembering has to be a present occurrence, in some way resembling or related to, what is remembered.",
+  "track" : "asr",
+  "wallSeconds" : 0.096372
+}

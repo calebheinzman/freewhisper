@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.23,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00110091",
+  "model" : "parakeet-ultra",
+  "rtfx" : 96.79567513148167,
+  "text" : "We're being haunted. And a haunted whiteboard So we've got the tool uh introduction.",
+  "track" : "asr",
+  "wallSeconds" : 0.0953555
+}

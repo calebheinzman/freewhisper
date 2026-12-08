@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.075,
+  "dataset" : "librispeech",
+  "id" : "121-127105-0022",
+  "model" : "parakeet-ultra",
+  "rtfx" : 63.25514727075852,
+  "text" : "Well, if I don't know who she was in love with, I know who he was.",
+  "track" : "asr",
+  "wallSeconds" : 0.080230625
+}

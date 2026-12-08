@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.3600625,
+  "dataset" : "earnings22",
+  "id" : "4482311-200",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 20.25027226117951,
+  "text" : "Well, it's not as, as spectacular, but the first country now is twenty United States with 26%, two points, two percentage point",
+  "track" : "asr",
+  "wallSeconds" : 0.412837042
+}

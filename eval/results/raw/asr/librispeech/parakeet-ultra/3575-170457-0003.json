@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.595,
+  "dataset" : "librispeech",
+  "id" : "3575-170457-0003",
+  "model" : "parakeet-ultra",
+  "rtfx" : 77.4498156806559,
+  "text" : "Surely it must be because we are in danger of loving each other too well, of losing sight of the creator and idolatry of the creature.",
+  "track" : "asr",
+  "wallSeconds" : 0.0980635
+}

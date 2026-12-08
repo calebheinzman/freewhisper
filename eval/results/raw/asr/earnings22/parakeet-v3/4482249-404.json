@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482249-404",
   "model" : "parakeet-v3",
-  "rtfx" : 53.779607283347076,
+  "rtfx" : 80.72342263559084,
   "text" : "in the lab domain this is around uh forty percent",
   "track" : "asr",
-  "wallSeconds" : 0.105989292
+  "wallSeconds" : 0.07061225
 }

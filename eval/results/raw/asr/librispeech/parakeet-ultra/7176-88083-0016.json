@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.92,
+  "dataset" : "librispeech",
+  "id" : "7176-88083-0016",
+  "model" : "parakeet-ultra",
+  "rtfx" : 51.145028238122535,
+  "text" : "Straightway the hawk glided from his perch and darted after him.",
+  "track" : "asr",
+  "wallSeconds" : 0.076644791
+}

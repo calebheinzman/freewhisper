@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 10.71,
   "dataset" : "ami-ihm",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "ES2004a-00101370",
   "model" : "parakeet-110m",
+  "rtfx" : 176.5120332257945,
+  "text" : "That good, but yeah. I mean, it doesn't have to be that that was my main point. We do have to use metal. I don't know if using plastic does make it cheaper. I assume it would. Yeah, it would probably",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.06067575
 }

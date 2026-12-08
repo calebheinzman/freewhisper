@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "121-127105-0014",
   "model" : "parakeet-v3",
-  "rtfx" : 18.63469513812292,
+  "rtfx" : 37.41318130253452,
   "text" : "You are acute.",
   "track" : "asr",
-  "wallSeconds" : 0.121010834
+  "wallSeconds" : 0.060272875
 }

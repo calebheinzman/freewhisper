@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-105",
   "model" : "parakeet-v3",
-  "rtfx" : 25.38896550839705,
+  "rtfx" : 34.98417820987805,
   "text" : "Uh Tiffany achieved the record years.",
   "track" : "asr",
-  "wallSeconds" : 0.107140541
+  "wallSeconds" : 0.077754792
 }

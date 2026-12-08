@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.49,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00016231",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 12.61344539102902,
+  "text" : "What we're thinking, how it's gonna go, and then the detailed design, how we're actually gonna put it into practice and make it work.",
+  "track" : "asr",
+  "wallSeconds" : 0.435249833
+}

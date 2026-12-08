@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.28,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00104855",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.03027314485047,
+  "text" : "Is it your cat or did you find him on the street?",
+  "track" : "asr",
+  "wallSeconds" : 0.251317167
+}

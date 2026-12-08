@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 9.8799375,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-221",
   "model" : "parakeet-110m",
+  "rtfx" : 239.35817250526642,
+  "text" : "So we were not back to the pre crisis levels, but we still below, but there's a steady improvement",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.041276792
 }

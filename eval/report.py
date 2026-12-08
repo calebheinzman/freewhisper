@@ -31,6 +31,8 @@ NAMES = {
     "whisper-large-v3": "Whisper large-v3",
     "distil-whisper-large-v3": "Distil-Whisper large-v3",
     "parakeet-110m": "Parakeet TDT-CTC 110M",
+    "parakeet-ultra": "Parakeet Ultra",
+    "cohere-transcribe-2-nano": "Cohere Transcribe 2.0 Nano",
     "mlx-community/Qwen3-4B-Instruct-2507-4bit": "Qwen3 4B Instruct",
     "mlx-community/Llama-3.2-3B-Instruct-4bit": "Llama 3.2 3B Instruct",
     "mlx-community/Qwen3-1.7B-4bit": "Qwen3 1.7B",

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.55,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00188725",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 7.197553307378368,
+  "text" : "Well now there's a real idea.",
+  "track" : "asr",
+  "wallSeconds" : 0.215350958
+}

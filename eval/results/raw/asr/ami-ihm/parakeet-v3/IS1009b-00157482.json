@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00157482",
   "model" : "parakeet-v3",
-  "rtfx" : 20.810338805950117,
+  "rtfx" : 33.51270554989058,
   "text" : "Yeah who has a T V.",
   "track" : "asr",
-  "wallSeconds" : 0.097547667
+  "wallSeconds" : 0.060574041
 }

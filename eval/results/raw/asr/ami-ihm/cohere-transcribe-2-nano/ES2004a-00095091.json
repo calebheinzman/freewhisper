@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.33,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00095091",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.22403074554394,
+  "text" : "It might, it might save a bit of space. Instead of looking bulky, it might look small. Yes, but it might have its cost implications.",
+  "track" : "asr",
+  "wallSeconds" : 0.433311833
+}

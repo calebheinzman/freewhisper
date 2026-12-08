@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.3,
+  "dataset" : "earnings22",
+  "id" : "4482311-210",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.200978847135026,
+  "text" : "And if you look at the quarters, quarter after quarter, we are looking at growth anywhere between 15 and thirty percent. Some volatility, but that calls for no special comment. So.",
+  "track" : "asr",
+  "wallSeconds" : 0.485826625
+}

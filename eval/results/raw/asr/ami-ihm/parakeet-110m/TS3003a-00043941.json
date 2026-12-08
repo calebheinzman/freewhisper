@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 10.06,
   "dataset" : "ami-ihm",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "TS3003a-00043941",
   "model" : "parakeet-110m",
+  "rtfx" : 191.64520992799152,
+  "text" : "Here's the simple toolbar. It's what I just said it's safe, print , move back or forward one page. You can switch between the different drawings.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.052492833
 }

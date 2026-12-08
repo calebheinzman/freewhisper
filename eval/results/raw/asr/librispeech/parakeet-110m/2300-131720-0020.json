@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 10.35,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "2300-131720-0020",
   "model" : "parakeet-110m",
+  "rtfx" : 170.14794009944234,
+  "text" : "it was specially suited for a trial plant also. In the early days, when a yield of six or eight lamps to the horsepower was considered subject for congratulation.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.060829417
 }

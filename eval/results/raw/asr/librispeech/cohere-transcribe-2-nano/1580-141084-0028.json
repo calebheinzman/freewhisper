@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.655,
+  "dataset" : "librispeech",
+  "id" : "1580-141084-0028",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 13.520208724727674,
+  "text" : "There was no man, sir.",
+  "track" : "asr",
+  "wallSeconds" : 0.196372708
+}

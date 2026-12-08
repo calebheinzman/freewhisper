@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-165",
   "model" : "parakeet-v3",
-  "rtfx" : 62.468093423686106,
+  "rtfx" : 90.76755707588143,
   "text" : "We look after them, uh we motivate them such that they want to remain with us and they have long term motivation.",
   "track" : "asr",
-  "wallSeconds" : 0.128386542
+  "wallSeconds" : 0.08835825
 }

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.11,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00122342",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 9.44145514749477,
+  "text" : "Maybe you have to just clap it down,",
+  "track" : "asr",
+  "wallSeconds" : 0.2234825
+}

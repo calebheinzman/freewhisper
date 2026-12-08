@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-275",
   "model" : "parakeet-v3",
-  "rtfx" : 28.855519976103633,
+  "rtfx" : 49.75172319970978,
   "text" : "And that was completed by Tag Hoyer and Hublow and indeed Zenith.",
   "track" : "asr",
-  "wallSeconds" : 0.133074625
+  "wallSeconds" : 0.077182
 }

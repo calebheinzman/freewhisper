@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.32,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00104568",
+  "model" : "parakeet-ultra",
+  "rtfx" : 20.717676641893142,
+  "text" : "Well, the most interesting too.",
+  "track" : "asr",
+  "wallSeconds" : 0.063713708
+}

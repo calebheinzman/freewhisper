@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.02,
+  "dataset" : "librispeech",
+  "id" : "1580-141084-0007",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.310846079036372,
+  "text" : "Tomorrow is the examination.",
+  "track" : "asr",
+  "wallSeconds" : 0.195910208
+}

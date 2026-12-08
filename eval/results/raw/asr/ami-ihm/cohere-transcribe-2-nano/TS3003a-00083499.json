@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.82,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00083499",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.76239818597938,
+  "text" : "It's a real Dutch sheep, yeah, for recognition, yeah, I see.",
+  "track" : "asr",
+  "wallSeconds" : 0.327658458
+}

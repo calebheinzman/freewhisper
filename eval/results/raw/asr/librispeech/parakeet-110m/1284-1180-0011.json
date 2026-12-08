@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 4.275,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "1284-1180-0011",
   "model" : "parakeet-110m",
+  "rtfx" : 115.12425124802769,
+  "text" : "I am, my dear, and all strangers are welcome to my home.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.037133792
 }

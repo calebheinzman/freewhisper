@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.31,
+  "dataset" : "librispeech",
+  "id" : "260-123288-0004",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.284508233719897,
+  "text" : "The air is heavy, the sea is calm.",
+  "track" : "asr",
+  "wallSeconds" : 0.223495458
+}

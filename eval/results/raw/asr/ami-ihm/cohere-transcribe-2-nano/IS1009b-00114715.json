@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.09,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00114715",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 12.184127790349589,
+  "text" : "So, um, we should visit this site and have a look at, uh, what's up there.",
+  "track" : "asr",
+  "wallSeconds" : 0.335682625
+}

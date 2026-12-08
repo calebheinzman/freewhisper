@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-128",
   "model" : "parakeet-v3",
-  "rtfx" : 25.83475052738205,
+  "rtfx" : 42.03758852976271,
   "text" : "There was the Diffie uh watch.",
   "track" : "asr",
-  "wallSeconds" : 0.107607
+  "wallSeconds" : 0.066131291
 }

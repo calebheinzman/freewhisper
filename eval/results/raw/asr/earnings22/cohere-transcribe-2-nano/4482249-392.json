@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.300125,
+  "dataset" : "earnings22",
+  "id" : "4482249-392",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.87807772285353,
+  "text" : "the least, uh, for, um, uh, contract manufacturing.",
+  "track" : "asr",
+  "wallSeconds" : 0.266631667
+}

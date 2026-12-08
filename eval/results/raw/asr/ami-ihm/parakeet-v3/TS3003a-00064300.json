@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00064300",
   "model" : "parakeet-v3",
-  "rtfx" : 71.13208386814736,
+  "rtfx" : 96.64221966256804,
   "text" : "Upside down. I think that's it because if you wanna do it like this then it will be uh stripe. But I don't know, just trying.",
   "track" : "asr",
-  "wallSeconds" : 0.143254625
+  "wallSeconds" : 0.105440459
 }

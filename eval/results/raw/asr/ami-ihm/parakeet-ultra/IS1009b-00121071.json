@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.84,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00121071",
+  "model" : "parakeet-ultra",
+  "rtfx" : 36.897312764813734,
+  "text" : "Would you want it full full screen? Yes. Okay.",
+  "track" : "asr",
+  "wallSeconds" : 0.076970375
+}

@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482249-1",
   "model" : "parakeet-v3",
-  "rtfx" : 62.38905686183143,
+  "rtfx" : 89.70485293418659,
   "text" : "Uh as always, uh I will run this call together with our CFO, Rainer Lehmann, who will walk you through the details of our financial results in a minute.",
   "track" : "asr",
-  "wallSeconds" : 0.166376333
+  "wallSeconds" : 0.1157135
 }

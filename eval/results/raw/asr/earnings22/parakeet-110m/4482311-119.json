@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 8.380125,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-119",
   "model" : "parakeet-110m",
+  "rtfx" : 206.47673866035208,
+  "text" : "Ublo continues to grow with several iconic watches including that with Murakami.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.040586291
 }

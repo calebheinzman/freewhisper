@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.2,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00049331",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.31442795280855,
+  "text" : "uh, machines, basically.",
+  "track" : "asr",
+  "wallSeconds" : 0.194442
+}

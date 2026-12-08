@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.67,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00085300",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.78677755479416,
+  "text" : "Now that's good from a marketing point of view. The fun, the fun shape. You say that won't add too much to the budget? To the shape is.",
+  "track" : "asr",
+  "wallSeconds" : 0.461494792
+}

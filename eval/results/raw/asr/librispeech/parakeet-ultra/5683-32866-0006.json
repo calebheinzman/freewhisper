@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.215,
+  "dataset" : "librispeech",
+  "id" : "5683-32866-0006",
+  "model" : "parakeet-ultra",
+  "rtfx" : 55.9308169101192,
+  "text" : "Yes, so they said, but that would, I think, have been worse.",
+  "track" : "asr",
+  "wallSeconds" : 0.075360959
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.08,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00121006",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 12.41915408447821,
+  "text" : "So just on a side note, why is it my laptop is only giving me a black screen?",
+  "track" : "asr",
+  "wallSeconds" : 0.328524791
+}

@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-184",
   "model" : "parakeet-v3",
-  "rtfx" : 44.1071155666976,
+  "rtfx" : 64.57864274933675,
   "text" : "So uh the uh that gives us a growth of forty four percent compared to twenty twenty.",
   "track" : "asr",
-  "wallSeconds" : 0.125148458
+  "wallSeconds" : 0.085476208
 }

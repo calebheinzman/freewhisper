@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.4,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00149375",
+  "model" : "parakeet-ultra",
+  "rtfx" : 21.552595067149802,
+  "text" : "Timer, yeah. Timer.",
+  "track" : "asr",
+  "wallSeconds" : 0.064957375
+}

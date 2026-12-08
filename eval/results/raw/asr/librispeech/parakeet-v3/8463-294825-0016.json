@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "8463-294825-0016",
   "model" : "parakeet-v3",
-  "rtfx" : 36.41245753575133,
+  "rtfx" : 57.14325263071573,
   "text" : "Milligram, roughly one twenty eight thousandth of an ounce.",
   "track" : "asr",
-  "wallSeconds" : 0.1228975
+  "wallSeconds" : 0.078311958
 }

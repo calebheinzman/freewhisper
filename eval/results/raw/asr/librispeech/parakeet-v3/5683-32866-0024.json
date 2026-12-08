@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "5683-32866-0024",
   "model" : "parakeet-v3",
-  "rtfx" : 51.146946266512956,
+  "rtfx" : 80.38652942982654,
   "text" : "I shan't trouble you about my train of thoughts or fancies, but I began to feel very like a gentleman in a ghost story, watching experimentally in a haunted chamber",
   "track" : "asr",
-  "wallSeconds" : 0.192680125
+  "wallSeconds" : 0.122595167
 }

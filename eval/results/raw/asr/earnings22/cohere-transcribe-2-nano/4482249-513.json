@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.939875,
+  "dataset" : "earnings22",
+  "id" : "4482249-513",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 14.401148245511886,
+  "text" : "Exactly, Hugo.",
+  "track" : "asr",
+  "wallSeconds" : 0.204141708
+}

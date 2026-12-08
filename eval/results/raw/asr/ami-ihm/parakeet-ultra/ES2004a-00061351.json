@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.31,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00061351",
+  "model" : "parakeet-ultra",
+  "rtfx" : 58.020993045315684,
+  "text" : "Yeah. Um, production costs at twelve fifty, so",
+  "track" : "asr",
+  "wallSeconds" : 0.074283458
+}

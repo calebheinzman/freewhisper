@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.6,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00045797",
+  "model" : "parakeet-ultra",
+  "rtfx" : 37.29340689716029,
+  "text" : "Oops, oh dear, what happened there?",
+  "track" : "asr",
+  "wallSeconds" : 0.069717417
+}

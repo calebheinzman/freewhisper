@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00149124",
   "model" : "parakeet-v3",
-  "rtfx" : 43.982464143911386,
+  "rtfx" : 62.52157149391921,
   "text" : "Later and use it. Okay, it's like a timer. Timer timer. It's little lock.",
   "track" : "asr",
-  "wallSeconds" : 0.125959291
+  "wallSeconds" : 0.088609417
 }

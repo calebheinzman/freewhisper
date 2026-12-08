@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482249-392",
   "model" : "parakeet-v3",
-  "rtfx" : 46.28229510025352,
+  "rtfx" : 72.89039708857865,
   "text" : "the least uh for um uh contract manufacturing.",
   "track" : "asr",
-  "wallSeconds" : 0.114517333
+  "wallSeconds" : 0.072713625
 }

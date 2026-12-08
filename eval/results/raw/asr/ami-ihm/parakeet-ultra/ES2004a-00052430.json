@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.32,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00052430",
+  "model" : "parakeet-ultra",
+  "rtfx" : 53.79928964513864,
+  "text" : "Are they? Eagle. Oh right, okay. I'm not good at gold.",
+  "track" : "asr",
+  "wallSeconds" : 0.080298458
+}

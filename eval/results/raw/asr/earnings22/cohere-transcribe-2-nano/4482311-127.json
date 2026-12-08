@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.7399375,
+  "dataset" : "earnings22",
+  "id" : "4482311-127",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 22.382691111847244,
+  "text" : "that this year launched several, um, uh, watches that met with considerable success.",
+  "track" : "asr",
+  "wallSeconds" : 0.30112275
+}

@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482249-324",
   "model" : "parakeet-v3",
-  "rtfx" : 23.39428530693087,
+  "rtfx" : 35.85898597762475,
   "text" : "Maybe max ten percent.",
   "track" : "asr",
-  "wallSeconds" : 0.097465042
+  "wallSeconds" : 0.063585875
 }

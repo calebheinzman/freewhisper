@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 2.61,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "6829-68771-0021",
   "model" : "parakeet-110m",
+  "rtfx" : 82.35939145560758,
+  "text" : "But it can't be, protested the girl.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.031690375
 }

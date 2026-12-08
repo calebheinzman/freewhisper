@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 5.54,
   "dataset" : "ami-ihm",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "IS1009b-00149124",
   "model" : "parakeet-110m",
+  "rtfx" : 152.11404753459647,
+  "text" : "later and use it like a timer timer here timer and then you can use it.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.036420042
 }

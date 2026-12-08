@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00044316",
   "model" : "parakeet-v3",
-  "rtfx" : 51.86530780549412,
+  "rtfx" : 70.14130133895183,
   "text" : "I'm I'm very impressed with your artistic skills. Mines are dreadful. Oops, this is now coming apart. Let me just put the top in.",
   "track" : "asr",
-  "wallSeconds" : 0.148268666
+  "wallSeconds" : 0.109635833
 }

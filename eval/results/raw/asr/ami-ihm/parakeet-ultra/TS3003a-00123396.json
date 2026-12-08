@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00123396",
+  "model" : "parakeet-ultra",
+  "rtfx" : 33.16275242554444,
+  "text" : "The sledge.",
+  "track" : "asr",
+  "wallSeconds" : 0.060308625
+}

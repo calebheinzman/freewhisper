@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 12.61,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4077-13751-0014",
   "model" : "parakeet-110m",
+  "rtfx" : 198.4270853317663,
+  "text" : "Making their way across the river, most of the refugees found shelter among the more hospitable people of Clay County, and afterward established themselves in Caldwell County, therein founding the city of far west.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.063549792
 }

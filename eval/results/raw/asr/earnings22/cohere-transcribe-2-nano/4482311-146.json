@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.4600625,
+  "dataset" : "earnings22",
+  "id" : "4482311-146",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.357661325649943,
+  "text" : "Got off to a good start. Nevertheless, we need to remain vigilant.",
+  "track" : "asr",
+  "wallSeconds" : 0.3024705
+}

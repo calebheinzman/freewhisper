@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 4.39,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "6829-68771-0035",
   "model" : "parakeet-110m",
+  "rtfx" : 122.86020688595356,
+  "text" : "Will you leave me alone in my own room or must I go away to escape you?",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.035731667
 }

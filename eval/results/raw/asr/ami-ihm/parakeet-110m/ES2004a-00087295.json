@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 10.29,
   "dataset" : "ami-ihm",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "ES2004a-00087295",
   "model" : "parakeet-110m",
+  "rtfx" : 204.81552142578354,
+  "text" : "I find it really confusing. I kept getting lost in the phone. I have not got a new one, but my friend got a new one and I was trying to do things with it. And I just kept getting lost.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.050240333
 }

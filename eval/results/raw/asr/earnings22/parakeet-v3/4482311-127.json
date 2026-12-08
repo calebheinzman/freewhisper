@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-127",
   "model" : "parakeet-v3",
-  "rtfx" : 53.735009656884664,
+  "rtfx" : 82.74130196094531,
   "text" : "that this year launched uh several um uh watches that met with considerable success.",
   "track" : "asr",
-  "wallSeconds" : 0.125429167
+  "wallSeconds" : 0.081457958
 }

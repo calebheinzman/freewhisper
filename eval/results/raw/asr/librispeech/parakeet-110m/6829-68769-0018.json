@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 7.11,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "6829-68769-0018",
   "model" : "parakeet-110m",
+  "rtfx" : 131.16215629035347,
+  "text" : "Mister Graf, said Kenneth, noticing the boy's face critically, as he stood where the light from the passage fell upon it.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.054207709
 }

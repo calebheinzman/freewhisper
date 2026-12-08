@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.645,
+  "dataset" : "librispeech",
+  "id" : "7176-88083-0023",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.952552978251138,
+  "text" : "He had a lot of line out, and the place was none too free for a long cast. But he was impatient to drop his flies again on the spot where the big fish was feeding.",
+  "track" : "asr",
+  "wallSeconds" : 0.508902416
+}

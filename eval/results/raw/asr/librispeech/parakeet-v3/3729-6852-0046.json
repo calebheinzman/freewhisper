@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "3729-6852-0046",
   "model" : "parakeet-v3",
-  "rtfx" : 57.816879754779,
+  "rtfx" : 88.65566724020542,
   "text" : "His housekeeper had the management of everything. She never allowed him to be in need of anything, and she gave no account of his money, which she kept altogether, because he never asked her to render any accounts",
   "track" : "asr",
-  "wallSeconds" : 0.218015916
+  "wallSeconds" : 0.142179292
 }

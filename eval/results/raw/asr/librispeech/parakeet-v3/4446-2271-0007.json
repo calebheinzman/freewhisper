@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "4446-2271-0007",
   "model" : "parakeet-v3",
-  "rtfx" : 19.936890248605902,
+  "rtfx" : 30.01908356026331,
   "text" : "She doesn't take up with anybody, you know.",
   "track" : "asr",
-  "wallSeconds" : 0.105332375
+  "wallSeconds" : 0.0699555
 }

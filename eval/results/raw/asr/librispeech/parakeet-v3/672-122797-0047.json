@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "672-122797-0047",
   "model" : "parakeet-v3",
-  "rtfx" : 32.036703405683674,
+  "rtfx" : 55.16040063869938,
   "text" : "How kind man is, after all",
   "track" : "asr",
-  "wallSeconds" : 0.103787208
+  "wallSeconds" : 0.06027875
 }

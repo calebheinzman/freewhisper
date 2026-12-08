@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 10.02,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-139",
   "model" : "parakeet-110m",
+  "rtfx" : 220.3353957708578,
+  "text" : "and is very good in terms of the current climate where even during the year twenty one, a number of stores were closed.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.045476125
 }

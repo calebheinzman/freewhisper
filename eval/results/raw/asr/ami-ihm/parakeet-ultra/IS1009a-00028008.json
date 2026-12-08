@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.43,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00028008",
+  "model" : "parakeet-ultra",
+  "rtfx" : 69.98001278043814,
+  "text" : "See if I remember how to draw a kitty cat or a rabbit or something.",
+  "track" : "asr",
+  "wallSeconds" : 0.077593584
+}

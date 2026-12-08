@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00052430",
   "model" : "parakeet-v3",
-  "rtfx" : 33.059790858712226,
+  "rtfx" : 50.28998755101625,
   "text" : "Yeah. Are they? Eagle. Oh right, okay. I'm not good at golf.",
   "track" : "asr",
-  "wallSeconds" : 0.130672333
+  "wallSeconds" : 0.085901791
 }

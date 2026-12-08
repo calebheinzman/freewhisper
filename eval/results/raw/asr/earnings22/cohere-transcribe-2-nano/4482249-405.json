@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.6199375,
+  "dataset" : "earnings22",
+  "id" : "4482249-405",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 16.28997100434075,
+  "text" : "And that means for the saturated group, in total, this number is just a little bit below 70%.",
+  "track" : "asr",
+  "wallSeconds" : 0.344993708
+}

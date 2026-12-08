@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00034799",
   "model" : "parakeet-v3",
-  "rtfx" : 17.428861448720653,
+  "rtfx" : 27.564878021256927,
   "text" : "I'm going to draw a snake.",
   "track" : "asr",
-  "wallSeconds" : 0.102703209
+  "wallSeconds" : 0.064937708
 }

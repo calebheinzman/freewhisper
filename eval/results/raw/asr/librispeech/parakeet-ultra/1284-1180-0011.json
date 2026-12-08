@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.275,
+  "dataset" : "librispeech",
+  "id" : "1284-1180-0011",
+  "model" : "parakeet-ultra",
+  "rtfx" : 55.78318283835274,
+  "text" : "I am, my dear, and all strangers are welcome to my home.",
+  "track" : "asr",
+  "wallSeconds" : 0.076636
+}

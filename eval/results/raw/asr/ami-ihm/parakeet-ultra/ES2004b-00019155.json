@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.77,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004b-00019155",
+  "model" : "parakeet-ultra",
+  "rtfx" : 26.916791483782657,
+  "text" : "Want to have to press alt F8?",
+  "track" : "asr",
+  "wallSeconds" : 0.065758209
+}

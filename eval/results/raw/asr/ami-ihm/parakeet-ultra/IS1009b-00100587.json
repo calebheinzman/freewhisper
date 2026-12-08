@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.01,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00100587",
+  "model" : "parakeet-ultra",
+  "rtfx" : 26.630305656156352,
+  "text" : "That's right, yeah, yeah, that's a good point, yeah.",
+  "track" : "asr",
+  "wallSeconds" : 0.075477917
+}

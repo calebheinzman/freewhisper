@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 3.735,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4446-2275-0010",
   "model" : "parakeet-110m",
+  "rtfx" : 104.62282463307011,
+  "text" : "Alexander leaned forward and warmed his hands before the blaze",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.035699667
 }

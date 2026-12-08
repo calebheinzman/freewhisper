@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.93,
+  "dataset" : "librispeech",
+  "id" : "7729-102255-0019",
+  "model" : "parakeet-ultra",
+  "rtfx" : 85.0973604809478,
+  "text" : "To embarrass this damaging exposure, Judge Lecomte issued a writ against the ex governor on a frivolous charge of contempt.",
+  "track" : "asr",
+  "wallSeconds" : 0.104938625
+}

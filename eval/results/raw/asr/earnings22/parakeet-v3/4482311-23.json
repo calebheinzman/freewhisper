@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-23",
   "model" : "parakeet-v3",
-  "rtfx" : 41.118177871132026,
+  "rtfx" : 65.161199142354,
   "text" : "As regards our commitment for the environment, I",
   "track" : "asr",
-  "wallSeconds" : 0.10652375
+  "wallSeconds" : 0.067218875
 }

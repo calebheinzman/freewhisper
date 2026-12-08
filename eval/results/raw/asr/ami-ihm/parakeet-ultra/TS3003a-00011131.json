@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.22,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00011131",
+  "model" : "parakeet-ultra",
+  "rtfx" : 34.24356006662872,
+  "text" : "Let's do it redoundly.",
+  "track" : "asr",
+  "wallSeconds" : 0.064829708
+}

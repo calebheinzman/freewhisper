@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.999875,
+  "dataset" : "earnings22",
+  "id" : "4482311-250",
+  "model" : "parakeet-ultra",
+  "rtfx" : 46.67643697259958,
+  "text" : "And here we are looking at two point three percentage points, so a remarkable performance.",
+  "track" : "asr",
+  "wallSeconds" : 0.085693666
+}

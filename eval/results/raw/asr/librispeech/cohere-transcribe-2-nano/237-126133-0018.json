@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.095,
+  "dataset" : "librispeech",
+  "id" : "237-126133-0018",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 12.23683582642403,
+  "text" : "Don't mind it, Polly,\" whispered Jasper. \"Twasn't her fault.\"",
+  "track" : "asr",
+  "wallSeconds" : 0.334645333
+}

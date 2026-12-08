@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.29,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00087295",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.59784437385833,
+  "text" : "I find it really confusing. I kept getting lost in the phone. I d I've not got a new one, but, um, my friend got a new one and I was trying to do things with it and I just kept getting lost but",
+  "track" : "asr",
+  "wallSeconds" : 0.584730708
+}

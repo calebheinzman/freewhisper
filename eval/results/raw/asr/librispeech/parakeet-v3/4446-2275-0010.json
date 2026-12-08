@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "4446-2275-0010",
   "model" : "parakeet-v3",
-  "rtfx" : 32.16288975168484,
+  "rtfx" : 50.651651464887806,
   "text" : "Alexander leaned forward and warmed his hands before the blaze.",
   "track" : "asr",
-  "wallSeconds" : 0.116127625
+  "wallSeconds" : 0.073738958
 }

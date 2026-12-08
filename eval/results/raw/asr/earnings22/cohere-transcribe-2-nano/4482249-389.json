@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.9400625,
+  "dataset" : "earnings22",
+  "id" : "4482249-389",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 20.871203279356887,
+  "text" : "Um, that is part of their, uh, agenda.",
+  "track" : "asr",
+  "wallSeconds" : 0.23669275
+}

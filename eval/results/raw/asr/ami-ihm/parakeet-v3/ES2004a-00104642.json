@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00104642",
   "model" : "parakeet-v3",
-  "rtfx" : 20.661148528573683,
+  "rtfx" : 32.538046611541525,
   "text" : "Do we go back to our room?",
   "track" : "asr",
-  "wallSeconds" : 0.099704041
+  "wallSeconds" : 0.0633105
 }

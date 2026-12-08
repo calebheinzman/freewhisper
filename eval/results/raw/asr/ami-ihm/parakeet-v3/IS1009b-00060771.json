@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00060771",
   "model" : "parakeet-v3",
-  "rtfx" : 61.967906941665525,
+  "rtfx" : 79.1255404192838,
   "text" : "Yeah, exactly. Uh so today I'm going to talk about the working design of the remote controller. Okay. Um can you go to the next s slide please?",
   "track" : "asr",
-  "wallSeconds" : 0.140879375
+  "wallSeconds" : 0.110331
 }

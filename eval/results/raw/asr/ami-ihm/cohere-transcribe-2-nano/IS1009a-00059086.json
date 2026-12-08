@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.17,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00059086",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.866288076844226,
+  "text" : "Whether a light or a...",
+  "track" : "asr",
+  "wallSeconds" : 0.199700209
+}

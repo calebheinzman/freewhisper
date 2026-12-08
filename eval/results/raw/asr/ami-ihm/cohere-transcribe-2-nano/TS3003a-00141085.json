@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.28,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00141085",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 6.034673451538034,
+  "text" : "How much is left in the battery?",
+  "track" : "asr",
+  "wallSeconds" : 0.212107583
+}

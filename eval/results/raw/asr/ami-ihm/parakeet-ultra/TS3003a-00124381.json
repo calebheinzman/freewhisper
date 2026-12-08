@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.68,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00124381",
+  "model" : "parakeet-ultra",
+  "rtfx" : 42.15269735975479,
+  "text" : "It's those laptops",
+  "track" : "asr",
+  "wallSeconds" : 0.063578375
+}

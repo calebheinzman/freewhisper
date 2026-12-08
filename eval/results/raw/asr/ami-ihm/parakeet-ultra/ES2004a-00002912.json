@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.36,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00002912",
+  "model" : "parakeet-ultra",
+  "rtfx" : 19.986235068427064,
+  "text" : "She's gonna answer me as well.",
+  "track" : "asr",
+  "wallSeconds" : 0.068046833
+}

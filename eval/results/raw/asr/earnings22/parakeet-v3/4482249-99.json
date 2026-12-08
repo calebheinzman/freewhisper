@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482249-99",
   "model" : "parakeet-v3",
-  "rtfx" : 58.02253376514858,
+  "rtfx" : 82.86000520840112,
   "text" : "We have set the target to reduce these emissions by ten percent every year. Uh",
   "track" : "asr",
-  "wallSeconds" : 0.114439375
+  "wallSeconds" : 0.080135917
 }

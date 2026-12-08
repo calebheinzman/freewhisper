@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.4,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00149375",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 5.564074617467783,
+  "text" : "Timer, yeah. Timer, mm-hmm.",
+  "track" : "asr",
+  "wallSeconds" : 0.251614167
+}

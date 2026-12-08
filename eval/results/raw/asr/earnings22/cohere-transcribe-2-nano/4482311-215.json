@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 9.8401875,
+  "dataset" : "earnings22",
+  "id" : "4482311-215",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.886852413907672,
+  "text" : "Asia, of course, is the record because we're looking at an overall growth of 30%. You can see this on the last bar for Asia, 31%, up 31%.",
+  "track" : "asr",
+  "wallSeconds" : 0.449593542
+}

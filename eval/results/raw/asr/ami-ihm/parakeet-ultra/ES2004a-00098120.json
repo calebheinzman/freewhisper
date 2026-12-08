@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.31,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00098120",
+  "model" : "parakeet-ultra",
+  "rtfx" : 79.32022623388482,
+  "text" : "I think that's probably about it and then we'll come back and lead again. Yeah. And I get to do another fantastic PowerPoint presentation.",
+  "track" : "asr",
+  "wallSeconds" : 0.104765208
+}

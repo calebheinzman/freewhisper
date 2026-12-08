@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.66,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00120107",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 6.655134868132251,
+  "text" : "Number two, no, no, I'm three,",
+  "track" : "asr",
+  "wallSeconds" : 0.249431459
+}

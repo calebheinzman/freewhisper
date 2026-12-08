@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.61,
+  "dataset" : "librispeech",
+  "id" : "2300-131720-0038",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.88846498080756,
+  "text" : "He felt he was up against it, and that perhaps another kind of a job would suit him better.",
+  "track" : "asr",
+  "wallSeconds" : 0.313609916
+}

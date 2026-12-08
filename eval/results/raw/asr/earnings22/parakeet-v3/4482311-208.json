@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-208",
   "model" : "parakeet-v3",
-  "rtfx" : 32.77569979261213,
+  "rtfx" : 48.598194278194626,
   "text" : "twenty five percent. So remarkable performance in uh the US.",
   "track" : "asr",
-  "wallSeconds" : 0.121433334
+  "wallSeconds" : 0.081897333
 }

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.98,
+  "dataset" : "librispeech",
+  "id" : "61-70970-0037",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.253174304180162,
+  "text" : "His tones rang pleasantly on Warrenton's ears, and forthwith a good fellowship was heralded between them.",
+  "track" : "asr",
+  "wallSeconds" : 0.392049542
+}

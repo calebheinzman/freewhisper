@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-229",
   "model" : "parakeet-v3",
-  "rtfx" : 61.42020608704732,
+  "rtfx" : 82.83290684125791,
   "text" : "Whereas Sephora back in twenty twenty one uh went back over its level, its performance of twenty nineteen.",
   "track" : "asr",
-  "wallSeconds" : 0.131229208
+  "wallSeconds" : 0.097305833
 }

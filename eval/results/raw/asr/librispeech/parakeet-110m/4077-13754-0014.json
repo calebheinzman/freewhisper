@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 10.97,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4077-13754-0014",
   "model" : "parakeet-110m",
+  "rtfx" : 211.53359445616152,
+  "text" : "The people contested these measures one by one in the courts, presenting in case after case, the different phases of the subject, and urging the unconstitutionality of the measure.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.051859375
 }

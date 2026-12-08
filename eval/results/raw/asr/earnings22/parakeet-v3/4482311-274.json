@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-274",
   "model" : "parakeet-v3",
-  "rtfx" : 45.11428301016243,
+  "rtfx" : 76.27525465088951,
   "text" : "So these uh brands did extremely well um in um twenty uh twenty",
   "track" : "asr",
-  "wallSeconds" : 0.1267905
+  "wallSeconds" : 0.074992375
 }

@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-257",
   "model" : "parakeet-v3",
-  "rtfx" : 34.71320781984173,
+  "rtfx" : 48.62243915619478,
   "text" : "Um and uh and of course a hundred percent compared to the previous year. Well",
   "track" : "asr",
-  "wallSeconds" : 0.123294209
+  "wallSeconds" : 0.088023916
 }

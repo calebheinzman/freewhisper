@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.655,
+  "dataset" : "librispeech",
+  "id" : "1580-141084-0028",
+  "model" : "parakeet-ultra",
+  "rtfx" : 41.87108324009198,
+  "text" : "There was no man, sir.",
+  "track" : "asr",
+  "wallSeconds" : 0.063408916
+}

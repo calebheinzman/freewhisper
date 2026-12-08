@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "672-122797-0003",
   "model" : "parakeet-v3",
-  "rtfx" : 39.42974581017947,
+  "rtfx" : 67.31971028481823,
   "text" : "But this was what the tree could not bear to hear.",
   "track" : "asr",
-  "wallSeconds" : 0.120721042
+  "wallSeconds" : 0.070707375
 }

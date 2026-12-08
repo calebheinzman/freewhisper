@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.31,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00057762",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 5.9028230940861155,
+  "text" : "I was thinking about a swordfish,",
+  "track" : "asr",
+  "wallSeconds" : 0.221927708
+}

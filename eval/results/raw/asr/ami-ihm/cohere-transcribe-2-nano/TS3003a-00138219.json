@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.72,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00138219",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 9.444176629893972,
+  "text" : "Yeah, should never not know, but I, I would, I mean, uh,",
+  "track" : "asr",
+  "wallSeconds" : 0.288008167
+}

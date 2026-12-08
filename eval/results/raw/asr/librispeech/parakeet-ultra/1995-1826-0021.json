@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.41,
+  "dataset" : "librispeech",
+  "id" : "1995-1826-0021",
+  "model" : "parakeet-ultra",
+  "rtfx" : 94.65263073506802,
+  "text" : "Don't know, well, of all things, inwardly commented Miss Taylor, literally born in cotton. And oh well, as much as to ask, what's the use? She turned again to go.",
+  "track" : "asr",
+  "wallSeconds" : 0.120546042
+}

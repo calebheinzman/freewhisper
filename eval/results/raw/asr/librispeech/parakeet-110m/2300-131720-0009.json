@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 9.605,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "2300-131720-0009",
   "model" : "parakeet-110m",
+  "rtfx" : 170.44975808379053,
+  "text" : "For some years it was not found feasible to operate motors on alternating current circuits, and that reason was often urged against it seriously.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.056350916
 }

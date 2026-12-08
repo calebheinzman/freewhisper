@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.62,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00103983",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 12.10114387309525,
+  "text" : "Mine is a bit more skinny,",
+  "track" : "asr",
+  "wallSeconds" : 0.216508458
+}

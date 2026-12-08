@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.66,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00027623",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 9.45012386625514,
+  "text" : "Okay, I'll see what I can do. Whether you see if we",
+  "track" : "asr",
+  "wallSeconds" : 0.281477792
+}

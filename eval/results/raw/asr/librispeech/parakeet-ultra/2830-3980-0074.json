@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.7,
+  "dataset" : "librispeech",
+  "id" : "2830-3980-0074",
+  "model" : "parakeet-ultra",
+  "rtfx" : 65.50698238350604,
+  "text" : "This attitude is universal and particularly developed in those who consider themselves better than others.",
+  "track" : "asr",
+  "wallSeconds" : 0.087013625
+}

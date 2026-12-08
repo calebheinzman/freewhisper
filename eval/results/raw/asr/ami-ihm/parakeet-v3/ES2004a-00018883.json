@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00018883",
   "model" : "parakeet-v3",
-  "rtfx" : 36.584196073445,
+  "rtfx" : 57.38214990510042,
   "text" : "Okay. I'll leave space for everyone else. Um",
   "track" : "asr",
-  "wallSeconds" : 0.11207025
+  "wallSeconds" : 0.071450791
 }

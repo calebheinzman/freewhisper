@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.64,
+  "dataset" : "librispeech",
+  "id" : "1089-134686-0012",
+  "model" : "parakeet-ultra",
+  "rtfx" : 79.57185692446912,
+  "text" : "Her eyes seemed to regard him with mild pity. Her holiness, a strange light glowing faintly upon her frail flesh, did not humiliate the sinner who approached her.",
+  "track" : "asr",
+  "wallSeconds" : 0.146282875
+}

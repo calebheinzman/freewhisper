@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.84,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00121071",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.92166962680884,
+  "text" : "Would you want it full full screen? Yes, okay.",
+  "track" : "asr",
+  "wallSeconds" : 0.238221666
+}

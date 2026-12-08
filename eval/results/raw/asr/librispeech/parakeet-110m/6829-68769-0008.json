@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 4.74,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "6829-68769-0008",
   "model" : "parakeet-110m",
+  "rtfx" : 103.64384197489011,
+  "text" : "Fairview was twelve miles away, but by ten o'clock they drew up at the county drail.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.045733542
 }

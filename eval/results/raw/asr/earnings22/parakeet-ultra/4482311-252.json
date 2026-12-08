@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.2999375,
+  "dataset" : "earnings22",
+  "id" : "4482311-252",
+  "model" : "parakeet-ultra",
+  "rtfx" : 99.22325934614953,
+  "text" : "Expenses last year, uh operating expenses were down fourteen compared with 2019, which was in itself a good performance, looking at a a at significant headwind.",
+  "track" : "asr",
+  "wallSeconds" : 0.113883958
+}

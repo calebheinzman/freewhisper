@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.14,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00100916",
+  "model" : "parakeet-ultra",
+  "rtfx" : 35.11314711212496,
+  "text" : "Sure, but but yeah.",
+  "track" : "asr",
+  "wallSeconds" : 0.060945833
+}

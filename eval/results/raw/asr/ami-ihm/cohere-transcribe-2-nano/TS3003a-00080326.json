@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.07,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00080326",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.821229888331125,
+  "text" : "Okay, this is my, um, hmm.",
+  "track" : "asr",
+  "wallSeconds" : 0.232342541
+}

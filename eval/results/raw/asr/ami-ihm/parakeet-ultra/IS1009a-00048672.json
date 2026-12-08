@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.54,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00048672",
+  "model" : "parakeet-ultra",
+  "rtfx" : 92.65550515016511,
+  "text" : "So it should be a multifunctional uh gadget that would um control all your household uh uh machines basically.",
+  "track" : "asr",
+  "wallSeconds" : 0.092169375
+}

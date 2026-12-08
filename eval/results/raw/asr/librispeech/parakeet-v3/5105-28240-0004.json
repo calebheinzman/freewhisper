@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "5105-28240-0004",
   "model" : "parakeet-v3",
-  "rtfx" : 49.70798808938757,
+  "rtfx" : 68.42812063344121,
   "text" : "If the count were on board, a strange fatality was bringing him to the presence of his rival",
   "track" : "asr",
-  "wallSeconds" : 0.121006708
+  "wallSeconds" : 0.087902458
 }

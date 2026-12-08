@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00100587",
   "model" : "parakeet-v3",
-  "rtfx" : 18.338830420561383,
+  "rtfx" : 26.949404624635818,
   "text" : "That's right, yeah. Yeah, that's a good point. Yeah.",
   "track" : "asr",
-  "wallSeconds" : 0.1096035
+  "wallSeconds" : 0.074584208
 }

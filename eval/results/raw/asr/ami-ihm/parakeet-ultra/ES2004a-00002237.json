@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.44,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00002237",
+  "model" : "parakeet-ultra",
+  "rtfx" : 22.384390916526087,
+  "text" : "Am I supposed to be standing up there?",
+  "track" : "asr",
+  "wallSeconds" : 0.064330542
+}

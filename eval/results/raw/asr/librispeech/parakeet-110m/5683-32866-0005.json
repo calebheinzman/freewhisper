@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 4.59,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "5683-32866-0005",
   "model" : "parakeet-110m",
+  "rtfx" : 110.30858478123163,
+  "text" : "and he made a little dip of his cane towards Brandon Hall, over his shoulder.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.041610542
 }

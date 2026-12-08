@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.29,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00006200",
+  "model" : "parakeet-ultra",
+  "rtfx" : 67.17918842079698,
+  "text" : "And uh misname and what your function is. So maybe we start with you.",
+  "track" : "asr",
+  "wallSeconds" : 0.078744625
+}

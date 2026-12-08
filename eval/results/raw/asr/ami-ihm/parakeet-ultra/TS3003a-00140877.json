@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.63,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00140877",
+  "model" : "parakeet-ultra",
+  "rtfx" : 25.22598302251105,
+  "text" : "So I can see battery status.",
+  "track" : "asr",
+  "wallSeconds" : 0.064615916
+}

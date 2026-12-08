@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.540125,
+  "dataset" : "earnings22",
+  "id" : "4482311-49",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.796065810913495,
+  "text" : "moving out of fashion and leather goods.",
+  "track" : "asr",
+  "wallSeconds" : 0.215336625
+}

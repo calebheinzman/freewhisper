@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.0800625,
+  "dataset" : "earnings22",
+  "id" : "4482311-147",
+  "model" : "parakeet-ultra",
+  "rtfx" : 30.01809329501812,
+  "text" : "Everyone's talking about inflation.",
+  "track" : "asr",
+  "wallSeconds" : 0.069293625
+}

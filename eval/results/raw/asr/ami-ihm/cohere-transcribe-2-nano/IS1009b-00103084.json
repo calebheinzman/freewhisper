@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.26,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00103084",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 11.617239940547126,
+  "text" : "Yeah, a lot of time there's not a clock on the screen, and you have to go somewhere. But you just want to look at the news for a minute. Yeah, that's, that's good. The clock is good. Okay.",
+  "track" : "asr",
+  "wallSeconds" : 0.624933292
+}

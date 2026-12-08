@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 11.320125,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-264",
   "model" : "parakeet-110m",
+  "rtfx" : 221.98391026615226,
+  "text" : "Income tax well they were up, but the tax rate was slightly down to about twenty six percent. So that was a positive effect.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.05099525
 }

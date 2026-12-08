@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-102",
   "model" : "parakeet-v3",
-  "rtfx" : 22.537583528900583,
+  "rtfx" : 34.82752391185611,
   "text" : "Moving on to watches and jewelry what",
   "track" : "asr",
-  "wallSeconds" : 0.10471675
+  "wallSeconds" : 0.067764292
 }

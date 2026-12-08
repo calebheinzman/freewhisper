@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 8.06,
+  "dataset" : "librispeech",
+  "id" : "4992-23283-0004",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.78776434492188,
+  "text" : "And yet, you must own her behavior has warranted them. Has it not been in this particular incoherent and unaccountable?",
+  "track" : "asr",
+  "wallSeconds" : 0.407322417
+}

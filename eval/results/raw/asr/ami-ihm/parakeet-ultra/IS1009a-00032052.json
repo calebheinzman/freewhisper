@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.97,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00032052",
+  "model" : "parakeet-ultra",
+  "rtfx" : 78.22605309158452,
+  "text" : "And your front scene, right? Would you like like just to see um how it feels so that you have a little idea?",
+  "track" : "asr",
+  "wallSeconds" : 0.08910075
+}

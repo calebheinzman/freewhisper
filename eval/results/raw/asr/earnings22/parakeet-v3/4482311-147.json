@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-147",
   "model" : "parakeet-v3",
-  "rtfx" : 19.86469170705174,
+  "rtfx" : 30.84155626561492,
   "text" : "Everyone's talking about inflation.",
   "track" : "asr",
-  "wallSeconds" : 0.104711542
+  "wallSeconds" : 0.0674435
 }

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.97,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00050378",
+  "model" : "parakeet-ultra",
+  "rtfx" : 38.57313981617678,
+  "text" : "Well, who knows, if we get a really good designer maybe we can do that.",
+  "track" : "asr",
+  "wallSeconds" : 0.076996584
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 20.755,
+  "dataset" : "librispeech",
+  "id" : "1188-133604-0008",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 22.595498428890522,
+  "text" : "For believe me, the final philosophy of art can only ratify their opinion that the beauty of a cock robin is to be red, and of a grass plot to be green. And the best skill of art is in instantly seizing on the manifold deliciousness of light, which you can only seize by precision of instantaneous touch.",
+  "track" : "asr",
+  "wallSeconds" : 0.918545792
+}

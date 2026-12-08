@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.52,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00004717",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 31.544992746376785,
+  "text" : "Um, I take it you all have received instructions as to what you were supposed to do. Yes. And, um.",
+  "track" : "asr",
+  "wallSeconds" : 0.365192666
+}

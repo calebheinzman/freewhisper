@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00058385",
   "model" : "parakeet-v3",
-  "rtfx" : 30.21152633078628,
+  "rtfx" : 44.09721511885726,
   "text" : "Yeah, about seventeen seventeen. Seventeen pounds. Okay. That's expensive.",
   "track" : "asr",
-  "wallSeconds" : 0.136702792
+  "wallSeconds" : 0.093656708
 }

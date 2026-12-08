@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.29,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00038308",
+  "model" : "parakeet-ultra",
+  "rtfx" : 23.141919164738173,
+  "text" : "Um and the",
+  "track" : "asr",
+  "wallSeconds" : 0.055743
+}

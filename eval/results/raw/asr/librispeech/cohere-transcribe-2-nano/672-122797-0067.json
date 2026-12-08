@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 13.035,
+  "dataset" : "librispeech",
+  "id" : "672-122797-0067",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.375892383591335,
+  "text" : "The trunks were moved. The tree was pulled out and thrown, rather hard. It is true, down on the floor. But a man drew him towards the stairs, where the daylight shone.",
+  "track" : "asr",
+  "wallSeconds" : 0.672743208
+}

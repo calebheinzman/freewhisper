@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 4.84,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "2830-3980-0008",
   "model" : "parakeet-110m",
+  "rtfx" : 126.56241828356258,
+  "text" : "Paul takes pride in his ministry, not to his own praise but to the praise of God,",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.038242
 }

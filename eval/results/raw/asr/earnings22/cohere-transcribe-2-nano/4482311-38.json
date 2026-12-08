@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.7000625,
+  "dataset" : "earnings22",
+  "id" : "4482311-38",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 25.051905719013977,
+  "text" : "I'd also mention the first integration of Armand Brignac, uh, 50% of which was acquired, uh, by the group in partnership with Jay Z.",
+  "track" : "asr",
+  "wallSeconds" : 0.467032833
+}

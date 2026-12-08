@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00076472",
   "model" : "parakeet-v3",
-  "rtfx" : 80.46653392912962,
+  "rtfx" : 120.67018739220474,
   "text" : "So um we have well we have a twine two two two three minutes. Um any questions at this point or uh suggestions?",
   "track" : "asr",
-  "wallSeconds" : 0.139561125
+  "wallSeconds" : 0.093063583
 }

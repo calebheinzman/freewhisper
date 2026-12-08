@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.68,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00002515",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 6.922614543774463,
+  "text" : "So we've got both of these clipped on,",
+  "track" : "asr",
+  "wallSeconds" : 0.242682875
+}

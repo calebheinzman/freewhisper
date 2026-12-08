@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.980125,
+  "dataset" : "earnings22",
+  "id" : "4482311-243",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 14.118537966332466,
+  "text" : "So, uh, growth, uh, picked up mostly in Q4. That's the retail, uh, business of Bulgaria, fine performance.",
+  "track" : "asr",
+  "wallSeconds" : 0.423565458
+}

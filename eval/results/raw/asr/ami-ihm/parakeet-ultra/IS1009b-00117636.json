@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.89,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00117636",
+  "model" : "parakeet-ultra",
+  "rtfx" : 39.9402968572929,
+  "text" : "Uh it's actually there in uh there on the screen.",
+  "track" : "asr",
+  "wallSeconds" : 0.072358
+}

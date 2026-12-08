@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.56,
+  "dataset" : "earnings22",
+  "id" : "4482311-190",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.24579101716488,
+  "text" : "But, uh, in, uh, Q, uh, three and four, the situation had normalized, and yet compared with that, uh, we are 24% up, which is quite significant.",
+  "track" : "asr",
+  "wallSeconds" : 0.497039625
+}

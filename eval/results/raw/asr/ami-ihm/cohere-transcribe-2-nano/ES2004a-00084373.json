@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.85,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00084373",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 13.553709168637328,
+  "text" : "You know how we tackle that? Well, it just needs to be as long as it's sort of self intuitive and you can can work out.",
+  "track" : "asr",
+  "wallSeconds" : 0.431616167
+}

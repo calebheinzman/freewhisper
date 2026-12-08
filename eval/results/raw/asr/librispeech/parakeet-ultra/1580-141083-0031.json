@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.25,
+  "dataset" : "librispeech",
+  "id" : "1580-141083-0031",
+  "model" : "parakeet-ultra",
+  "rtfx" : 67.28168079585552,
+  "text" : "Holmes held out a small chip with the letters N, N and a space of clear wood after them. You see?",
+  "track" : "asr",
+  "wallSeconds" : 0.092893042
+}

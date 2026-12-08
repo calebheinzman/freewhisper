@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.0400625,
+  "dataset" : "earnings22",
+  "id" : "4482249-81",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 9.823266834935998,
+  "text" : "Thank you very much, Rainer.",
+  "track" : "asr",
+  "wallSeconds" : 0.207676584
+}

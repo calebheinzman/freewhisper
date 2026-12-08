@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00058494",
   "model" : "parakeet-v3",
-  "rtfx" : 56.5274611330887,
+  "rtfx" : 83.22965834296286,
   "text" : "Well now we've got another function, we've got the eraser And then you can undo",
   "track" : "asr",
-  "wallSeconds" : 0.124364333
+  "wallSeconds" : 0.084465083
 }

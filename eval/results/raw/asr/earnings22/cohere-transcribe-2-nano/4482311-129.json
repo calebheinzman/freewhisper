@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.3,
+  "dataset" : "earnings22",
+  "id" : "4482311-129",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 25.86170101853397,
+  "text" : "This year they launched the Chronomaster Sport that received the Chronograph Watch Prize at the Grand Prix of Geneva.",
+  "track" : "asr",
+  "wallSeconds" : 0.398272333
+}

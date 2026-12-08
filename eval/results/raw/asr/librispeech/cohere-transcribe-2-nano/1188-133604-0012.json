@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 14.65,
+  "dataset" : "librispeech",
+  "id" : "1188-133604-0012",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 20.376886639080315,
+  "text" : "It may be that a great colorless will use his utmost force of color, as a singer his full power of voice, but. Loud or low, the virtue is in both cases always in refinement, never in loudness.",
+  "track" : "asr",
+  "wallSeconds" : 0.718951833
+}

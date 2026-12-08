@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.760125,
+  "dataset" : "earnings22",
+  "id" : "4482311-254",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 20.611328567616813,
+  "text" : "But over two years, expenses not including currency and, uh, scope are 5%.",
+  "track" : "asr",
+  "wallSeconds" : 0.327981041
+}

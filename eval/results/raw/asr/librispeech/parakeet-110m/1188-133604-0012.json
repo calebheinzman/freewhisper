@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 14.65,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "1188-133604-0012",
   "model" : "parakeet-110m",
+  "rtfx" : 244.7193244744381,
+  "text" : "It may be that a great colorless will use his utmost force of color as a singer his full power of voice , but loud or low the virtue is in both cases always in refinement, never in loudness",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.0598645
 }

@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00179007",
   "model" : "parakeet-v3",
-  "rtfx" : 26.01055855822486,
+  "rtfx" : 40.408152001964346,
   "text" : "What about the electronics? That's not really gonna change much, is it?",
   "track" : "asr",
-  "wallSeconds" : 0.121489125
+  "wallSeconds" : 0.078202042
 }

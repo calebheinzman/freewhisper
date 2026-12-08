@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.97,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00032052",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 18.490808245750173,
+  "text" : "And your front scene, right? Would you like like just to see, um, how it feels so that you have a little idea?",
+  "track" : "asr",
+  "wallSeconds" : 0.376944042
+}

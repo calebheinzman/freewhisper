@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.52,
+  "dataset" : "earnings22",
+  "id" : "4482311-156",
+  "model" : "parakeet-ultra",
+  "rtfx" : 65.05281858719302,
+  "text" : "So I am not forecasting an economic crisis. I do not expect such an economic crisis.",
+  "track" : "asr",
+  "wallSeconds" : 0.084854125
+}

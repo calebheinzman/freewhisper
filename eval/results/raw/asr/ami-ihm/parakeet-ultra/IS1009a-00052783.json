@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.22,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00052783",
+  "model" : "parakeet-ultra",
+  "rtfx" : 69.21569966941945,
+  "text" : "So maybe should different colors or materials or, you know.",
+  "track" : "asr",
+  "wallSeconds" : 0.075416416
+}

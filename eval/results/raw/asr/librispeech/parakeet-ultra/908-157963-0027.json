@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.225,
+  "dataset" : "librispeech",
+  "id" : "908-157963-0027",
+  "model" : "parakeet-ultra",
+  "rtfx" : 68.67940028753337,
+  "text" : "and lay me down in thy cold bed, And leave my shining lot.",
+  "track" : "asr",
+  "wallSeconds" : 0.076078125
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.4600625,
+  "dataset" : "earnings22",
+  "id" : "4482311-107",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.720614709990347,
+  "text" : "The, uh, renovation work was, um, started before we acquired it, and that flagship is set to renew, uh, to reopen at the end of the year.",
+  "track" : "asr",
+  "wallSeconds" : 0.481573042
+}

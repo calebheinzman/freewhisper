@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.5199375,
+  "dataset" : "earnings22",
+  "id" : "4482311-184",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 17.36730077287503,
+  "text" : "So, uh, the, uh, that gives us a growth of 44% compared to twenty twenty.",
+  "track" : "asr",
+  "wallSeconds" : 0.317835084
+}

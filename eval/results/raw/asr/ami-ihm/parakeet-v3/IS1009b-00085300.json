@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00085300",
   "model" : "parakeet-v3",
-  "rtfx" : 62.47213477984787,
+  "rtfx" : 94.48638693101785,
   "text" : "Now that's good from a marketing point of view. The fun the fun shape. I don't think",
   "track" : "asr",
-  "wallSeconds" : 0.138781875
+  "wallSeconds" : 0.09175925
 }

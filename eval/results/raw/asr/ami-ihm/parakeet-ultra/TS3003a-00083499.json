@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.82,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00083499",
+  "model" : "parakeet-ultra",
+  "rtfx" : 70.83803710476909,
+  "text" : "It's a real Dutch sheep for recognition. Yeah, I see.",
+  "track" : "asr",
+  "wallSeconds" : 0.08215925
+}

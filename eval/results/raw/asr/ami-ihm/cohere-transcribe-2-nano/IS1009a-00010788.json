@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.29,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00010788",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.293813319883586,
+  "text" : "Very good. And as you already know, I'm Betsy. I'm the project manager for today. So why don't we look at the presentation to see what we really are supposed to do?",
+  "track" : "asr",
+  "wallSeconds" : 0.533331583
+}

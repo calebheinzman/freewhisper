@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00037143",
   "model" : "parakeet-v3",
-  "rtfx" : 34.601055034573626,
+  "rtfx" : 54.913983504465314,
   "text" : "And also my drawing skill isn't that great.",
   "track" : "asr",
-  "wallSeconds" : 0.111557292
+  "wallSeconds" : 0.07029175
 }

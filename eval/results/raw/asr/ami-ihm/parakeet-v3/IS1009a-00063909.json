@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00063909",
   "model" : "parakeet-v3",
-  "rtfx" : 20.893402469989024,
+  "rtfx" : 33.95812617173222,
   "text" : "So the light sensor would activate the signal.",
   "track" : "asr",
-  "wallSeconds" : 0.103381917
+  "wallSeconds" : 0.06360775
 }

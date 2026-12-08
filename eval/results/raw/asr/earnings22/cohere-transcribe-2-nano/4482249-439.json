@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.439875,
+  "dataset" : "earnings22",
+  "id" : "4482249-439",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 25.441497452221633,
+  "text" : "Um, we were touching upon, uh, our view regarding, uh, Corona related business, particularly vaccine manufacturing, already three months ago.",
+  "track" : "asr",
+  "wallSeconds" : 0.410348291
+}

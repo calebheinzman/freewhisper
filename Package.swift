@@ -1,4 +1,4 @@
-// swift-tools-version: 6.0
+// swift-tools-version: 6.2
 import PackageDescription
 
 // Swift 5 language mode on purpose: this package is built around CoreAudio C
@@ -26,9 +26,19 @@ let package = Package(
         .package(url: "https://github.com/sindresorhus/KeyboardShortcuts", from: "2.2.0"),
         // Whisper + pyannote diarization, MIT. Formerly argmaxinc/WhisperKit.
         .package(url: "https://github.com/argmaxinc/argmax-oss-swift.git", from: "1.0.0"),
-        // Parakeet ASR + diarization. Exposes speaker embeddings, which is what
-        // cross-meeting speaker memory will need.
-        .package(url: "https://github.com/FluidInference/FluidAudio.git", from: "0.15.0"),
+        // Parakeet + Cohere ASR and diarization. Exposes speaker embeddings,
+        // which is what cross-meeting speaker memory will need.
+        //
+        // Traits narrowed to what the app uses. The defaults also link TTS and
+        // `NemoTextProcessing`, a prebuilt Rust static library for spoken-form
+        // normalisation that nothing here calls. Traits on a dependency are
+        // why the tools version is 6.2: 6.1 parses them but still links the
+        // trait-gated binary.
+        .package(
+            url: "https://github.com/FluidInference/FluidAudio.git",
+            from: "0.18.6",
+            traits: ["Diarizer"]
+        ),
         // On-device summarization, so the app works without the user first
         // installing Ollama. Pinned exactly: the loader API here is young and
         // still moving between releases.

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.84,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00058082",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 10.972263936464502,
+  "text" : "And you are number three. Number two. Number two.",
+  "track" : "asr",
+  "wallSeconds" : 0.258834459
+}

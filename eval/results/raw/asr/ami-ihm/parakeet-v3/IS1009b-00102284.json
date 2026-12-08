@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00102284",
   "model" : "parakeet-v3",
-  "rtfx" : 22.334790986878055,
+  "rtfx" : 34.8416571118755,
   "text" : "Mm. Because the clock could be really friendly.",
   "track" : "asr",
-  "wallSeconds" : 0.109694333
+  "wallSeconds" : 0.070318125
 }

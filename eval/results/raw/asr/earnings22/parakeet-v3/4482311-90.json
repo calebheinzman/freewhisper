@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-90",
   "model" : "parakeet-v3",
-  "rtfx" : 41.771712546339444,
+  "rtfx" : 65.90372799126055,
   "text" : "Strong growth of uh perfume and skin.",
   "track" : "asr",
-  "wallSeconds" : 0.113475417
+  "wallSeconds" : 0.071924042
 }

@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482249-483",
   "model" : "parakeet-v3",
-  "rtfx" : 39.681797902911846,
-  "text" : "",
+  "rtfx" : 30.874112947006157,
+  "text" : "And that might also include further acquisitions.",
   "track" : "asr",
-  "wallSeconds" : 0.10030575
+  "wallSeconds" : 0.128920708
 }

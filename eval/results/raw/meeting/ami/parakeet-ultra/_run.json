@@ -1,0 +1,14 @@
+{
+  "dataset" : "ami",
+  "failureCount" : 0,
+  "host" : {
+    "chip" : "Apple M1 Max",
+    "memoryGB" : 32,
+    "os" : "macOS 26.6.2"
+  },
+  "itemCount" : 2,
+  "model" : "parakeet-ultra",
+  "modelLoadSeconds" : 8.366281708,
+  "totalWallSeconds" : 38.340722458,
+  "track" : "meeting"
+}

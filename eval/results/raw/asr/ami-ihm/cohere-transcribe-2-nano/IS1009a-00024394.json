@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.51,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00024394",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 7.633746975412131,
+  "text" : "I can't write this thing.",
+  "track" : "asr",
+  "wallSeconds" : 0.197805875
+}

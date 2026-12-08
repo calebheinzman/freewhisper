@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.0801875,
+  "dataset" : "earnings22",
+  "id" : "4482311-253",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 15.703580372030729,
+  "text" : "And here they were up, well, expenses were up 20%, which stands to reason because, of course, business, uh, grew.",
+  "track" : "asr",
+  "wallSeconds" : 0.387184792
+}

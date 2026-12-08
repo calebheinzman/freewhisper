@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.2400625,
+  "dataset" : "earnings22",
+  "id" : "4482311-204",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 22.889863071156746,
+  "text" : "Uh, tourism was down in Europe, and that was a significant part of the business, and that, uh, was, uh, transferred to Asia and, uh, North America. Now.",
+  "track" : "asr",
+  "wallSeconds" : 0.491049792
+}

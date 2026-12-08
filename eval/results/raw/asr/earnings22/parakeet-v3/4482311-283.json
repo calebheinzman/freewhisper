@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-283",
   "model" : "parakeet-v3",
-  "rtfx" : 25.28133477116778,
+  "rtfx" : 44.305683637424174,
   "text" : "And in twenty years this is the first time we have no currency effect.",
   "track" : "asr",
-  "wallSeconds" : 0.131319708
+  "wallSeconds" : 0.074932542
 }

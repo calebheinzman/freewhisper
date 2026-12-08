@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00037384",
   "model" : "parakeet-v3",
-  "rtfx" : 27.790095110066947,
+  "rtfx" : 43.64623700172365,
   "text" : "Well, as you can see the quality of the work today is um",
   "track" : "asr",
-  "wallSeconds" : 0.107592291
+  "wallSeconds" : 0.068505333
 }

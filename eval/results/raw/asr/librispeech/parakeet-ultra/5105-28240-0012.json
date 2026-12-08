@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.73,
+  "dataset" : "librispeech",
+  "id" : "5105-28240-0012",
+  "model" : "parakeet-ultra",
+  "rtfx" : 60.85828895235106,
+  "text" : "Never mind now, interposed the captain, we will talk of that by and by.",
+  "track" : "asr",
+  "wallSeconds" : 0.077721541
+}

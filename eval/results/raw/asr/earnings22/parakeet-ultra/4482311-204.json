@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 11.2400625,
+  "dataset" : "earnings22",
+  "id" : "4482311-204",
+  "model" : "parakeet-ultra",
+  "rtfx" : 113.97591460980072,
+  "text" : "Tourism was down in Europe and that was accounted for a significant part of the business, and that was transferred to Asia and North America.",
+  "track" : "asr",
+  "wallSeconds" : 0.098617875
+}

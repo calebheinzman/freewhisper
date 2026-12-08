@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 9.380125,
   "dataset" : "earnings22",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "4482311-50",
   "model" : "parakeet-110m",
+  "rtfx" : 171.93808111959893,
+  "text" : "Well, fashion and leather goods as you seen the figures for that. Jean Jacques Guilly will be discussing those in a moment. Remarkable",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.05455525
 }

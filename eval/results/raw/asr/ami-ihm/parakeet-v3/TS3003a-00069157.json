@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00069157",
   "model" : "parakeet-v3",
-  "rtfx" : 16.058232464008693,
+  "rtfx" : 28.226357124121712,
   "text" : "It lives for the fun.",
   "track" : "asr",
-  "wallSeconds" : 0.100882834
+  "wallSeconds" : 0.057393166
 }

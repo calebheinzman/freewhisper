@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-94",
   "model" : "parakeet-v3",
-  "rtfx" : 37.14922055556665,
+  "rtfx" : 56.957577900805795,
   "text" : "Perfume, I invite you all to uh test it.",
   "track" : "asr",
-  "wallSeconds" : 0.103906958
+  "wallSeconds" : 0.067770833
 }

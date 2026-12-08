@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.32,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00104568",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 7.023921438417803,
+  "text" : "But the most interesting tale,",
+  "track" : "asr",
+  "wallSeconds" : 0.187929209
+}

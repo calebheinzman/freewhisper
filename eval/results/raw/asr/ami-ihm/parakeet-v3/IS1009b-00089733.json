@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009b-00089733",
   "model" : "parakeet-v3",
-  "rtfx" : 13.808187146291193,
+  "rtfx" : 20.578887407409276,
   "text" : "Like an out of nation.",
   "track" : "asr",
-  "wallSeconds" : 0.0992165
+  "wallSeconds" : 0.066573084
 }

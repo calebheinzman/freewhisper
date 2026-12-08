@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 10.03,
+  "dataset" : "librispeech",
+  "id" : "8455-210777-0038",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 22.323649738410115,
+  "text" : "Therefore, I feel myself quite able, as president of this republic, to receive you with a courtesy due to the servants of a friendly ally.",
+  "track" : "asr",
+  "wallSeconds" : 0.449299291
+}

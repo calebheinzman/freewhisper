@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482311-131",
   "model" : "parakeet-v3",
-  "rtfx" : 50.5656774378838,
+  "rtfx" : 79.48796079097914,
   "text" : "Well um I'll uh skip over DFS.",
   "track" : "asr",
-  "wallSeconds" : 0.113120209
+  "wallSeconds" : 0.071960583
 }

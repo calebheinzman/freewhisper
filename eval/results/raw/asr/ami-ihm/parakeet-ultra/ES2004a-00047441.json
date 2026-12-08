@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.94,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00047441",
+  "model" : "parakeet-ultra",
+  "rtfx" : 59.4510702167444,
+  "text" : "Again, this is off the top of my head. I was going to do a big cat too.",
+  "track" : "asr",
+  "wallSeconds" : 0.083093542
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.74,
+  "dataset" : "librispeech",
+  "id" : "6829-68769-0008",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 13.764628231606203,
+  "text" : "Fairview was 12 miles away, but by ten o'clock they drew up at the county drail.",
+  "track" : "asr",
+  "wallSeconds" : 0.344360917
+}

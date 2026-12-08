@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00036725",
   "model" : "parakeet-v3",
-  "rtfx" : 58.016833570892665,
+  "rtfx" : 82.06343477035674,
   "text" : "Here's a project finance, uh which of course we all have to think about when we design this thing. Um selling price is supposed to be twenty five euro.",
   "track" : "asr",
-  "wallSeconds" : 0.14961175
+  "wallSeconds" : 0.105771834
 }

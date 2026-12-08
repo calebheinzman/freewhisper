@@ -3,8 +3,8 @@
   "dataset" : "earnings22",
   "id" : "4482249-461",
   "model" : "parakeet-v3",
-  "rtfx" : 33.21608098832567,
+  "rtfx" : 47.16659067216534,
   "text" : "But uh for two thousand twenty three I think the number will look a little bit different.",
   "track" : "asr",
-  "wallSeconds" : 0.116818417
+  "wallSeconds" : 0.082266917
 }

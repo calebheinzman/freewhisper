@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "5142-33396-0011",
   "model" : "parakeet-v3",
-  "rtfx" : 14.968330478386523,
+  "rtfx" : 46.042763760321414,
   "text" : "There she sat on the rollers as fair a ship as I ever saw, and",
   "track" : "asr",
-  "wallSeconds" : 0.235163167
+  "wallSeconds" : 0.076450667
 }

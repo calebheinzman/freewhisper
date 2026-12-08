@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.2,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00072964",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 21.26368597278227,
+  "text" : "There. Okay, I'm not much of an artist, but here we go,",
+  "track" : "asr",
+  "wallSeconds" : 0.291576917
+}

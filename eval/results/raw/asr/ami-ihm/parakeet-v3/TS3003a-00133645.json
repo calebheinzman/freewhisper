@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "TS3003a-00133645",
   "model" : "parakeet-v3",
-  "rtfx" : 11.033970956302836,
+  "rtfx" : 18.708305742758327,
   "text" : "That's good to remember.",
   "track" : "asr",
-  "wallSeconds" : 0.101504708
+  "wallSeconds" : 0.059866458
 }

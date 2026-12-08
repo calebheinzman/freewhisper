@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.05,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00061754",
+  "model" : "parakeet-ultra",
+  "rtfx" : 32.32047176158805,
+  "text" : "Okay, pretty huge margin.",
+  "track" : "asr",
+  "wallSeconds" : 0.063427292
+}

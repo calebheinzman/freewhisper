@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 6.125,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "2961-961-0020",
   "model" : "parakeet-110m",
+  "rtfx" : 162.35720716763728,
+  "text" : "This is the explanation of the shallows which are found in that part of the Atlantic Ocean.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.037725458
 }

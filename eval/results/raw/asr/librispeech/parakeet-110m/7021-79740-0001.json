@@ -1,8 +1,10 @@
 {
+  "audioSeconds" : 5.995,
   "dataset" : "librispeech",
-  "error" : "engineFailed(engine: \"FluidAudio\", reason: \"MultiArray shape (2 x 1 x 640) does not match the shape (1 x 1 x 640) specified in the model description\")",
   "id" : "7021-79740-0001",
   "model" : "parakeet-110m",
+  "rtfx" : 158.29532177253793,
+  "text" : "Della had a young sister named Maria, and a cousin whose name was Jane.",
   "track" : "asr",
-  "wallSeconds" : 0
+  "wallSeconds" : 0.03787225
 }

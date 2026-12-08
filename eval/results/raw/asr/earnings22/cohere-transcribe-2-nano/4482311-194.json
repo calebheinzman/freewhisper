@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.8599375,
+  "dataset" : "earnings22",
+  "id" : "4482311-194",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 23.372736438012495,
+  "text" : "And so we're looking at 14% compared with 2019.",
+  "track" : "asr",
+  "wallSeconds" : 0.250716792
+}

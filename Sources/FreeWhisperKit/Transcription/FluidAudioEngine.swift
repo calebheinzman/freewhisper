@@ -11,6 +11,7 @@ extension ParakeetVersion {
         case .v3: .v3
         case .v2: .v2
         case .tdtCtc110m: .tdtCtc110m
+        case .ultra: .ultra
         }
     }
 
@@ -19,6 +20,7 @@ extension ParakeetVersion {
         case .v3: "parakeet-tdt-0.6b-v3"
         case .v2: "parakeet-tdt-0.6b-v2"
         case .tdtCtc110m: "parakeet-tdt-ctc-110m"
+        case .ultra: "parakeet-ultra"
         }
     }
 }

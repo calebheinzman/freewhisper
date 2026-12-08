@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 2.4200625,
+  "dataset" : "earnings22",
+  "id" : "4482311-5",
+  "model" : "parakeet-ultra",
+  "rtfx" : 35.32080717636048,
+  "text" : "The results are pretty good as you can see.",
+  "track" : "asr",
+  "wallSeconds" : 0.068516625
+}

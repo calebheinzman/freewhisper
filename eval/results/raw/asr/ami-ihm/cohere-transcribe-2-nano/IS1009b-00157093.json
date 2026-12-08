@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.7,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00157093",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 8.42945945937503,
+  "text" : "I guess in many ways everybody.",
+  "track" : "asr",
+  "wallSeconds" : 0.201673667
+}

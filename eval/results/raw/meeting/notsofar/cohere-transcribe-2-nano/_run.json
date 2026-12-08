@@ -1,0 +1,14 @@
+{
+  "dataset" : "notsofar",
+  "failureCount" : 0,
+  "host" : {
+    "chip" : "Apple M1 Max",
+    "memoryGB" : 32,
+    "os" : "macOS 26.6.2"
+  },
+  "itemCount" : 5,
+  "model" : "cohere-transcribe-2-nano",
+  "modelLoadSeconds" : 0.672808292,
+  "totalWallSeconds" : 127.833425208,
+  "track" : "meeting"
+}

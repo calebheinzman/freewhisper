@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00100916",
   "model" : "parakeet-v3",
-  "rtfx" : 22.79629179325932,
+  "rtfx" : 37.944551449655634,
   "text" : "Sure.",
   "track" : "asr",
-  "wallSeconds" : 0.093874917
+  "wallSeconds" : 0.056398084
 }

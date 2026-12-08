@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.13,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00144935",
+  "model" : "parakeet-ultra",
+  "rtfx" : 19.420298253847083,
+  "text" : "And then we can all work.",
+  "track" : "asr",
+  "wallSeconds" : 0.058186542
+}

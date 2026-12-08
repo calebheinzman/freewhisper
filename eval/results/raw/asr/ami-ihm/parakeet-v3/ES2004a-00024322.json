@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "ES2004a-00024322",
   "model" : "parakeet-v3",
-  "rtfx" : 10.79660639900466,
+  "rtfx" : 18.231615427888624,
   "text" : "We're running at F Lee.",
   "track" : "asr",
-  "wallSeconds" : 0.102810083
+  "wallSeconds" : 0.06088325
 }

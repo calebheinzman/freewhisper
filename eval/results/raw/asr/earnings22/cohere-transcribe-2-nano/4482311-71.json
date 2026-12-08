@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.9800625,
+  "dataset" : "earnings22",
+  "id" : "4482311-71",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 23.042020061681946,
+  "text" : "He said, I'm going to establish my, um, shop there and nowhere else.",
+  "track" : "asr",
+  "wallSeconds" : 0.302927542
+}

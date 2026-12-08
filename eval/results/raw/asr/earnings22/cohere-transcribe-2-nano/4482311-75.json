@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 5.6800625,
+  "dataset" : "earnings22",
+  "id" : "4482311-75",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.307000714167614,
+  "text" : "and whilst being, um, contained, they have delivered remarkable growth.",
+  "track" : "asr",
+  "wallSeconds" : 0.294197042
+}

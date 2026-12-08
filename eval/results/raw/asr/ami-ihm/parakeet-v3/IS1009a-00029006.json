@@ -3,8 +3,8 @@
   "dataset" : "ami-ihm",
   "id" : "IS1009a-00029006",
   "model" : "parakeet-v3",
-  "rtfx" : 58.423182020811986,
+  "rtfx" : 96.6865372797953,
   "text" : "So that it will record, okay. Um well um traditional kitty cat.",
   "track" : "asr",
-  "wallSeconds" : 0.131625833
+  "wallSeconds" : 0.079535375
 }

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 3.22,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00117284",
+  "model" : "parakeet-ultra",
+  "rtfx" : 41.25188346235309,
+  "text" : "Did you go back to that slide where she had that uh s slide up, Betsy?",
+  "track" : "asr",
+  "wallSeconds" : 0.078057042
+}

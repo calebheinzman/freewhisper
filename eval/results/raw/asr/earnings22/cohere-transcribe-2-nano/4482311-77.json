@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.2600625,
+  "dataset" : "earnings22",
+  "id" : "4482311-77",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.1214837905588,
+  "text" : "Fendi, big success, um, from day one, but accentuated since the arrival of Kim Jong.",
+  "track" : "asr",
+  "wallSeconds" : 0.379680917
+}

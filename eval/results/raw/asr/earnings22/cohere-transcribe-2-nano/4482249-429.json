@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 6.260125,
+  "dataset" : "earnings22",
+  "id" : "4482249-429",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 14.44871799189043,
+  "text" : "So, uh, what, what what's the main driver for, uh, leaving this guidance, uh, and change, uh, at this stage?",
+  "track" : "asr",
+  "wallSeconds" : 0.433265083
+}

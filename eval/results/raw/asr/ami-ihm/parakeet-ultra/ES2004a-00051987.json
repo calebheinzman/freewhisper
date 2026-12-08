@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.08,
+  "dataset" : "ami-ihm",
+  "id" : "ES2004a-00051987",
+  "model" : "parakeet-ultra",
+  "rtfx" : 18.14272275231824,
+  "text" : "In de pack.",
+  "track" : "asr",
+  "wallSeconds" : 0.059528
+}

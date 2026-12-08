@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.73,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00157448",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 8.761499189140975,
+  "text" : "Everybody who has a TV,",
+  "track" : "asr",
+  "wallSeconds" : 0.197454792
+}

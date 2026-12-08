@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 7.26,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009a-00031119",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 23.696511685474515,
+  "text" : "I have a very fat cat. And it likes to sit like that. Okay. Okay.",
+  "track" : "asr",
+  "wallSeconds" : 0.306374208
+}

@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.27,
+  "dataset" : "ami-ihm",
+  "id" : "IS1009b-00102313",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 6.37336900907767,
+  "text" : "because the clock would be...",
+  "track" : "asr",
+  "wallSeconds" : 0.199266667
+}

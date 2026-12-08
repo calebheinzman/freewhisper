@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 1.06,
+  "dataset" : "ami-ihm",
+  "id" : "TS3003a-00137977",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 5.889796899244189,
+  "text" : "Waterfall story,",
+  "track" : "asr",
+  "wallSeconds" : 0.17997225
+}

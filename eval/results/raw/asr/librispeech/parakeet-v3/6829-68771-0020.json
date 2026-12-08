@@ -3,8 +3,8 @@
   "dataset" : "librispeech",
   "id" : "6829-68771-0020",
   "model" : "parakeet-v3",
-  "rtfx" : 33.53600464699297,
+  "rtfx" : 52.23902399527972,
   "text" : "Then she gave a little laugh and replied, No, Miss Beth, I'm Elizabeth Parsons, but",
   "track" : "asr",
-  "wallSeconds" : 0.137613292
+  "wallSeconds" : 0.088343917
 }

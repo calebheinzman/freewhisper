@@ -1,0 +1,10 @@
+{
+  "audioSeconds" : 4.5800625,
+  "dataset" : "earnings22",
+  "id" : "4482311-31",
+  "model" : "cohere-transcribe-2-nano",
+  "rtfx" : 19.30790054934612,
+  "text" : "Turning now to the various business, uh, groups.",
+  "track" : "asr",
+  "wallSeconds" : 0.237211834
+}
