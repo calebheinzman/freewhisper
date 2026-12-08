@@ -32,10 +32,15 @@ party to consent. **Getting that consent is your responsibility, not the app's.*
 
 The app is built so recording is never a surprise:
 
-- **Detection never starts a recording. Ever.** When a call is detected, a panel
-  appears near the menu bar asking whether to record it. Nothing is captured
-  until you click **Record**. Ignore the panel and it goes away on its own,
-  having recorded nothing.
+- **By default, detection never starts a recording.** When a call is detected, a
+  panel appears near the menu bar asking whether to record it. Nothing is
+  captured until you click **Record**. Ignore the panel and it goes away on its
+  own, having recorded nothing.
+- **Unless you choose Settings → Detection → Record automatically.** Then
+  a detected call is recorded straight away with no panel, and stops when the
+  call ends. Anything under two minutes is deleted the moment it stops — a mic
+  check, not a meeting. Longer recordings are kept and transcribed. It is off
+  until you switch it on.
 - That panel is drawn by the app, not delivered as a notification, so a Focus
   mode or a denied permission cannot swallow the one prompt that matters.
 - The menu bar icon turns into a red record dot the entire time it's recording.

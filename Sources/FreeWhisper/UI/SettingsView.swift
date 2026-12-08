@@ -9,7 +9,7 @@ struct SettingsView: View {
         TabView {
             GeneralSettings(coordinator: coordinator)
                 .tabItem { Label("General", systemImage: "gearshape") }
-            DetectionSettingsView()
+            DetectionSettingsView(coordinator: coordinator)
                 .tabItem { Label("Detection", systemImage: "sensor") }
             DictationSettings(controller: coordinator.dictation)
                 .tabItem { Label("Dictation", systemImage: "mic") }
@@ -32,14 +32,6 @@ private struct GeneralSettings: View {
                 PermissionsView(model: coordinator.permissions)
             }
             Section {
-                Toggle("Auto-detect meetings", isOn: $coordinator.autoDetectEnabled)
-            } footer: {
-                Text("Watches which apps are using your microphone. Recording never starts without asking first.")
-                    .font(.system(size: 10))
-                    .foregroundStyle(.secondary)
-            }
-
-            Section {
                 Toggle("Launch at login", isOn: $launchAtLogin)
                     .onChange(of: launchAtLogin) { _, value in
                         if !LaunchAtLogin.set(value) {
@@ -52,7 +44,7 @@ private struct GeneralSettings: View {
                         }
                     }
             } footer: {
-                Text("A meeting detector that only runs when you remember to start it isn't much of a detector.")
+                Text("Start FreeWhisper at login, so calls are detected without opening it first.")
                     .font(.system(size: 10))
                     .foregroundStyle(.secondary)
             }
@@ -66,42 +58,86 @@ private struct GeneralSettings: View {
 }
 
 private struct DetectionSettingsView: View {
+    @Bindable var coordinator: AppCoordinator
     @AppStorage(SettingsKeys.autoStartCountdown) private var countdown = 5
+
+    private var minimumMinutes: Int {
+        Int(AutoRecordPolicy.minimumKeptDuration / 60)
+    }
 
     var body: some View {
         Form {
+            // Off / ask / record is one decision, so it is one control. As
+            // separate switches — detection on General, auto-record here — they
+            // could contradict each other, and the "how long to ask" picker sat
+            // disabled, describing a panel that would never appear.
             Section {
-                Picker("When a meeting is detected", selection: $countdown) {
-                    Text("Ask, and wait for an answer").tag(0)
-                    Text("Ask for 5 seconds").tag(5)
-                    Text("Ask for 10 seconds").tag(10)
-                    Text("Ask for 30 seconds").tag(30)
+                Picker("When a call starts", selection: $coordinator.detectionMode) {
+                    ForEach(DetectionMode.allCases) { mode in
+                        Text(mode.title).tag(mode)
+                    }
+                }
+                .pickerStyle(.radioGroup)
+
+                if coordinator.detectionMode == .record {
+                    // A row, not footer text: the one sentence on this tab that
+                    // is a duty rather than a description.
+                    Label("Make sure everyone on the call knows it's being recorded.", systemImage: "person.2.wave.2")
+                        .font(.system(size: 12))
+                }
+
+                if coordinator.detectionMode == .ask {
+                    Picker("Close the panel after", selection: $countdown) {
+                        Text("5 seconds").tag(5)
+                        Text("10 seconds").tag(10)
+                        Text("30 seconds").tag(30)
+                        Text("Never").tag(0)
+                    }
                 }
             } footer: {
-                Text(countdown == 0
-                    ? "A panel appears near the menu bar with a Record button, and stays there until you answer it. Nothing is recorded until you click Record."
-                    : "A panel appears near the menu bar with a Record button. Ignore it for \(countdown) seconds and it goes away on its own, having recorded nothing. Click \"Not now\" instead and this call won't be asked about again.")
+                Text(footer)
                     .font(.system(size: 10))
                     .foregroundStyle(.secondary)
             }
 
-            Section {
-                ForEach(KnownApps.defaults) { app in
-                    LabeledContent(app.displayName) {
-                        Text(app.kind.displayName)
-                            .font(.system(size: 10))
-                            .foregroundStyle(.secondary)
-                    }
+            // Hidden with detection off: dimmed, it still read as a live
+            // setting that did nothing.
+            if coordinator.detectionMode != .off {
+                Section {
+                    LabeledContent("Apps", value: names(browsers: false))
+                    LabeledContent("Browsers", value: names(browsers: true))
+                } header: {
+                    Text("Watched apps")
+                } footer: {
+                    Text("A call is detected when one of these starts using your microphone. Sound playing on its own — a chime, music — never counts.")
+                        .font(.system(size: 10))
+                        .foregroundStyle(.secondary)
                 }
-            } header: {
-                Text("Watched apps")
-            } footer: {
-                Text("A call is detected when one of these apps starts using your microphone. Audio playing on its own — a notification chime, music — never counts.")
-                    .font(.system(size: 10))
-                    .foregroundStyle(.secondary)
             }
         }
         .formStyle(.grouped)
+    }
+
+    private var footer: String {
+        switch coordinator.detectionMode {
+        case .off:
+            "Calls aren't detected. Record from the menu bar by hand."
+        case .ask:
+            "A panel near the menu bar asks first. Unanswered, nothing is recorded; \"Not now\" skips the rest of that call."
+        case .record:
+            "Recording starts with the call and stops when it ends. Anything under \(minimumMinutes) minutes is deleted."
+        }
+    }
+
+    /// One name per app: some apps are watched under more than one bundle ID,
+    /// and listing "Webex" twice reads as a bug.
+    private func names(browsers: Bool) -> String {
+        var seen = Set<String>()
+        return KnownApps.defaults
+            .filter { ($0.kind == .browser) == browsers }
+            .map(\.displayName)
+            .filter { seen.insert($0).inserted }
+            .joined(separator: ", ")
     }
 }
 
