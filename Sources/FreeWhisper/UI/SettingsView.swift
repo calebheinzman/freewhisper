@@ -48,6 +48,9 @@ private struct GeneralSettings: View {
                     .font(.system(size: 10))
                     .foregroundStyle(.secondary)
             }
+            Section("Updates") {
+                UpdateRow(model: coordinator.updates)
+            }
         }
         .formStyle(.grouped)
         .task {

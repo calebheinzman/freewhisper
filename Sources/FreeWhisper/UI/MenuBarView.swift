@@ -50,6 +50,9 @@ struct MenuBarView: View {
 
             Divider().padding(.vertical, 8)
 
+            UpdateRow(model: coordinator.updates, compact: true)
+                .padding(.bottom, 8)
+
             footer
         }
         .padding(12)
