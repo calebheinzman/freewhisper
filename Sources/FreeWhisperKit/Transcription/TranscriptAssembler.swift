@@ -2,10 +2,10 @@ import Foundation
 
 /// Merges the two capture channels into a single speaker-labelled timeline.
 ///
-/// The microphone channel is by definition the local user, so it needs no
-/// diarization at all — only the system channel does. That is the payoff of
-/// splitting capture in two, and it makes "you" the one label that is never
-/// wrong.
+/// The microphone channel is the local user, so it needs no diarization at
+/// all — only the system channel does. That is the payoff of splitting capture
+/// in two. The one exception is the call itself leaking into the mic through
+/// the speakers, which `removeBleed` takes out before anything is labelled.
 public enum TranscriptAssembler {
     /// Speaker key for the local user.
     public static let localSpeakerID = "you"
@@ -36,7 +36,15 @@ public enum TranscriptAssembler {
 
     public static func assemble(_ input: Input) -> Transcript {
         var segments: [TranscriptSegment] = []
-        let micSegments = input.micSegments.filter { !$0.text.isEmpty }
+        let systemSegments = input.systemSegments.filter { !$0.text.isEmpty }
+        // Remote speech on the mic's clock, which is the clock bleed is judged
+        // on. Attribution below still uses the unshifted segments, because the
+        // speaker turns are in system-stream time.
+        let heardRemotely = systemSegments.map { $0.shifted(by: input.systemOffset) }
+        let micSegments = removeBleed(
+            from: input.micSegments.filter { !$0.text.isEmpty },
+            heardOn: heardRemotely
+        )
 
         for segment in micSegments {
             segments.append(TranscriptSegment(
@@ -49,21 +57,7 @@ public enum TranscriptAssembler {
             ))
         }
 
-        for segment in input.systemSegments where !segment.text.isEmpty {
-            // Shift onto the mic timeline to test for echo, but keep the
-            // original for attribution — the turns are in system-stream time.
-            let shifted = RawSegment(
-                start: segment.start + input.systemOffset,
-                end: segment.end + input.systemOffset,
-                text: segment.text
-            )
-            // Echo is judged on the whole utterance, before it is cut into
-            // speaker runs. The test needs near-identical text, and a run of
-            // three words out of a sentence cannot look near-identical to the
-            // sentence it came from — splitting first would let every echo
-            // through by making both halves of the comparison too small.
-            guard !isEcho(shifted, of: micSegments) else { continue }
-
+        for segment in systemSegments {
             for piece in split(segment, by: input.systemTurns) {
                 segments.append(TranscriptSegment(
                     start: piece.segment.start + input.systemOffset,
@@ -209,40 +203,139 @@ public enum TranscriptAssembler {
         return nearest?.speakerID ?? "speaker_1"
     }
 
-    /// Is this remote-channel line really the user's own voice echoing back
-    /// through the speakers?
+    // MARK: Speaker bleed
+
+    /// How far apart, in seconds, the mic and the system tap may place the same
+    /// word. The two streams are aligned by their start times, so what is left
+    /// is ASR timing jitter and the two devices' clocks drifting apart over a
+    /// long call — both well under this.
+    static let bleedTolerance: TimeInterval = 1.5
+
+    /// Consecutive overheard words it takes to call a stretch of the mic
+    /// channel bleed. Fewer is too easily a coincidence: "yeah, so" said over
+    /// someone else's "so yeah" is the user talking, and a lone "Morning" is
+    /// what you say back to "Morning, shall we start?". A stray "okay" leaking
+    /// in as yours is the cheaper mistake.
+    static let minimumBleedRun = 3
+
+    /// One word somebody on the call said, on the mic's clock.
+    struct HeardWord {
+        var start: TimeInterval
+        var end: TimeInterval
+        var token: String
+    }
+
+    /// Takes the other people on the call back out of the microphone channel.
     ///
-    /// Only matters without headphones. The test is deliberately strict — a
-    /// heavy time overlap *and* near-identical text — because wrongly deleting
-    /// something a participant actually said is much worse than leaving a
-    /// duplicate line in. Both spans must already be on the mic timeline.
-    static func isEcho(_ segment: RawSegment, of micSegments: [RawSegment]) -> Bool {
-        micSegments.contains { mic in
-            let overlap = max(0, min(mic.end, segment.end) - max(mic.start, segment.start))
-            let shorter = min(mic.end - mic.start, segment.end - segment.start)
-            guard shorter > 0, overlap / shorter > 0.6 else { return false }
-            return similarity(mic.text, segment.text) > 0.85
+    /// Without headphones the mic hears the speakers, so every remote voice is
+    /// captured twice: cleanly by the system tap, and again, quieter, by the
+    /// mic — where it would be labelled "You". The two are separate sources,
+    /// but they are not separate *sounds*. Nothing a person says reaches the
+    /// system tap through the mic (the call app cancels our own voice before
+    /// sending it, and never plays it back to us), so when both channels have
+    /// the same words at the same moment, the system copy is the original and
+    /// the mic copy is the leak.
+    ///
+    /// The test is words, not audio: overheard speech comes through the mic
+    /// muffled enough to transcribe a little differently, but it is still the
+    /// same words at the same time, and the user talking over someone almost
+    /// never is.
+    static func removeBleed(from micSegments: [RawSegment], heardOn system: [RawSegment]) -> [RawSegment] {
+        let heard = system.flatMap(heardWords)
+        guard !heard.isEmpty else { return micSegments }
+        return micSegments.flatMap { removeBleed(from: $0, heard: heard) }
+    }
+
+    private static func removeBleed(from segment: RawSegment, heard: [HeardWord]) -> [RawSegment] {
+        guard let words = segment.words, !words.isEmpty else {
+            // Without word timings, the whole segment is judged at once.
+            let tokens = tokenList(segment.text)
+            guard !tokens.isEmpty else { return [segment] }
+            let overheard = tokens.filter { wasHeard($0, from: segment.start, to: segment.end, in: heard) }.count
+            let fraction = Double(overheard) / Double(tokens.count)
+            return tokens.count >= minimumBleedRun && fraction >= 0.6 ? [] : [segment]
+        }
+
+        // Per word: was it said on the call at about this moment? A word with
+        // no letters in it (a stray comma) goes with whatever precedes it.
+        var overheard: [Bool] = []
+        for word in words {
+            let tokens = tokenList(word.text)
+            if tokens.isEmpty {
+                overheard.append(overheard.last ?? false)
+            } else {
+                overheard.append(tokens.allSatisfy { wasHeard($0, from: word.start, to: word.end, in: heard) })
+            }
+        }
+        // One word between two overheard ones is the mic mishearing muffled
+        // speech, not the user cutting in for a single word.
+        if overheard.count > 2 {
+            for index in 1..<(overheard.count - 1)
+            where overheard[index - 1] && overheard[index + 1] && !overheard[index] {
+                overheard[index] = true
+            }
+        }
+
+        // Drop runs long enough not to be coincidence.
+        var keep = [Bool](repeating: true, count: words.count)
+        var index = 0
+        while index < words.count {
+            guard overheard[index] else { index += 1; continue }
+            var end = index
+            while end + 1 < words.count, overheard[end + 1] { end += 1 }
+            let runTokens = words[index...end].reduce(0) { $0 + tokenList($1.text).count }
+            if runTokens >= minimumBleedRun {
+                for drop in index...end { keep[drop] = false }
+            }
+            index = end + 1
+        }
+        guard keep.contains(false) else { return [segment] }
+
+        // What is left, cut where the bleed was taken out.
+        var pieces: [RawSegment] = []
+        var run: [TimedWord] = []
+        func flush() {
+            defer { run = [] }
+            let text = join(run)
+            guard text.containsSpeech, let first = run.first, let last = run.last else { return }
+            pieces.append(RawSegment(start: first.start, end: max(last.end, first.start), text: text, words: run))
+        }
+        for (word, kept) in zip(words, keep) {
+            if kept { run.append(word) } else { flush() }
+        }
+        flush()
+        return pieces
+    }
+
+    private static func heardWords(in segment: RawSegment) -> [HeardWord] {
+        guard let words = segment.words, !words.isEmpty else {
+            // No timings: every word could be anywhere in the segment.
+            return tokenList(segment.text).map {
+                HeardWord(start: segment.start, end: segment.end, token: $0)
+            }
+        }
+        return words.flatMap { word in
+            tokenList(word.text).map { HeardWord(start: word.start, end: word.end, token: $0) }
         }
     }
 
-    /// Token-level Jaccard similarity, lowercased and stripped of punctuation.
-    /// Cheap, and enough to tell an echo from a genuine reply.
-    static func similarity(_ lhs: String, _ rhs: String) -> Double {
-        let left = tokenize(lhs)
-        let right = tokenize(rhs)
-        guard !left.isEmpty, !right.isEmpty else { return 0 }
-
-        let intersection = left.intersection(right).count
-        let union = left.union(right).count
-        return union == 0 ? 0 : Double(intersection) / Double(union)
+    private static func wasHeard(
+        _ token: String,
+        from start: TimeInterval,
+        to end: TimeInterval,
+        in heard: [HeardWord]
+    ) -> Bool {
+        heard.contains {
+            $0.token == token
+                && $0.start - bleedTolerance <= end
+                && $0.end + bleedTolerance >= start
+        }
     }
 
-    private static func tokenize(_ text: String) -> Set<String> {
-        Set(
-            text.lowercased()
-                .components(separatedBy: CharacterSet.alphanumerics.inverted)
-                .filter { !$0.isEmpty }
-        )
+    private static func tokenList(_ text: String) -> [String] {
+        text.lowercased()
+            .components(separatedBy: CharacterSet.alphanumerics.inverted)
+            .filter { !$0.isEmpty }
     }
 
     /// "Speaker 1", "Speaker 2"… numbered by when each first spoke, so the

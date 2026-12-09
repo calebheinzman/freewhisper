@@ -81,10 +81,12 @@ public struct TranscriptionPipeline: Sendable {
         // the joined file's clock and are rebased onto the meeting's.
         if metadata.hasMicAudio, let mic = try StreamJoiner.join(paths.segments(of: .microphone)) {
             defer { mic.cleanUp() }
-            // No word timings: the mic channel is the local user by definition,
-            // so there is no speaker to place and nothing to place it with.
+            // Word timings here too. Every word on the mic is the local user's
+            // to label, but not every word on it is the local user's: without
+            // headphones it also hears the call through the speakers, and the
+            // assembler takes that back out word by word.
             micSegments = try await asr
-                .transcribe(url: mic.url, progress: progress)
+                .transcribe(url: mic.url, wordTimings: true, progress: progress)
                 .map(mic.rebase)
         }
 

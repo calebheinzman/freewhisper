@@ -233,87 +233,139 @@ struct TranscriptAssemblerTests {
     }
 }
 
-@Suite("Echo suppression")
-struct EchoSuppressionTests {
+@Suite("Speaker bleed")
+struct SpeakerBleedTests {
     private func segment(_ start: Double, _ end: Double, _ text: String) -> RawSegment {
         RawSegment(start: start, end: end, text: text)
     }
 
-    /// On speakers rather than headphones, the user's own voice bleeds into the
-    /// system tap and gets transcribed twice.
-    @Test("the user's voice echoing through the speakers is dropped")
-    func dropsEcho() {
-        let transcript = TranscriptAssembler.assemble(.init(
-            micSegments: [segment(0, 3, "Can everyone hear me okay?")],
-            systemSegments: [segment(0, 3, "Can everyone hear me okay")],
-            systemTurns: [SpeakerTurn(start: 0, end: 3, speakerID: "speaker_0")],
-            engine: "test"
-        ))
-
-        #expect(transcript.segments.count == 1)
-        #expect(transcript.segments[0].channel == .microphone)
+    /// Words spread evenly across a span, which is all these tests need.
+    private func timed(_ start: Double, _ end: Double, _ text: String) -> RawSegment {
+        let words = text.split(separator: " ").map(String.init)
+        let step = (end - start) / Double(words.count)
+        return RawSegment(
+            start: start,
+            end: end,
+            text: text,
+            words: words.enumerated().map { index, word in
+                TimedWord(start: start + Double(index) * step, end: start + Double(index + 1) * step, text: word)
+            }
+        )
     }
 
-    /// Deleting something a participant genuinely said is far worse than
-    /// leaving a duplicate line in, so these must all survive.
+    private func assemble(mic: [RawSegment], system: [RawSegment], offset: Double = 0) -> Transcript {
+        TranscriptAssembler.assemble(.init(
+            micSegments: mic,
+            systemSegments: system,
+            systemTurns: [SpeakerTurn(start: 0, end: 600, speakerID: "speaker_0")],
+            systemOffset: offset,
+            engine: "test"
+        ))
+    }
+
+    /// The reported bug. On speakers, a remote voice reaches the mic too, and
+    /// the old rule — written as if the user's voice leaked into the system
+    /// tap — kept the mic copy and threw away the real one, so other people's
+    /// words came out as "You".
+    @Test("a remote voice the mic overheard is theirs, not yours")
+    func remoteVoiceOnMicIsDropped() {
+        let transcript = assemble(
+            mic: [timed(0, 3, "can everyone hear me okay")],
+            system: [timed(0.1, 3.1, "Can everyone hear me okay?")]
+        )
+
+        #expect(transcript.segments.count == 1)
+        #expect(transcript.segments[0].channel == .system)
+        #expect(transcript.segments[0].speakerID == "speaker_0")
+    }
+
+    /// Overheard speech is quieter and muffled, so the mic's ASR gets some of
+    /// it wrong. One misheard word must not save the rest from being removed.
+    @Test("bleed that was transcribed a little differently is still bleed")
+    func mishearingDoesNotSaveBleed() {
+        let transcript = assemble(
+            mic: [timed(0, 4, "we should ship the bill on friday")],
+            system: [timed(0, 4, "we should ship the build on friday")]
+        )
+        #expect(transcript.segments.allSatisfy { $0.channel == .system })
+    }
+
+    @Test("the user cutting in keeps their own words and loses the overheard ones")
+    func mixedSegmentKeepsTheUsersPart() {
+        let transcript = assemble(
+            mic: [timed(0, 6, "the numbers look great this quarter sorry can I jump in")],
+            system: [timed(0, 3, "the numbers look great this quarter")]
+        )
+
+        let mine = transcript.segments.filter { $0.channel == .microphone }
+        #expect(mine.map(\.text) == ["sorry can I jump in"])
+    }
+
+    /// Deleting something the user actually said is much worse than leaving an
+    /// echo in, so these must all survive.
     @Test("a genuine reply at the same moment is kept")
     func keepsGenuineOverlap() {
-        let transcript = TranscriptAssembler.assemble(.init(
-            micSegments: [segment(0, 3, "Can everyone hear me okay?")],
-            systemSegments: [segment(0, 3, "Yes, loud and clear thanks")],
-            systemTurns: [SpeakerTurn(start: 0, end: 3, speakerID: "speaker_0")],
-            engine: "test"
-        ))
+        let transcript = assemble(
+            mic: [timed(0, 3, "can everyone hear me okay")],
+            system: [timed(0, 3, "yes loud and clear thanks")]
+        )
         #expect(transcript.segments.count == 2)
     }
 
-    @Test("identical words said at a different time are kept")
+    @Test("the same words said at a different time are kept")
     func keepsRepeatedPhraseLater() {
-        let transcript = TranscriptAssembler.assemble(.init(
-            micSegments: [segment(0, 3, "Sounds good to me")],
-            systemSegments: [segment(30, 33, "Sounds good to me")],
-            systemTurns: [SpeakerTurn(start: 30, end: 33, speakerID: "speaker_0")],
-            engine: "test"
-        ))
+        let transcript = assemble(
+            mic: [timed(0, 3, "sounds good to me")],
+            system: [timed(30, 33, "sounds good to me")]
+        )
         #expect(transcript.segments.count == 2)
     }
 
-    /// Echo has to be caught before the segment is cut into speaker runs. Each
-    /// run on its own is far too short to look like the sentence the user said,
-    /// so testing after the split would let every echo through.
-    @Test("an echo is dropped even when its words would split it across speakers")
-    func dropsEchoThatWouldHaveBeenSplit() {
-        let transcript = TranscriptAssembler.assemble(.init(
-            micSegments: [segment(0, 3, "Can everyone hear me okay")],
-            systemSegments: [RawSegment(
-                start: 0,
-                end: 3,
-                text: "Can everyone hear me okay",
-                words: [
-                    TimedWord(start: 0.0, end: 0.5, text: "Can"),
-                    TimedWord(start: 0.5, end: 1.0, text: "everyone"),
-                    TimedWord(start: 1.0, end: 1.4, text: "hear"),
-                    TimedWord(start: 2.1, end: 2.4, text: "me"),
-                    TimedWord(start: 2.4, end: 2.8, text: "okay"),
-                ]
-            )],
-            // A speaker change mid-utterance, which would otherwise cut it in two.
-            systemTurns: [
-                SpeakerTurn(start: 0, end: 1.8, speakerID: "speaker_0"),
-                SpeakerTurn(start: 1.8, end: 3, speakerID: "speaker_1"),
-            ],
-            engine: "test"
-        ))
-
-        #expect(transcript.segments.count == 1)
-        #expect(transcript.segments[0].channel == .microphone)
+    @Test("a one-word reply that the other side also says is kept")
+    func keepsShortReply() {
+        let transcript = assemble(
+            mic: [timed(0, 1, "morning")],
+            system: [timed(0.5, 3, "morning shall we start")]
+        )
+        #expect(transcript.segments.contains { $0.channel == .microphone })
     }
 
-    @Test("similarity is word-order and punctuation insensitive")
-    func similarityScoring() {
-        #expect(TranscriptAssembler.similarity("Hello there", "hello there!") > 0.9)
-        #expect(TranscriptAssembler.similarity("Hello there", "goodbye now") < 0.2)
-        #expect(TranscriptAssembler.similarity("", "anything") == 0)
+    @Test("a couple of shared words in the user's own sentence are not bleed")
+    func keepsShortCoincidence() {
+        let transcript = assemble(
+            mic: [timed(0, 4, "yeah so what about the budget")],
+            system: [timed(0, 4, "so yeah I think that works")]
+        )
+        #expect(transcript.segments.contains { $0.channel == .microphone && $0.text == "yeah so what about the budget" })
+    }
+
+    /// Matched on the mic's clock: the system stream started later, and
+    /// without the shift identical words would look seconds apart.
+    @Test("bleed is matched after the system offset is applied")
+    func usesSystemOffset() {
+        let transcript = assemble(
+            mic: [timed(5, 8, "let's move on to the roadmap")],
+            system: [timed(0, 3, "let's move on to the roadmap")],
+            offset: 5
+        )
+        #expect(transcript.segments.count == 1)
+        #expect(transcript.segments[0].channel == .system)
+    }
+
+    @Test("without word timings, a mostly-overheard segment is dropped whole")
+    func segmentLevelFallback() {
+        let bleed = assemble(
+            mic: [segment(0, 3, "can everyone hear me")],
+            system: [segment(0, 3, "Can everyone hear me okay?")]
+        )
+        #expect(bleed.segments.count == 1)
+        #expect(bleed.segments[0].channel == .system)
+
+        let reply = assemble(
+            mic: [segment(0, 3, "can everyone hear me")],
+            system: [segment(0, 3, "Yes, loud and clear")]
+        )
+        #expect(reply.segments.count == 2)
     }
 }
 

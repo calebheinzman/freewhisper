@@ -352,10 +352,11 @@ open "freewhisper://meetings?id=2026-08-25T09-43-27-standup"
   including music and notification chimes. This is deliberate: Slack and Chrome
   play call audio from helper processes whose PIDs churn mid-call, so a
   per-process tap would lose the meeting.
-- **Use headphones.** On speakers, your own voice bleeds into the system channel
-  and gets transcribed twice. There's echo suppression for the obvious cases,
-  but it's deliberately conservative — deleting something a participant really
-  said is worse than a duplicate line.
+- **Headphones help.** On speakers, your mic also hears the other people on the
+  call. Words that turn up on both channels at the same moment are taken out of
+  your side, so they're labelled with the right speaker rather than "You", but
+  overheard speech that the mic transcribes too differently can still slip
+  through.
 - **No live transcription.** Transcription runs after the call, so it doesn't
   compete with the meeting for CPU.
 - **Not sandboxed**, so not distributable via the Mac App Store. The sandbox has

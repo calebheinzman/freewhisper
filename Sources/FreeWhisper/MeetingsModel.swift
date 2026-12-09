@@ -201,6 +201,12 @@ final class MeetingsModel {
         }
     }
 
+    /// The folder every meeting lives in, opened rather than selected: the
+    /// point is to browse all of them, not to find this app's data directory.
+    func openMeetingsFolder() {
+        NSWorkspace.shared.open(store.root)
+    }
+
     func revealInFinder(id: String) {
         NSWorkspace.shared.selectFile(nil, inFileViewerRootedAtPath: store.paths(for: id).directory.path)
     }

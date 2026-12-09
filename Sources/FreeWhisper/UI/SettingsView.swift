@@ -60,6 +60,7 @@ private struct GeneralSettings: View {
 private struct DetectionSettingsView: View {
     @Bindable var coordinator: AppCoordinator
     @AppStorage(SettingsKeys.autoStartCountdown) private var countdown = 5
+    @AppStorage(SettingsKeys.silenceStopMinutes) private var silenceStopMinutes = 2
 
     private var minimumMinutes: Int {
         Int(AutoRecordPolicy.minimumKeptDuration / 60)
@@ -96,6 +97,21 @@ private struct DetectionSettingsView: View {
                 }
             } footer: {
                 Text(footer)
+                    .font(.system(size: 10))
+                    .foregroundStyle(.secondary)
+            }
+
+            // Not inside the detection section: it applies to every recording,
+            // including ones started by hand with detection off.
+            Section {
+                Picker("Stop recording after", selection: $silenceStopMinutes) {
+                    Text("2 minutes of silence").tag(2)
+                    Text("5 minutes of silence").tag(5)
+                    Text("10 minutes of silence").tag(10)
+                    Text("Never").tag(0)
+                }
+            } footer: {
+                Text("Catches a call that ended without the app letting go of the microphone, or a recording you started by hand and forgot. It is then transcribed like any other.")
                     .font(.system(size: 10))
                     .foregroundStyle(.secondary)
             }
