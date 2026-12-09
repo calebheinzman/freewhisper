@@ -57,6 +57,23 @@ summarization exist, are off by default, and say so in the settings pane when yo
 turn them on. Recordings live in `~/Library/Application Support/FreeWhisper`,
 owner-readable only. There is no telemetry, no analytics, and no update pinger.
 
+## Updating in place
+
+**Check for Updates** (menu bar panel, or Settings → General) contacts
+`api.github.com` once, when pressed — never on launch or on a timer. If a newer
+release exists, **Install & Relaunch** downloads its `.zip` from GitHub
+Releases and accepts it only if its code signature satisfies the running app's
+own designated requirement: same bundle identifier, same Developer ID team,
+checked strictly across every architecture and nested bundle. The download
+host is not part of the trust decision; the signature is. A bundle that passes
+is, to macOS, the same app, so privacy permissions carry over.
+
+The swap is done by a short `/bin/sh` process that waits for the app to quit,
+renames the old bundle aside, renames the new one into place, and reopens it;
+if either rename fails the old bundle is put back. Development builds (signed
+with an Apple Development certificate) can't satisfy a release's requirement
+and say so instead of trying.
+
 ## Summarizing through a CLI agent
 
 Choosing **Claude Code** or **Codex** as the summary model makes the app spawn a

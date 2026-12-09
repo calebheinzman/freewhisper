@@ -22,6 +22,9 @@ enum SettingsKeys {
     /// in under `AutoRecordPolicy.minimumKeptDuration` are deleted.
     static let autoRecord = "autoRecordDetectedCalls"
     static let watchedApps = "watchedApps"
+    /// The version an in-app update was about to install when the app quit for
+    /// it, so the next launch can tell whether the swap actually happened.
+    static let pendingUpdateVersion = "pendingUpdateVersion"
     /// Minutes of silence on both streams after which a recording stops itself
     /// and goes on to transcription. 0 turns it off. See `SilenceStopPolicy`.
     static let silenceStopMinutes = "silenceStopMinutes"

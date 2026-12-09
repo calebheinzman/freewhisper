@@ -63,6 +63,10 @@ brew install --cask calebheinzman/tap/freewhisper
 
 Either way you need macOS 14.4 or later on Apple Silicon.
 
+To update later, press **Check for Updates** in the menu bar panel (or
+Settings → General), then **Install & Relaunch**. Permissions and recordings
+carry over. The app only contacts GitHub when you press the button.
+
 ### Build from source
 
 ```sh

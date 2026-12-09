@@ -89,6 +89,7 @@ final class AppCoordinator {
     let dictation = DictationController()
     let screenshots = ScreenshotController()
     let models = ModelSetupModel.shared
+    let updates = UpdateModel()
 
     @ObservationIgnored private let store = MeetingStore.shared
     @ObservationIgnored private var session: RecordingSession?
@@ -184,6 +185,15 @@ final class AppCoordinator {
         SettingsKeys.registerDefaults()
         autoDetectEnabled = UserDefaults.standard.bool(forKey: Self.autoDetectKey)
         autoRecordEnabled = UserDefaults.standard.bool(forKey: SettingsKeys.autoRecord)
+        // Quitting mid-recording would cut the meeting off, and mid-processing
+        // would leave it untranscribed until the next launch noticed.
+        updates.installBlocker = { [unowned self] in
+            switch phase {
+            case .recording, .starting: "Stop the recording before updating."
+            case .processing: "Wait for the current transcription to finish before updating."
+            case .idle, .meetingDetected: nil
+            }
+        }
     }
 
     func onAppear() async {
