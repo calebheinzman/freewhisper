@@ -76,6 +76,12 @@ enum StreamJoiner {
         let existing = segments.filter { FileManager.default.fileExists(atPath: $0.url.path) }
         guard let first = existing.first else { return nil }
 
+        // A piece the process died while writing has every sample on disk and
+        // a header claiming none. Fix that before anything reads it.
+        for segment in existing {
+            WAVHeaderRepair.repairIfNeeded(at: segment.url)
+        }
+
         // The overwhelmingly common case: capture never broke, so there is
         // nothing to join and no temporary file to write or clean up.
         if existing.count == 1, first.offset == 0 {
@@ -95,7 +101,21 @@ enum StreamJoiner {
         for segment in existing {
             // One piece in memory at a time. A long meeting's samples are
             // hundreds of megabytes and there is no reason to hold them all.
-            let samples = try AudioLoader.loadSamples(from: segment.url)
+            //
+            // A piece that still cannot be read is dropped, not fatal. The one
+            // that goes bad is nearly always the last — opened by a restart
+            // moments before the process died — and failing the whole stream
+            // over it threw away everything recorded before it.
+            let samples: [Float]
+            do {
+                samples = try AudioLoader.loadSamples(from: segment.url)
+            } catch {
+                Log.transcription.error("""
+                    skipping unreadable piece \(segment.url.lastPathComponent, privacy: .public): \
+                    \(error.localizedDescription, privacy: .public)
+                    """)
+                continue
+            }
             guard !samples.isEmpty else { continue }
 
             pieces.append(.init(start: start, offset: segment.offset))

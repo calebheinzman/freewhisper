@@ -8,7 +8,12 @@ import Foundation
 /// own turns exact, and leaves diarization with only the remote channel to
 /// solve.
 public final class MicRecorder {
-    private let engine = AVAudioEngine()
+    /// Built fresh for every start. An engine that has been through a route
+    /// change keeps a stale picture of its input — a Bluetooth headset leaving
+    /// its call profile at the end of a huddle flips the hardware from 24 kHz
+    /// to 48 kHz underneath it — and reusing that engine is what crashed a
+    /// recording at the moment the call ended.
+    private var engine: AVAudioEngine?
     private var recorder: ResamplingRecorder?
     private var configurationObserver: (any NSObjectProtocol)?
 
@@ -38,20 +43,30 @@ public final class MicRecorder {
         guard !isRunning else { return }
         needsRestart = false
 
+        let engine = AVAudioEngine()
         let input = engine.inputNode
+        let hardware = input.inputFormat(forBus: 0)
         let format = input.outputFormat(forBus: 0)
 
         // A zero sample rate means the HAL handed us a null input device, which
         // is what happens when microphone permission is missing or there is no
-        // input hardware at all.
-        guard format.sampleRate > 0 else {
+        // input hardware at all — or a Bluetooth device caught halfway through
+        // switching profiles. Throwing lets the watchdog try again shortly.
+        guard hardware.sampleRate > 0, hardware.channelCount > 0,
+              format.sampleRate > 0, format.channelCount > 0
+        else {
             throw AudioCaptureError.noMicrophoneAvailable
         }
 
         let recorder = try ResamplingRecorder(url: url, sourceFormat: format)
-        self.recorder = recorder
 
-        input.installTap(onBus: 0, bufferSize: 4096, format: format) { buffer, _ in
+        // No format on the tap: the engine delivers whatever the bus produces.
+        // Naming one is an assertion that it matches the hardware, and when it
+        // does not — a route change landing between reading the format and
+        // installing the tap — AVAudioEngine raises an Objective-C exception
+        // that Swift cannot catch and the process dies. The recorder converts
+        // whatever arrives instead.
+        input.installTap(onBus: 0, bufferSize: 4096, format: nil) { buffer, _ in
             do {
                 try recorder.write(buffer)
             } catch {
@@ -59,9 +74,22 @@ public final class MicRecorder {
             }
         }
 
-        observeConfigurationChanges()
+        self.engine = engine
+        self.recorder = recorder
+        observeConfigurationChanges(of: engine)
         engine.prepare()
-        try engine.start()
+        do {
+            try engine.start()
+        } catch {
+            // Leave nothing half-built behind for the next attempt to trip on.
+            stopObservingConfigurationChanges()
+            input.removeTap(onBus: 0)
+            self.engine = nil
+            recorder.close()
+            self.recorder = nil
+            try? FileManager.default.removeItem(at: url)
+            throw error
+        }
         isRunning = true
 
         Log.audio.info("mic running: \(format.sampleRate, privacy: .public)Hz x\(format.channelCount, privacy: .public) -> \(url.lastPathComponent, privacy: .public)")
@@ -72,8 +100,11 @@ public final class MicRecorder {
         isRunning = false
 
         stopObservingConfigurationChanges()
-        engine.inputNode.removeTap(onBus: 0)
-        engine.stop()
+        if let engine {
+            engine.inputNode.removeTap(onBus: 0)
+            engine.stop()
+        }
+        engine = nil
 
         finalPeak = max(finalPeak, recorder?.peak ?? 0)
         capturedBeforeRestart += recorder?.duration ?? 0
@@ -97,7 +128,7 @@ public final class MicRecorder {
     /// so the whole stream has to be rebuilt — including the file, since the
     /// piece already on disk is finished. Flag it and let ``RecordingSession``
     /// do that, which is where the meeting's file layout is known.
-    private func observeConfigurationChanges() {
+    private func observeConfigurationChanges(of engine: AVAudioEngine) {
         configurationObserver = NotificationCenter.default.addObserver(
             forName: .AVAudioEngineConfigurationChange,
             object: engine,

@@ -194,7 +194,7 @@ final class AppCoordinator {
         // the CoreML weights in ~/Documents, and this moves them without a
         // re-download.
         ModelStorage.migrateFromDocumentsIfNeeded()
-        store.repairInterruptedMeetings()
+        let recovered = store.repairInterruptedMeetings()
         dictation.start()
         screenshots.start(coordinator: self)
         observeDictationState()
@@ -212,6 +212,19 @@ final class AppCoordinator {
             // value is that text appears the instant you stop talking.
             guard models.defaultsAreReady else { return }
             self.warmDictationModel()
+
+            // A recording the app died in the middle of is finished as though
+            // it had been stopped: the audio up to that moment is on disk and
+            // was repaired above, so the user gets a transcript without having
+            // to notice anything went wrong. Once only — repair has already
+            // moved it off `.recording`, so a transcription that itself crashes
+            // cannot turn this into a loop on every launch.
+            if self.autoTranscribe, !recovered.isEmpty {
+                Log.app.notice("transcribing \(recovered.count, privacy: .public) recovered recording(s)")
+                for id in recovered {
+                    await self.transcribeAndSummarize(meetingID: id)
+                }
+            }
         }
 
         observeActivation()
@@ -562,43 +575,47 @@ final class AppCoordinator {
     /// 600 MB model is not free, and running it live would compete with the
     /// meeting itself for CPU.
     private func transcribeInBackground(meetingID: String) {
+        Task { await transcribeAndSummarize(meetingID: meetingID) }
+    }
+
+    private func transcribeAndSummarize(meetingID: String) async {
+        // Never take the panel over from a recording that is under way — a
+        // recovered meeting can be queued just as a new call starts.
+        if case .idle = phase { phase = .processing(step: "Transcribing…") }
         let model = self.transcriptionModel
-        phase = .processing(step: "Transcribing…")
 
-        Task {
-            let pipeline = TranscriptionPipeline(store: store)
-            do {
-                _ = try await pipeline.run(meetingID: meetingID, model: model) { [weak self] progress in
-                    Task { @MainActor [weak self] in
-                        guard case .processing = self?.phase else { return }
-                        self?.phase = .processing(step: Self.describe(progress))
-                    }
+        let pipeline = TranscriptionPipeline(store: store)
+        do {
+            _ = try await pipeline.run(meetingID: meetingID, model: model) { [weak self] progress in
+                Task { @MainActor [weak self] in
+                    guard case .processing = self?.phase else { return }
+                    self?.phase = .processing(step: Self.describe(progress))
                 }
-
-                if LLMSettings.summarizationEnabled {
-                    // A summarization failure must not lose the transcript,
-                    // which is the part that took a meeting to produce.
-                    do {
-                        _ = try await pipeline.summarize(meetingID: meetingID) { [weak self] step in
-                            Task { @MainActor [weak self] in
-                                guard case .processing = self?.phase else { return }
-                                self?.phase = .processing(step: step)
-                            }
-                        }
-                    } catch {
-                        self.lastError = "Transcript saved, but summarizing failed: \(error.localizedDescription)"
-                        Log.llm.error("summarization failed: \(error.localizedDescription, privacy: .public)")
-                    }
-                }
-            } catch {
-                self.lastError = error.localizedDescription
-                Log.transcription.error("auto-transcription failed: \(error.localizedDescription, privacy: .public)")
             }
-            // Only clear the phase if nothing else has taken over — a new
-            // recording may well have started while this was running.
-            if case .processing = self.phase { self.phase = .idle }
-            self.reloadMeetings()
+
+            if LLMSettings.summarizationEnabled {
+                // A summarization failure must not lose the transcript,
+                // which is the part that took a meeting to produce.
+                do {
+                    _ = try await pipeline.summarize(meetingID: meetingID) { [weak self] step in
+                        Task { @MainActor [weak self] in
+                            guard case .processing = self?.phase else { return }
+                            self?.phase = .processing(step: step)
+                        }
+                    }
+                } catch {
+                    self.lastError = "Transcript saved, but summarizing failed: \(error.localizedDescription)"
+                    Log.llm.error("summarization failed: \(error.localizedDescription, privacy: .public)")
+                }
+            }
+        } catch {
+            self.lastError = error.localizedDescription
+            Log.transcription.error("auto-transcription failed: \(error.localizedDescription, privacy: .public)")
         }
+        // Only clear the phase if nothing else has taken over — a new
+        // recording may well have started while this was running.
+        if case .processing = self.phase { self.phase = .idle }
+        self.reloadMeetings()
     }
 
     private static func describe(_ progress: EngineProgress) -> String {

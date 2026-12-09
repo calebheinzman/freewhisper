@@ -52,14 +52,15 @@ public final class SystemAudioTap {
         needsRestart = false
 
         try createTap()
-        let format = try tapFormat()
         try createAggregateDevice()
+        let format = try deliveredFormat()
 
         let recorder = try ResamplingRecorder(url: url, sourceFormat: format)
         self.recorder = recorder
 
         try startIOProc(sourceFormat: format, recorder: recorder)
         observeDefaultOutputDeviceChanges()
+        observeSampleRateChanges()
 
         isRunning = true
         Log.audio.info("system tap running: \(format.sampleRate, privacy: .public)Hz x\(format.channelCount, privacy: .public) -> \(url.lastPathComponent, privacy: .public)")
@@ -70,6 +71,7 @@ public final class SystemAudioTap {
         isRunning = false
 
         stopObservingDefaultOutputDevice()
+        stopObservingSampleRate()
 
         if aggregateDeviceID.isValid {
             AudioDeviceStop(aggregateDeviceID, ioProcID)
@@ -119,11 +121,48 @@ public final class SystemAudioTap {
 
     private var tapUUID = UUID()
 
-    private func tapFormat() throws -> AVAudioFormat {
+    /// Touched only on `queue`, from the IOProc.
+    private var rateCheck = DeliveredRateCheck(labelledRate: 0)
+    /// A label the delivered-rate check caught lying, kept across restarts so
+    /// the rebuilt stream does not repeat the mistake.
+    private var rateCorrection: (labelled: Double, measured: Double)?
+
+    /// The format the IOProc's buffers are actually in.
+    ///
+    /// Not the tap's own format. The tap reports the rate it mixes at, usually
+    /// 48 kHz, but an IOProc runs at its *device's* rate and the aggregate
+    /// follows its main output device. AirPods in a call run at 24 kHz, so a
+    /// whole Slack huddle was converted as though it were 48 kHz and came out
+    /// half as long and twice as fast — and the transcript of it was mostly
+    /// invented.
+    private func deliveredFormat() throws -> AVAudioFormat {
         var description: AudioStreamBasicDescription = try tapID.read(
             AudioObjectPropertyAddress(kAudioTapPropertyFormat)
         )
-        guard let format = AVAudioFormat(streamDescription: &description) else {
+        let tapRate = description.mSampleRate
+        if let deviceRate: Float64 = try? aggregateDeviceID.read(
+            AudioObjectPropertyAddress(kAudioDevicePropertyNominalSampleRate)
+        ), deviceRate > 0 {
+            description.mSampleRate = deviceRate
+        }
+        // The last stream measured this label as wrong and the HAL is still
+        // offering it: believe the measurement.
+        if let correction = rateCorrection, correction.labelled == description.mSampleRate {
+            Log.audio.notice("""
+                system tap labelled \(correction.labelled, privacy: .public)Hz but delivered \
+                \(correction.measured, privacy: .public)Hz last time; using the measured rate
+                """)
+            description.mSampleRate = correction.measured
+        }
+        if description.mSampleRate != tapRate {
+            Log.audio.notice("""
+                system tap mixes at \(tapRate, privacy: .public)Hz but its device runs at \
+                \(description.mSampleRate, privacy: .public)Hz; recording at the device rate
+                """)
+        }
+        guard description.mSampleRate > 0,
+              let format = AVAudioFormat(streamDescription: &description)
+        else {
             throw AudioCaptureError.invalidSourceFormat("tap stream description")
         }
         return format
@@ -167,16 +206,31 @@ public final class SystemAudioTap {
     }
 
     private func startIOProc(sourceFormat: AVAudioFormat, recorder: ResamplingRecorder) throws {
+        rateCheck = DeliveredRateCheck(labelledRate: sourceFormat.sampleRate)
+
         var procID: AudioDeviceIOProcID?
         var status = AudioDeviceCreateIOProcIDWithBlock(
             &procID, aggregateDeviceID, queue
-        ) { [weak recorder] _, inputData, _, _, _ in
+        ) { [weak self, weak recorder] _, inputData, inputTime, _, _ in
             guard let recorder else { return }
+            // Wrapping a buffer list that does not match the format reads past
+            // the end of it. That is what a device changing format under a
+            // running IOProc delivers, for the moment before the listeners
+            // below fire, so check rather than trust — and ask for a rebuild.
+            guard Self.bufferList(inputData, matches: sourceFormat) else {
+                if self?.needsRestart == false {
+                    Log.audio.notice("system tap buffers no longer match their format; needs restart")
+                    self?.needsRestart = true
+                }
+                return
+            }
             guard let buffer = AVAudioPCMBuffer(
                 pcmFormat: sourceFormat,
                 bufferListNoCopy: inputData,
                 deallocator: nil
             ) else { return }
+
+            self?.checkDeliveredRate(frames: Int(buffer.frameLength), at: inputTime.pointee)
 
             do {
                 try recorder.write(buffer)
@@ -218,7 +272,73 @@ public final class SystemAudioTap {
         deviceChangeListener = nil
     }
 
+    /// Runs on `queue`, inside the IOProc.
+    private func checkDeliveredRate(frames: Int, at time: AudioTimeStamp) {
+        guard time.mFlags.contains(.hostTimeValid) else { return }
+        let seconds = Double(AudioConvertHostTimeToNanos(time.mHostTime)) / 1_000_000_000
+        guard let measured = rateCheck.record(frames: frames, atHostSeconds: seconds) else { return }
+
+        Log.audio.error("""
+            system tap is labelled \(self.rateCheck.labelledRate, privacy: .public)Hz but delivers \
+            \(measured, privacy: .public)Hz; restarting at the measured rate
+            """)
+        rateCorrection = (labelled: rateCheck.labelledRate, measured: measured)
+        needsRestart = true
+    }
+
+    // MARK: Sample rate changes
+
+    private var sampleRateListener: AudioObjectPropertyListenerBlock?
+    private var sampleRateListenerDevice = AudioObjectID(kAudioObjectUnknown)
+
+    /// A Bluetooth headset moves between its music profile (48 kHz) and its
+    /// call profile (16 or 24 kHz) when a call starts or ends, without the
+    /// default device changing at all. The IOProc's format was read for the old
+    /// rate, so the stream has to be rebuilt on the new one.
+    private func observeSampleRateChanges() {
+        guard aggregateDeviceID.isValid else { return }
+        var address = AudioObjectPropertyAddress(kAudioDevicePropertyNominalSampleRate)
+        let listener: AudioObjectPropertyListenerBlock = { [weak self] _, _ in
+            guard let self, self.isRunning else { return }
+            Log.audio.notice("capture device sample rate changed; system tap needs restart")
+            self.needsRestart = true
+        }
+        sampleRateListener = listener
+        sampleRateListenerDevice = aggregateDeviceID
+        AudioObjectAddPropertyListenerBlock(aggregateDeviceID, &address, queue, listener)
+    }
+
+    private func stopObservingSampleRate() {
+        guard let listener = sampleRateListener, sampleRateListenerDevice.isValid else { return }
+        var address = AudioObjectPropertyAddress(kAudioDevicePropertyNominalSampleRate)
+        AudioObjectRemovePropertyListenerBlock(sampleRateListenerDevice, &address, queue, listener)
+        sampleRateListener = nil
+        sampleRateListenerDevice = AudioObjectID(kAudioObjectUnknown)
+    }
+
     // MARK: Helpers
+
+    /// Whether `AVAudioPCMBuffer(bufferListNoCopy:)` can safely wrap this list
+    /// in `format`: the right number of buffers, each carrying the channels the
+    /// format expects, all the same whole number of frames.
+    static func bufferList(_ list: UnsafePointer<AudioBufferList>, matches format: AVAudioFormat) -> Bool {
+        let buffers = UnsafeMutableAudioBufferListPointer(UnsafeMutablePointer(mutating: list))
+        let interleaved = format.isInterleaved
+        let expectedCount = interleaved ? 1 : Int(format.channelCount)
+        let channelsEach = interleaved ? format.channelCount : 1
+        let bytesPerFrame = format.streamDescription.pointee.mBytesPerFrame
+
+        guard buffers.count == expectedCount, bytesPerFrame > 0,
+              let first = buffers.first
+        else { return false }
+
+        return buffers.allSatisfy { buffer in
+            buffer.mData != nil
+                && buffer.mNumberChannels == channelsEach
+                && buffer.mDataByteSize == first.mDataByteSize
+                && buffer.mDataByteSize % bytesPerFrame == 0
+        }
+    }
 
     private func ownAudioProcessObject() -> AudioObjectID? {
         var pid = getpid()
