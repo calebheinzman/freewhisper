@@ -5,6 +5,10 @@ import Foundation
 public struct RecordingStatus: Sendable, Equatable {
     public var micLevel: Float = 0
     public var systemLevel: Float = 0
+    /// Unscaled RMS of each stream's latest buffer. The meters want the dB
+    /// scale above; anything deciding whether someone is talking wants this.
+    public var micRMS: Float = 0
+    public var systemRMS: Float = 0
     public var micActive: Bool = false
     public var systemActive: Bool = false
     public var duration: TimeInterval = 0
@@ -138,6 +142,8 @@ public final class RecordingSession {
         status.systemActive = systemTap.isRunning
         status.micLevel = ResamplingRecorder.meterScale(mic.level)
         status.systemLevel = ResamplingRecorder.meterScale(systemTap.level)
+        status.micRMS = mic.level
+        status.systemRMS = systemTap.level
         // Captured audio, not wall clock. A stream that died mid-meeting used to
         // leave this counting cheerfully upwards while nothing was being
         // written, which is the one thing the elapsed time is there to show.

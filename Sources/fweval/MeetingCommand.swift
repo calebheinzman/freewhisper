@@ -7,8 +7,8 @@ import FreeWhisperKit
 /// Runs the real ``TranscriptionPipeline`` rather than calling the two engines
 /// by hand, because a good deal of what determines transcript quality lives
 /// between them — `TranscriptAssembler` attributes each segment to a speaker by
-/// time overlap, suppresses echo, and numbers the speakers. Scoring the engines
-/// in isolation would report a diarization quality the user never receives.
+/// time overlap, removes speaker bleed from the mic, and numbers the speakers.
+/// Scoring the engines in isolation would report a diarization quality the user never receives.
 ///
 /// Benchmark corpora are single-file, so the audio is fed through the *system*
 /// channel and the mic channel is left empty. That is the honest arrangement:

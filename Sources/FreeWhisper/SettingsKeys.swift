@@ -22,6 +22,9 @@ enum SettingsKeys {
     /// in under `AutoRecordPolicy.minimumKeptDuration` are deleted.
     static let autoRecord = "autoRecordDetectedCalls"
     static let watchedApps = "watchedApps"
+    /// Minutes of silence on both streams after which a recording stops itself
+    /// and goes on to transcription. 0 turns it off. See `SilenceStopPolicy`.
+    static let silenceStopMinutes = "silenceStopMinutes"
     static let dictationMode = "dictationMode"
     /// The built-in ⌘⎋ hold-to-talk chord. On by default so dictation works
     /// with no configuration at all.
@@ -40,6 +43,7 @@ enum SettingsKeys {
             autoTranscribe: true,
             autoStartCountdown: 5,
             autoRecord: false,
+            silenceStopMinutes: 2,
             dictationModel: ModelCatalog.defaultDictationTranscriber.id,
             chordEnabled: true,
             screenshotAllDisplays: true,

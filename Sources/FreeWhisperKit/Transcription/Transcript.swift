@@ -49,6 +49,16 @@ public struct RawSegment: Sendable, Equatable {
         self.text = text
         self.words = words
     }
+
+    /// The same segment, every timestamp moved by `offset` seconds.
+    func shifted(by offset: TimeInterval) -> RawSegment {
+        RawSegment(
+            start: start + offset,
+            end: end + offset,
+            text: text,
+            words: words?.map { TimedWord(start: $0.start + offset, end: $0.end + offset, text: $0.text) }
+        )
+    }
 }
 
 /// A stretch of audio attributed to one speaker by a diarizer.

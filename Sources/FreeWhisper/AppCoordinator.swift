@@ -55,9 +55,13 @@ enum RecordingOrigin: Equatable {
     /// Detection started it with no prompt, under the auto-record setting.
     /// Deleted on stop if shorter than `AutoRecordPolicy.minimumKeptDuration`.
     case automatic(app: String)
+    /// The user pressed Start while detection could see a call — either one
+    /// already running, or one that began during the recording. Always kept,
+    /// but it is plainly a recording *of that call*, so hanging up ends it.
+    case manualDuringCall(app: String)
 
-    /// Both detection paths are about *that* call, so that call ending is
-    /// where the recording belongs. A manual Start is never ours to end.
+    /// Every path tied to a detected call ends with that call. Only a manual
+    /// Start with no call in sight is left for the user to stop.
     var endsWithCall: Bool { self != .manual }
 
     var isAutomatic: Bool {
@@ -68,7 +72,7 @@ enum RecordingOrigin: Equatable {
     var app: String? {
         switch self {
         case .manual: nil
-        case .acceptedPrompt(let app), .automatic(let app): app
+        case .acceptedPrompt(let app), .automatic(let app), .manualDuringCall(let app): app
         }
     }
 }
@@ -165,6 +169,16 @@ final class AppCoordinator {
     var promptTimeout: Int {
         UserDefaults.standard.integer(forKey: SettingsKeys.autoStartCountdown)
     }
+
+    /// Minutes of silence that end a recording, or 0 for never.
+    var silenceStopMinutes: Int {
+        UserDefaults.standard.integer(forKey: SettingsKeys.silenceStopMinutes)
+    }
+
+    /// Watches the current recording for a call that has gone quiet. Replaced
+    /// at every start, so the setting in force is the one the recording began
+    /// under and an earlier recording's silence never carries over.
+    @ObservationIgnored private var silencePolicy = SilenceStopPolicy(timeout: 0)
 
     init() {
         SettingsKeys.registerDefaults()
@@ -309,6 +323,18 @@ final class AppCoordinator {
     private func handle(_ event: MeetingDetector.Event) {
         switch event {
         case .meetingStarted(let meeting):
+            // A call that starts while the user is already recording by hand
+            // is almost certainly what they started recording for. Tie the
+            // recording to it so hanging up ends it, instead of it running on
+            // into whatever comes after.
+            if phase.isActive, recordingOrigin == .manual {
+                Log.detection.notice("""
+                    \(meeting.displayName, privacy: .public) started during a manual \
+                    recording; it now ends with the call
+                    """)
+                recordingOrigin = .manualDuringCall(app: meeting.app.displayName)
+                return
+            }
             if autoRecordEnabled {
                 autoRecord(meeting)
             } else {
@@ -481,6 +507,15 @@ final class AppCoordinator {
     func toggleRecording() {
         if phase.isActive {
             stopRecording()
+        } else if autoDetectEnabled, let call = watcher.activeMeeting {
+            // Start pressed mid-call: a recording of that call, which ends
+            // with it — the same as if the prompt had been answered.
+            dismissPrompt()
+            startRecording(
+                detectedApp: call.app.displayName,
+                meetingKind: call.app.kind.rawValue,
+                origin: .manualDuringCall(app: call.app.displayName)
+            )
         } else {
             startRecording()
         }
@@ -513,6 +548,7 @@ final class AppCoordinator {
 
                 self.session = session
                 self.isStarting = false
+                self.silencePolicy = SilenceStopPolicy(timeout: TimeInterval(self.silenceStopMinutes * 60))
                 self.phase = .recording(startedAt: session.metadata.startedAt)
                 self.startStatusPolling()
             } catch {
@@ -634,10 +670,31 @@ final class AppCoordinator {
             Task { @MainActor [weak self] in
                 guard let self, let session = self.session else { return }
                 self.status = session.status()
+                self.stopIfSilent()
             }
         }
         statusTimer = timer
         RunLoop.main.add(timer, forMode: .common)
+    }
+
+    /// The backstop for a call ending in a way detection cannot see. Rides
+    /// on the meter poll, which already reads both levels ten times a second.
+    private func stopIfSilent() {
+        guard phase.isRecording,
+              silencePolicy.observe(micRMS: status.micRMS, systemRMS: status.systemRMS)
+        else { return }
+        Log.app.notice("""
+            no sound for \(Int(self.silencePolicy.timeout), privacy: .public)s; \
+            stopping recording
+            """)
+        stopRecording()
+    }
+
+    /// How long silence lasts before the current recording stops itself, or
+    /// nil when nothing is recording or the setting is off.
+    var silenceTimeout: TimeInterval? {
+        guard phase.isRecording, silencePolicy.isEnabled else { return nil }
+        return silencePolicy.timeout
     }
 
     private func stopStatusPolling() {

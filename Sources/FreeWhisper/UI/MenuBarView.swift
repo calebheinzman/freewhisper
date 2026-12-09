@@ -244,7 +244,7 @@ struct MenuBarView: View {
             // anyone glancing at a red dot they didn't put there is asking.
             return switch coordinator.recordingOrigin {
             case .automatic: "\(elapsed) · started automatically"
-            case .acceptedPrompt, .manual, nil: "\(elapsed) · started by you"
+            case .acceptedPrompt, .manual, .manualDuringCall, nil: "\(elapsed) · started by you"
             }
         case .processing:
             return nil
@@ -253,13 +253,16 @@ struct MenuBarView: View {
 
     /// What will end the recording. A call-bound recording only ends with
     /// the call while detection is running to notice that — switch detection
-    /// off mid-call and Stop is the only way out, so that is what this says.
+    /// off mid-call and only silence or Stop end it, so that is what this says.
     private var recordingEnding: String? {
         guard coordinator.phase.isRecording else { return nil }
+        let silence = coordinator.silenceTimeout.map { "\(Int($0 / 60)) min of silence" }
         if let app = coordinator.recordingOrigin?.app, coordinator.autoDetectEnabled {
-            return "Ends with the \(app) call"
+            return silence.map { "Ends with the \(app) call or after \($0)" }
+                ?? "Ends with the \(app) call"
         }
-        return "Ends when you press Stop"
+        return silence.map { "Ends after \($0), or when you press Stop" }
+            ?? "Ends when you press Stop"
     }
 
     /// Only for a recording detection started on its own, and only until it

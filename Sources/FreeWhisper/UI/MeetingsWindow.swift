@@ -22,6 +22,16 @@ struct MeetingsWindow: View {
             detail
         }
         .frame(minWidth: 760, minHeight: 460)
+        .toolbar {
+            ToolbarItem(placement: .navigation) {
+                Button {
+                    model.openMeetingsFolder()
+                } label: {
+                    Label("Open Meetings Folder", systemImage: "folder")
+                }
+                .help("Open the folder with every meeting in Finder")
+            }
+        }
         .onAppear { model.reload() }
     }
 
