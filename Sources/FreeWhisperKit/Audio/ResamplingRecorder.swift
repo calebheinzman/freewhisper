@@ -12,9 +12,11 @@ import Foundation
 public final class ResamplingRecorder {
     public let url: URL
 
-    private let converter: AVAudioConverter
+    /// Rebuilt when buffers stop arriving in the format the recorder was
+    /// opened with. Only `write` touches these, and it runs on one audio queue.
+    private var converter: AVAudioConverter
     private let targetFormat: AVAudioFormat
-    private let sourceFormat: AVAudioFormat
+    private var sourceFormat: AVAudioFormat
     /// Released by `close()`. AVAudioFile only writes its final header when it
     /// deallocates, so holding it past close leaves a zero-length WAV on disk
     /// for anything that reads the file straight after recording stops.
@@ -99,6 +101,25 @@ public final class ResamplingRecorder {
         let closed = _isClosed
         stateLock.unlock()
         guard !closed, let file, input.frameLength > 0 else { return }
+
+        // A device that changes rate mid-stream — a Bluetooth headset moving
+        // between its call and music profiles — hands over buffers in a format
+        // this converter was not built for. Converting them as if nothing had
+        // changed records the call at the wrong speed; follow the buffer.
+        if !input.format.isEqual(sourceFormat) {
+            guard input.format.sampleRate > 0, input.format.channelCount > 0,
+                  let rebuilt = AVAudioConverter(from: input.format, to: targetFormat)
+            else {
+                throw AudioCaptureError.invalidSourceFormat(String(describing: input.format))
+            }
+            Log.audio.notice("""
+                \(self.url.lastPathComponent, privacy: .public) source format changed: \
+                \(self.sourceFormat.sampleRate, privacy: .public)Hz x\(self.sourceFormat.channelCount, privacy: .public) -> \
+                \(input.format.sampleRate, privacy: .public)Hz x\(input.format.channelCount, privacy: .public)
+                """)
+            sourceFormat = input.format
+            converter = rebuilt
+        }
 
         let ratio = targetFormat.sampleRate / sourceFormat.sampleRate
         // Slack for the resampler's internal filter delay; it may emit slightly

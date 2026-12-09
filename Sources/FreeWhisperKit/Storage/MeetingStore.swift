@@ -271,10 +271,21 @@ public final class MeetingStore: @unchecked Sendable {
     /// A meeting stuck at `.recording` is certainly not recording any more —
     /// no process survives to write to it — and leaving the status alone means
     /// the UI claims a recording is in progress forever.
-    public func repairInterruptedMeetings() {
+    ///
+    /// The audio is repaired too. A stream that was being written when the
+    /// process died has a WAV header that still says it is empty; left alone,
+    /// that one file fails the transcription of the whole meeting.
+    ///
+    /// Returns the meetings that were cut off mid-recording, so the caller can
+    /// carry on and transcribe them as if the recording had been stopped.
+    @discardableResult
+    public func repairInterruptedMeetings() -> [String] {
+        var recovered: [String] = []
         for var meeting in list() {
             switch meeting.status {
             case .recording:
+                repairAudio(of: meeting.id)
+                recovered.append(meeting.id)
                 meeting.status = .awaitingTranscription
                 meeting.endedAt = meeting.endedAt ?? Date()
                 if meeting.micError == nil, meeting.systemAudioError == nil {
@@ -287,6 +298,14 @@ public final class MeetingStore: @unchecked Sendable {
             }
             try? save(meeting)
             Log.storage.notice("repaired interrupted meeting \(meeting.id, privacy: .public)")
+        }
+        return recovered
+    }
+
+    private func repairAudio(of id: String) {
+        let paths = paths(for: id)
+        for segment in paths.segments(of: .microphone) + paths.segments(of: .system) {
+            WAVHeaderRepair.repairIfNeeded(at: segment.url)
         }
     }
 
