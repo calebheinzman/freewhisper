@@ -34,6 +34,9 @@ public final class RecordingSession {
     private let systemTap = SystemAudioTap()
     private var watchdogTimer: DispatchSourceTimer?
     private var watchdogs: [AudioStream: StreamWatchdog] = [:]
+    /// Streams whose last restart failed, and whose error a later successful
+    /// restart should take back.
+    private var failedRestarts: Set<AudioStream> = []
 
     public private(set) var isRecording = false
 
@@ -257,6 +260,19 @@ public final class RecordingSession {
                 systemTap.stop()
                 try systemTap.start(writingTo: url)
             }
+            // A failed attempt is usually transient — a Bluetooth headset caught
+            // between profiles has no input device for a second or so — and the
+            // next try a few seconds later succeeds. The error that attempt left
+            // behind is no longer true, and leaving it in place told the user
+            // their microphone was lost for a meeting it recorded all of.
+            if failedRestarts.remove(stream) != nil {
+                Log.audio.notice("\(stream.rawValue, privacy: .public) capture recovered")
+                switch stream {
+                case .microphone: metadata.micError = nil
+                case .system: metadata.systemAudioError = nil
+                }
+                try? store.save(metadata)
+            }
         } catch {
             // Not fatal, and not final: the watchdog keeps trying on a widening
             // backoff, so a device that comes back is picked up again. Record it
@@ -266,6 +282,7 @@ public final class RecordingSession {
                 \(error.localizedDescription, privacy: .public)
                 """)
             let message = "\(stream.displayName) stopped mid-recording and could not be restarted."
+            failedRestarts.insert(stream)
             switch stream {
             case .microphone: metadata.micError = message
             case .system: metadata.systemAudioError = message
